@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" width="760" height="370" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Histograms of income under MCAR, MAR and MNAR missingness. Under MCAR the observed median matches the true one (12.9 vs 12.8); under MAR and MNAR the surviving values are shifted upward.">
+  <rect width="760" height="370" rx="16" fill="#f7f8fc"/>
+  <text x="30.0" y="32.0" font-size="15" fill="#101a33" text-anchor="start" font-weight="600">Same income column, three ways to lose 30% of it</text>
+  <rect x="470.0" y="21.0" width="12.0" height="12.0" fill="#9fb0ff"/>
+  <text x="488.0" y="32.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="normal">all values</text>
+  <rect x="570.0" y="21.0" width="12.0" height="12.0" fill="#2740f0"/>
+  <text x="588.0" y="32.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="normal">values we still see</text>
+  <line x1="40.0" y1="250.0" x2="250.0" y2="250.0" stroke="#4f5b78" stroke-width="1"/>
+  <rect x="40.5" y="246.8" width="7.8" height="3.2" fill="#9fb0ff" opacity="1"/>
+  <rect x="49.2" y="243.2" width="7.8" height="6.8" fill="#9fb0ff" opacity="1"/>
+  <rect x="58.0" y="243.2" width="7.8" height="6.8" fill="#9fb0ff" opacity="1"/>
+  <rect x="66.8" y="239.4" width="7.8" height="10.6" fill="#9fb0ff" opacity="1"/>
+  <rect x="75.5" y="221.4" width="7.8" height="28.6" fill="#9fb0ff" opacity="1"/>
+  <rect x="84.2" y="216.4" width="7.8" height="33.6" fill="#9fb0ff" opacity="1"/>
+  <rect x="93.0" y="191.7" width="7.7" height="58.3" fill="#9fb0ff" opacity="1"/>
+  <rect x="101.7" y="161.0" width="7.8" height="89.0" fill="#9fb0ff" opacity="1"/>
+  <rect x="110.5" y="151.0" width="7.8" height="99.0" fill="#9fb0ff" opacity="1"/>
+  <rect x="119.2" y="132.7" width="7.8" height="117.3" fill="#9fb0ff" opacity="1"/>
+  <rect x="128.0" y="119.7" width="7.8" height="130.3" fill="#9fb0ff" opacity="1"/>
+  <rect x="136.8" y="105.6" width="7.8" height="144.4" fill="#9fb0ff" opacity="1"/>
+  <rect x="145.5" y="105.6" width="7.7" height="144.4" fill="#9fb0ff" opacity="1"/>
+  <rect x="154.2" y="100.0" width="7.8" height="150.0" fill="#9fb0ff" opacity="1"/>
+  <rect x="163.0" y="127.7" width="7.7" height="122.3" fill="#9fb0ff" opacity="1"/>
+  <rect x="171.7" y="157.2" width="7.8" height="92.8" fill="#9fb0ff" opacity="1"/>
+  <rect x="180.5" y="169.5" width="7.7" height="80.5" fill="#9fb0ff" opacity="1"/>
+  <rect x="189.2" y="189.6" width="7.8" height="60.4" fill="#9fb0ff" opacity="1"/>
+  <rect x="198.0" y="210.2" width="7.7" height="39.8" fill="#9fb0ff" opacity="1"/>
+  <rect x="206.7" y="222.6" width="7.8" height="27.4" fill="#9fb0ff" opacity="1"/>
+  <rect x="215.5" y="236.1" width="7.8" height="13.9" fill="#9fb0ff" opacity="1"/>
+  <rect x="224.2" y="243.5" width="7.8" height="6.5" fill="#9fb0ff" opacity="1"/>
+  <rect x="233.0" y="245.9" width="7.7" height="4.1" fill="#9fb0ff" opacity="1"/>
+  <rect x="241.7" y="248.8" width="7.8" height="1.2" fill="#9fb0ff" opacity="1"/>
+  <rect x="40.5" y="247.1" width="7.8" height="2.9" fill="#2740f0" opacity="0.85"/>
+  <rect x="49.2" y="245.3" width="7.8" height="4.7" fill="#2740f0" opacity="0.85"/>
+  <rect x="58.0" y="244.1" width="7.8" height="5.9" fill="#2740f0" opacity="0.85"/>
+  <rect x="66.8" y="243.5" width="7.8" height="6.5" fill="#2740f0" opacity="0.85"/>
+  <rect x="75.5" y="230.0" width="7.8" height="20.0" fill="#2740f0" opacity="0.85"/>
+  <rect x="84.2" y="225.5" width="7.8" height="24.5" fill="#2740f0" opacity="0.85"/>
+  <rect x="93.0" y="209.9" width="7.7" height="40.1" fill="#2740f0" opacity="0.85"/>
+  <rect x="101.7" y="189.3" width="7.8" height="60.7" fill="#2740f0" opacity="0.85"/>
+  <rect x="110.5" y="184.0" width="7.8" height="66.0" fill="#2740f0" opacity="0.85"/>
+  <rect x="119.2" y="170.4" width="7.8" height="79.6" fill="#2740f0" opacity="0.85"/>
+  <rect x="128.0" y="163.7" width="7.8" height="86.3" fill="#2740f0" opacity="0.85"/>
+  <rect x="136.8" y="151.0" width="7.8" height="99.0" fill="#2740f0" opacity="0.85"/>
+  <rect x="145.5" y="146.9" width="7.7" height="103.1" fill="#2740f0" opacity="0.85"/>
+  <rect x="154.2" y="145.7" width="7.8" height="104.3" fill="#2740f0" opacity="0.85"/>
+  <rect x="163.0" y="161.9" width="7.7" height="88.1" fill="#2740f0" opacity="0.85"/>
+  <rect x="171.7" y="185.8" width="7.8" height="64.2" fill="#2740f0" opacity="0.85"/>
+  <rect x="180.5" y="194.6" width="7.7" height="55.4" fill="#2740f0" opacity="0.85"/>
+  <rect x="189.2" y="208.2" width="7.8" height="41.8" fill="#2740f0" opacity="0.85"/>
+  <rect x="198.0" y="222.9" width="7.7" height="27.1" fill="#2740f0" opacity="0.85"/>
+  <rect x="206.7" y="230.0" width="7.8" height="20.0" fill="#2740f0" opacity="0.85"/>
+  <rect x="215.5" y="240.3" width="7.8" height="9.7" fill="#2740f0" opacity="0.85"/>
+  <rect x="224.2" y="245.9" width="7.8" height="4.1" fill="#2740f0" opacity="0.85"/>
+  <rect x="233.0" y="247.3" width="7.7" height="2.7" fill="#2740f0" opacity="0.85"/>
+  <rect x="241.7" y="249.4" width="7.8" height="0.6" fill="#2740f0" opacity="0.85"/>
+  <line x1="40.0" y1="250.0" x2="40.0" y2="254.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="40.0" y="267.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">2</text>
+  <line x1="92.2" y1="250.0" x2="92.2" y2="254.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="92.2" y="267.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">5</text>
+  <line x1="131.6" y1="250.0" x2="131.6" y2="254.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="131.6" y="267.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">10</text>
+  <line x1="171.1" y1="250.0" x2="171.1" y2="254.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="171.1" y="267.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">20</text>
+  <line x1="223.2" y1="250.0" x2="223.2" y2="254.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="223.2" y="267.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">50</text>
+  <text x="145.0" y="284.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">Income, million VND (log scale)</text>
+  <text x="40.0" y="66.0" font-size="14" fill="#101a33" text-anchor="start" font-weight="600">MCAR</text>
+  <text x="40.0" y="84.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="normal">a coin flip hides 30%</text>
+  <line x1="145.7" y1="96.0" x2="145.7" y2="250.0" stroke="#101a33" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="146.1" y1="96.0" x2="146.1" y2="250.0" stroke="#e5484d" stroke-width="2"/>
+  <text x="40.0" y="304.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal">true median 12.8</text>
+  <text x="40.0" y="321.0" font-size="12" fill="#e5484d" text-anchor="start" font-weight="normal">observed median 12.9</text>
+  <line x1="280.0" y1="250.0" x2="490.0" y2="250.0" stroke="#4f5b78" stroke-width="1"/>
+  <rect x="280.5" y="246.8" width="7.8" height="3.2" fill="#9fb0ff" opacity="1"/>
+  <rect x="289.2" y="243.2" width="7.8" height="6.8" fill="#9fb0ff" opacity="1"/>
+  <rect x="298.0" y="243.2" width="7.8" height="6.8" fill="#9fb0ff" opacity="1"/>
+  <rect x="306.8" y="239.4" width="7.8" height="10.6" fill="#9fb0ff" opacity="1"/>
+  <rect x="315.5" y="221.4" width="7.8" height="28.6" fill="#9fb0ff" opacity="1"/>
+  <rect x="324.2" y="216.4" width="7.8" height="33.6" fill="#9fb0ff" opacity="1"/>
+  <rect x="333.0" y="191.7" width="7.8" height="58.3" fill="#9fb0ff" opacity="1"/>
+  <rect x="341.8" y="161.0" width="7.8" height="89.0" fill="#9fb0ff" opacity="1"/>
+  <rect x="350.5" y="151.0" width="7.8" height="99.0" fill="#9fb0ff" opacity="1"/>
+  <rect x="359.2" y="132.7" width="7.8" height="117.3" fill="#9fb0ff" opacity="1"/>
+  <rect x="368.0" y="119.7" width="7.8" height="130.3" fill="#9fb0ff" opacity="1"/>
+  <rect x="376.8" y="105.6" width="7.8" height="144.4" fill="#9fb0ff" opacity="1"/>
+  <rect x="385.5" y="105.6" width="7.8" height="144.4" fill="#9fb0ff" opacity="1"/>
+  <rect x="394.2" y="100.0" width="7.8" height="150.0" fill="#9fb0ff" opacity="1"/>
+  <rect x="403.0" y="127.7" width="7.8" height="122.3" fill="#9fb0ff" opacity="1"/>
+  <rect x="411.8" y="157.2" width="7.8" height="92.8" fill="#9fb0ff" opacity="1"/>
+  <rect x="420.5" y="169.5" width="7.8" height="80.5" fill="#9fb0ff" opacity="1"/>
+  <rect x="429.2" y="189.6" width="7.8" height="60.4" fill="#9fb0ff" opacity="1"/>
+  <rect x="438.0" y="210.2" width="7.8" height="39.8" fill="#9fb0ff" opacity="1"/>
+  <rect x="446.8" y="222.6" width="7.8" height="27.4" fill="#9fb0ff" opacity="1"/>
+  <rect x="455.5" y="236.1" width="7.8" height="13.9" fill="#9fb0ff" opacity="1"/>
+  <rect x="464.2" y="243.5" width="7.8" height="6.5" fill="#9fb0ff" opacity="1"/>
+  <rect x="473.0" y="245.9" width="7.8" height="4.1" fill="#9fb0ff" opacity="1"/>
+  <rect x="481.8" y="248.8" width="7.8" height="1.2" fill="#9fb0ff" opacity="1"/>
+  <rect x="280.5" y="248.2" width="7.8" height="1.8" fill="#2740f0" opacity="0.85"/>
+  <rect x="289.2" y="245.3" width="7.8" height="4.7" fill="#2740f0" opacity="0.85"/>
+  <rect x="298.0" y="246.5" width="7.8" height="3.5" fill="#2740f0" opacity="0.85"/>
+  <rect x="306.8" y="244.1" width="7.8" height="5.9" fill="#2740f0" opacity="0.85"/>
+  <rect x="315.5" y="233.2" width="7.8" height="16.8" fill="#2740f0" opacity="0.85"/>
+  <rect x="324.2" y="228.2" width="7.8" height="21.8" fill="#2740f0" opacity="0.85"/>
+  <rect x="333.0" y="216.7" width="7.8" height="33.3" fill="#2740f0" opacity="0.85"/>
+  <rect x="341.8" y="199.9" width="7.8" height="50.1" fill="#2740f0" opacity="0.85"/>
+  <rect x="350.5" y="188.4" width="7.8" height="61.6" fill="#2740f0" opacity="0.85"/>
+  <rect x="359.2" y="178.1" width="7.8" height="71.9" fill="#2740f0" opacity="0.85"/>
+  <rect x="368.0" y="160.1" width="7.8" height="89.9" fill="#2740f0" opacity="0.85"/>
+  <rect x="376.8" y="149.2" width="7.8" height="100.8" fill="#2740f0" opacity="0.85"/>
+  <rect x="385.5" y="150.7" width="7.8" height="99.3" fill="#2740f0" opacity="0.85"/>
+  <rect x="394.2" y="140.7" width="7.8" height="109.3" fill="#2740f0" opacity="0.85"/>
+  <rect x="403.0" y="162.8" width="7.8" height="87.2" fill="#2740f0" opacity="0.85"/>
+  <rect x="411.8" y="178.4" width="7.8" height="71.6" fill="#2740f0" opacity="0.85"/>
+  <rect x="420.5" y="186.6" width="7.8" height="63.4" fill="#2740f0" opacity="0.85"/>
+  <rect x="429.2" y="201.7" width="7.8" height="48.3" fill="#2740f0" opacity="0.85"/>
+  <rect x="438.0" y="220.2" width="7.8" height="29.8" fill="#2740f0" opacity="0.85"/>
+  <rect x="446.8" y="227.3" width="7.8" height="22.7" fill="#2740f0" opacity="0.85"/>
+  <rect x="455.5" y="239.1" width="7.8" height="10.9" fill="#2740f0" opacity="0.85"/>
+  <rect x="464.2" y="245.3" width="7.8" height="4.7" fill="#2740f0" opacity="0.85"/>
+  <rect x="473.0" y="247.1" width="7.8" height="2.9" fill="#2740f0" opacity="0.85"/>
+  <rect x="481.8" y="248.8" width="7.8" height="1.2" fill="#2740f0" opacity="0.85"/>
+  <line x1="280.0" y1="250.0" x2="280.0" y2="254.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="280.0" y="267.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">2</text>
+  <line x1="332.2" y1="250.0" x2="332.2" y2="254.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="332.2" y="267.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">5</text>
+  <line x1="371.6" y1="250.0" x2="371.6" y2="254.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="371.6" y="267.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">10</text>
+  <line x1="411.1" y1="250.0" x2="411.1" y2="254.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="411.1" y="267.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">20</text>
+  <line x1="463.2" y1="250.0" x2="463.2" y2="254.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="463.2" y="267.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">50</text>
+  <text x="385.0" y="284.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">Income, million VND (log scale)</text>
+  <text x="280.0" y="66.0" font-size="14" fill="#101a33" text-anchor="start" font-weight="600">MAR</text>
+  <text x="280.0" y="84.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="normal">depends on education (seen)</text>
+  <line x1="385.7" y1="96.0" x2="385.7" y2="250.0" stroke="#101a33" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="388.7" y1="96.0" x2="388.7" y2="250.0" stroke="#e5484d" stroke-width="2"/>
+  <text x="280.0" y="304.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal">true median 12.8</text>
+  <text x="280.0" y="321.0" font-size="12" fill="#e5484d" text-anchor="start" font-weight="normal">observed median 13.5</text>
+  <line x1="520.0" y1="250.0" x2="730.0" y2="250.0" stroke="#4f5b78" stroke-width="1"/>
+  <rect x="520.5" y="246.8" width="7.8" height="3.2" fill="#9fb0ff" opacity="1"/>
+  <rect x="529.2" y="243.2" width="7.8" height="6.8" fill="#9fb0ff" opacity="1"/>
+  <rect x="538.0" y="243.2" width="7.8" height="6.8" fill="#9fb0ff" opacity="1"/>
+  <rect x="546.8" y="239.4" width="7.8" height="10.6" fill="#9fb0ff" opacity="1"/>
+  <rect x="555.5" y="221.4" width="7.8" height="28.6" fill="#9fb0ff" opacity="1"/>
+  <rect x="564.2" y="216.4" width="7.8" height="33.6" fill="#9fb0ff" opacity="1"/>
+  <rect x="573.0" y="191.7" width="7.8" height="58.3" fill="#9fb0ff" opacity="1"/>
+  <rect x="581.8" y="161.0" width="7.8" height="89.0" fill="#9fb0ff" opacity="1"/>
+  <rect x="590.5" y="151.0" width="7.8" height="99.0" fill="#9fb0ff" opacity="1"/>
+  <rect x="599.2" y="132.7" width="7.8" height="117.3" fill="#9fb0ff" opacity="1"/>
+  <rect x="608.0" y="119.7" width="7.8" height="130.3" fill="#9fb0ff" opacity="1"/>
+  <rect x="616.8" y="105.6" width="7.8" height="144.4" fill="#9fb0ff" opacity="1"/>
+  <rect x="625.5" y="105.6" width="7.8" height="144.4" fill="#9fb0ff" opacity="1"/>
+  <rect x="634.2" y="100.0" width="7.8" height="150.0" fill="#9fb0ff" opacity="1"/>
+  <rect x="643.0" y="127.7" width="7.8" height="122.3" fill="#9fb0ff" opacity="1"/>
+  <rect x="651.8" y="157.2" width="7.8" height="92.8" fill="#9fb0ff" opacity="1"/>
+  <rect x="660.5" y="169.5" width="7.8" height="80.5" fill="#9fb0ff" opacity="1"/>
+  <rect x="669.2" y="189.6" width="7.8" height="60.4" fill="#9fb0ff" opacity="1"/>
+  <rect x="678.0" y="210.2" width="7.8" height="39.8" fill="#9fb0ff" opacity="1"/>
+  <rect x="686.8" y="222.6" width="7.8" height="27.4" fill="#9fb0ff" opacity="1"/>
+  <rect x="695.5" y="236.1" width="7.8" height="13.9" fill="#9fb0ff" opacity="1"/>
+  <rect x="704.2" y="243.5" width="7.8" height="6.5" fill="#9fb0ff" opacity="1"/>
+  <rect x="713.0" y="245.9" width="7.8" height="4.1" fill="#9fb0ff" opacity="1"/>
+  <rect x="721.8" y="248.8" width="7.8" height="1.2" fill="#9fb0ff" opacity="1"/>
+  <rect x="520.5" y="249.7" width="7.8" height="0.3" fill="#2740f0" opacity="0.85"/>
+  <rect x="529.2" y="249.7" width="7.8" height="0.3" fill="#2740f0" opacity="0.85"/>
+  <rect x="538.0" y="249.4" width="7.8" height="0.6" fill="#2740f0" opacity="0.85"/>
+  <rect x="546.8" y="248.5" width="7.8" height="1.5" fill="#2740f0" opacity="0.85"/>
+  <rect x="555.5" y="244.7" width="7.8" height="5.3" fill="#2740f0" opacity="0.85"/>
+  <rect x="564.2" y="243.5" width="7.8" height="6.5" fill="#2740f0" opacity="0.85"/>
+  <rect x="573.0" y="238.2" width="7.8" height="11.8" fill="#2740f0" opacity="0.85"/>
+  <rect x="581.8" y="222.9" width="7.8" height="27.1" fill="#2740f0" opacity="0.85"/>
+  <rect x="590.5" y="205.5" width="7.8" height="44.5" fill="#2740f0" opacity="0.85"/>
+  <rect x="599.2" y="187.8" width="7.8" height="62.2" fill="#2740f0" opacity="0.85"/>
+  <rect x="608.0" y="166.3" width="7.8" height="83.7" fill="#2740f0" opacity="0.85"/>
+  <rect x="616.8" y="143.3" width="7.8" height="106.7" fill="#2740f0" opacity="0.85"/>
+  <rect x="625.5" y="138.0" width="7.8" height="112.0" fill="#2740f0" opacity="0.85"/>
+  <rect x="634.2" y="116.2" width="7.8" height="133.8" fill="#2740f0" opacity="0.85"/>
+  <rect x="643.0" y="137.7" width="7.8" height="112.3" fill="#2740f0" opacity="0.85"/>
+  <rect x="651.8" y="162.5" width="7.8" height="87.5" fill="#2740f0" opacity="0.85"/>
+  <rect x="660.5" y="172.8" width="7.8" height="77.2" fill="#2740f0" opacity="0.85"/>
+  <rect x="669.2" y="193.1" width="7.8" height="56.9" fill="#2740f0" opacity="0.85"/>
+  <rect x="678.0" y="210.2" width="7.8" height="39.8" fill="#2740f0" opacity="0.85"/>
+  <rect x="686.8" y="223.5" width="7.8" height="26.5" fill="#2740f0" opacity="0.85"/>
+  <rect x="695.5" y="236.1" width="7.8" height="13.9" fill="#2740f0" opacity="0.85"/>
+  <rect x="704.2" y="243.5" width="7.8" height="6.5" fill="#2740f0" opacity="0.85"/>
+  <rect x="713.0" y="246.2" width="7.8" height="3.8" fill="#2740f0" opacity="0.85"/>
+  <rect x="721.8" y="248.8" width="7.8" height="1.2" fill="#2740f0" opacity="0.85"/>
+  <line x1="520.0" y1="250.0" x2="520.0" y2="254.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="520.0" y="267.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">2</text>
+  <line x1="572.2" y1="250.0" x2="572.2" y2="254.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="572.2" y="267.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">5</text>
+  <line x1="611.6" y1="250.0" x2="611.6" y2="254.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="611.6" y="267.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">10</text>
+  <line x1="651.1" y1="250.0" x2="651.1" y2="254.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="651.1" y="267.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">20</text>
+  <line x1="703.2" y1="250.0" x2="703.2" y2="254.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="703.2" y="267.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">50</text>
+  <text x="625.0" y="284.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">Income, million VND (log scale)</text>
+  <text x="520.0" y="66.0" font-size="14" fill="#101a33" text-anchor="start" font-weight="600">MNAR</text>
+  <text x="520.0" y="84.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="normal">low earners hide income</text>
+  <line x1="625.7" y1="96.0" x2="625.7" y2="250.0" stroke="#101a33" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="636.9" y1="96.0" x2="636.9" y2="250.0" stroke="#e5484d" stroke-width="2"/>
+  <text x="520.0" y="304.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal">true median 12.8</text>
+  <text x="520.0" y="321.0" font-size="12" fill="#e5484d" text-anchor="start" font-weight="normal">observed median 15.6</text>
+  <text x="30.0" y="350.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="normal">Dashed line: true median. Red line: median of the values that survive.</text>
+</svg>

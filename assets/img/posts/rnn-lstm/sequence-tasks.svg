@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Four sequence task shapes: one-to-many, many-to-one, many-to-many with equal length, and encoder-decoder with different lengths">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#4f5b78"/>
+    </marker>
+  </defs>
+  <rect width="760" height="300" rx="16" fill="#f7f8fc"/>
+
+  <!-- panel frames -->
+  <g fill="#fff" stroke="#d3d9e6" stroke-width="1.5">
+    <rect x="12" y="14" width="174" height="272" rx="12"/>
+    <rect x="198" y="14" width="174" height="272" rx="12"/>
+    <rect x="384" y="14" width="174" height="272" rx="12"/>
+    <rect x="570" y="14" width="178" height="272" rx="12"/>
+  </g>
+  <g font-size="14" font-weight="700" fill="#101a33" text-anchor="middle">
+    <text x="99" y="40">One-to-many</text>
+    <text x="285" y="40">Many-to-one</text>
+    <text x="471" y="40">Many-to-many</text>
+    <text x="659" y="40">Encoder–decoder</text>
+  </g>
+  <g font-size="12" fill="#4f5b78" text-anchor="middle">
+    <text x="99" y="60">one input, a sequence out</text>
+    <text x="285" y="60">a sequence in, one label</text>
+    <text x="471" y="60">one output per step</text>
+    <text x="659" y="60">read all, then generate</text>
+  </g>
+
+  <!-- shared style: outputs (yellow) y 84-108, cells (blue) y 130-160, inputs (light) y 184-208 -->
+  <!-- Panel 1: cells at 52, 99, 146 -->
+  <g fill="#fff" stroke="#2740f0" stroke-width="2">
+    <rect x="39" y="130" width="26" height="30" rx="6"/><rect x="86" y="130" width="26" height="30" rx="6"/><rect x="133" y="130" width="26" height="30" rx="6"/>
+  </g>
+  <g fill="#9fb0ff"><rect x="39" y="184" width="26" height="24" rx="5"/></g>
+  <g fill="#ffd166"><rect x="39" y="84" width="26" height="24" rx="5"/><rect x="86" y="84" width="26" height="24" rx="5"/><rect x="133" y="84" width="26" height="24" rx="5"/></g>
+  <g stroke="#4f5b78" stroke-width="1.5" marker-end="url(#a)">
+    <path d="M65 145H84"/><path d="M112 145H131"/>
+    <path d="M52 184V162"/>
+    <path d="M52 130V110"/><path d="M99 130V110"/><path d="M146 130V110"/>
+  </g>
+
+  <!-- Panel 2: cells at 238, 285, 332 -->
+  <g fill="#fff" stroke="#2740f0" stroke-width="2">
+    <rect x="225" y="130" width="26" height="30" rx="6"/><rect x="272" y="130" width="26" height="30" rx="6"/><rect x="319" y="130" width="26" height="30" rx="6"/>
+  </g>
+  <g fill="#9fb0ff"><rect x="225" y="184" width="26" height="24" rx="5"/><rect x="272" y="184" width="26" height="24" rx="5"/><rect x="319" y="184" width="26" height="24" rx="5"/></g>
+  <g fill="#ffd166"><rect x="319" y="84" width="26" height="24" rx="5"/></g>
+  <g stroke="#4f5b78" stroke-width="1.5" marker-end="url(#a)">
+    <path d="M251 145H270"/><path d="M298 145H317"/>
+    <path d="M238 184V162"/><path d="M285 184V162"/><path d="M332 184V162"/>
+    <path d="M332 130V110"/>
+  </g>
+
+  <!-- Panel 3: cells at 424, 471, 518 -->
+  <g fill="#fff" stroke="#2740f0" stroke-width="2">
+    <rect x="411" y="130" width="26" height="30" rx="6"/><rect x="458" y="130" width="26" height="30" rx="6"/><rect x="505" y="130" width="26" height="30" rx="6"/>
+  </g>
+  <g fill="#9fb0ff"><rect x="411" y="184" width="26" height="24" rx="5"/><rect x="458" y="184" width="26" height="24" rx="5"/><rect x="505" y="184" width="26" height="24" rx="5"/></g>
+  <g fill="#ffd166"><rect x="411" y="84" width="26" height="24" rx="5"/><rect x="458" y="84" width="26" height="24" rx="5"/><rect x="505" y="84" width="26" height="24" rx="5"/></g>
+  <g stroke="#4f5b78" stroke-width="1.5" marker-end="url(#a)">
+    <path d="M437 145H456"/><path d="M484 145H503"/>
+    <path d="M424 184V162"/><path d="M471 184V162"/><path d="M518 184V162"/>
+    <path d="M424 130V110"/><path d="M471 130V110"/><path d="M518 130V110"/>
+  </g>
+
+  <!-- Panel 4: encoder cells at 594, 626, 658; decoder cells at 694, 726 -->
+  <g fill="#fff" stroke="#2740f0" stroke-width="2">
+    <rect x="583" y="130" width="22" height="30" rx="6"/><rect x="615" y="130" width="22" height="30" rx="6"/><rect x="647" y="130" width="22" height="30" rx="6"/>
+  </g>
+  <g fill="#fff" stroke="#e5484d" stroke-width="2">
+    <rect x="683" y="130" width="22" height="30" rx="6"/><rect x="715" y="130" width="22" height="30" rx="6"/>
+  </g>
+  <g fill="#9fb0ff"><rect x="583" y="184" width="22" height="24" rx="5"/><rect x="615" y="184" width="22" height="24" rx="5"/><rect x="647" y="184" width="22" height="24" rx="5"/></g>
+  <g fill="#ffd166"><rect x="683" y="84" width="22" height="24" rx="5"/><rect x="715" y="84" width="22" height="24" rx="5"/></g>
+  <g stroke="#4f5b78" stroke-width="1.5" marker-end="url(#a)">
+    <path d="M605 145H613"/><path d="M637 145H645"/><path d="M705 145H713"/>
+    <path d="M594 184V162"/><path d="M626 184V162"/><path d="M658 184V162"/>
+    <path d="M694 130V110"/><path d="M726 130V110"/>
+  </g>
+  <path d="M669 145H681" stroke="#e5484d" stroke-width="2" marker-end="url(#a)"/>
+  <g font-size="11" fill="#4f5b78" text-anchor="middle">
+    <text x="626" y="124">encoder</text><text x="710" y="176">decoder</text>
+  </g>
+
+  <!-- examples -->
+  <g font-size="12" fill="#101a33" text-anchor="middle">
+    <text x="99" y="240">Image captioning</text><text x="99" y="260">Music from a seed note</text>
+    <text x="285" y="240">Review sentiment</text><text x="285" y="260">Sensor fault detection</text>
+    <text x="471" y="240">Named entity tagging</text><text x="471" y="260">Per-frame video labels</text>
+    <text x="659" y="240">Machine translation</text><text x="659" y="260">Text summarization</text>
+  </g>
+</svg>

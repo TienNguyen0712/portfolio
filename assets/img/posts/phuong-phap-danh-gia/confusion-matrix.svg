@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" width="760" height="370" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Confusion matrix with TP 30, FP 10, FN 20, TN 40 and how Precision, Recall and Accuracy are computed">
+  <rect width="760" height="370" rx="16" fill="#f7f8fc"/>
+
+  <!-- column headers: actual -->
+  <g font-size="14" font-weight="700" fill="#101a33" text-anchor="middle">
+    <text x="335" y="40">Actual: Churned</text>
+    <text x="505" y="40">Actual: Stayed</text>
+  </g>
+  <!-- row headers: predicted -->
+  <g font-size="14" font-weight="700" fill="#101a33" text-anchor="end">
+    <text x="238" y="125">Predicted: Churn</text>
+    <text x="238" y="235">Predicted: Stay</text>
+  </g>
+
+  <!-- cells -->
+  <g text-anchor="middle">
+    <rect x="252" y="56" width="166" height="106" rx="10" fill="#2740f0"/>
+    <text x="335" y="104" font-size="30" font-weight="700" fill="#fff">30</text>
+    <text x="335" y="132" font-size="13" fill="#dfe5ff">TP: churn caught</text>
+
+    <rect x="422" y="56" width="166" height="106" rx="10" fill="#fde2e3"/>
+    <text x="505" y="104" font-size="30" font-weight="700" fill="#c4302b">10</text>
+    <text x="505" y="132" font-size="13" fill="#7a2420">FP: false alarm</text>
+
+    <rect x="252" y="166" width="166" height="106" rx="10" fill="#fff1cc"/>
+    <text x="335" y="214" font-size="30" font-weight="700" fill="#8a5a00">20</text>
+    <text x="335" y="242" font-size="13" fill="#6b4600">FN: churn missed</text>
+
+    <rect x="422" y="166" width="166" height="106" rx="10" fill="#dcf3e6"/>
+    <text x="505" y="214" font-size="30" font-weight="700" fill="#1f7a45">40</text>
+    <text x="505" y="242" font-size="13" fill="#185f36">TN: stay, correct</text>
+  </g>
+
+  <!-- precision: across the predicted-positive row -->
+  <path d="M600 60v98" stroke="#2740f0" stroke-width="3" stroke-linecap="round"/>
+  <text x="614" y="98" font-size="15" font-weight="700" fill="#2740f0">Precision</text>
+  <text x="614" y="120" font-size="13" fill="#101a33">30 / (30 + 10)</text>
+  <text x="614" y="140" font-size="13" font-weight="700" fill="#101a33">= 75%</text>
+
+  <!-- recall: down the actual-positive column -->
+  <path d="M256 286h158" stroke="#2740f0" stroke-width="3" stroke-linecap="round"/>
+  <text x="335" y="310" font-size="15" font-weight="700" fill="#2740f0" text-anchor="middle">Recall</text>
+  <text x="335" y="331" font-size="13" fill="#101a33" text-anchor="middle">30 / (30 + 20) = 60%</text>
+
+  <!-- accuracy: the diagonal -->
+  <text x="614" y="214" font-size="15" font-weight="700" fill="#101a33">Accuracy</text>
+  <text x="614" y="236" font-size="13" fill="#101a33">(30 + 40) / 100</text>
+  <text x="614" y="256" font-size="13" font-weight="700" fill="#101a33">= 70%</text>
+
+  <text x="20" y="352" font-size="12" fill="#4f5b78">Rows = model prediction, columns = actual. Read Precision across the row, Recall down the column.</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 335" width="760" height="335" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Conversion rate of the old and new layout. Desktop 15.0% vs 16.0%, mobile 5.0% vs 6.0%, but all users 13.0% vs 8.0% because the new layout was shown mostly to mobile users.">
+  <rect width="760" height="335" rx="16" fill="#f7f8fc"/>
+  <text x="30.0" y="32.0" font-size="14" fill="#101a33" text-anchor="start" font-weight="600">Simpson's paradox: the new layout wins in every segment but loses overall</text>
+  <rect x="510" y="48" width="14" height="14" rx="3" fill="#9fb0ff"/>
+  <text x="530.0" y="60.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal">Old layout</text>
+  <rect x="615" y="48" width="14" height="14" rx="3" fill="#2740f0"/>
+  <text x="635.0" y="60.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal">New layout</text>
+  <line x1="80.0" y1="280.0" x2="720.0" y2="280.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="72.0" y="284.0" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">0%</text>
+  <line x1="80.0" y1="230.0" x2="720.0" y2="230.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="72.0" y="234.0" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">5%</text>
+  <line x1="80.0" y1="180.0" x2="720.0" y2="180.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="72.0" y="184.0" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">10%</text>
+  <line x1="80.0" y1="130.0" x2="720.0" y2="130.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="72.0" y="134.0" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">15%</text>
+  <line x1="80.0" y1="80.0" x2="720.0" y2="80.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="72.0" y="84.0" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">20%</text>
+  <rect x="128.7" y="130.0" width="54" height="150.0" rx="4" fill="#9fb0ff"/>
+  <text x="155.7" y="124.0" font-size="12" fill="#101a33" text-anchor="middle" font-weight="600">15.0%</text>
+  <rect x="190.7" y="120.0" width="54" height="160.0" rx="4" fill="#2740f0"/>
+  <text x="217.7" y="114.0" font-size="12" fill="#101a33" text-anchor="middle" font-weight="600">16.0%</text>
+  <text x="186.7" y="94.0" font-size="14" fill="#2740f0" text-anchor="middle" font-weight="700">+1.0 pp</text>
+  <text x="186.7" y="300.0" font-size="13" fill="#101a33" text-anchor="middle" font-weight="600">Desktop</text>
+  <text x="186.7" y="317.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">old 8,000 · new 2,000 users</text>
+  <rect x="342.0" y="230.0" width="54" height="50.0" rx="4" fill="#9fb0ff"/>
+  <text x="369.0" y="224.0" font-size="12" fill="#101a33" text-anchor="middle" font-weight="600">5.0%</text>
+  <rect x="404.0" y="220.0" width="54" height="60.0" rx="4" fill="#2740f0"/>
+  <text x="431.0" y="214.0" font-size="12" fill="#101a33" text-anchor="middle" font-weight="600">6.0%</text>
+  <text x="400.0" y="194.0" font-size="14" fill="#2740f0" text-anchor="middle" font-weight="700">+1.0 pp</text>
+  <text x="400.0" y="300.0" font-size="13" fill="#101a33" text-anchor="middle" font-weight="600">Mobile</text>
+  <text x="400.0" y="317.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">old 2,000 · new 8,000 users</text>
+  <line x1="506.7" y1="80.0" x2="506.7" y2="280.0" stroke="#4f5b78" stroke-width="1" stroke-dasharray="4 4"/>
+  <rect x="555.3" y="150.0" width="54" height="130.0" rx="4" fill="#9fb0ff"/>
+  <text x="582.3" y="144.0" font-size="12" fill="#101a33" text-anchor="middle" font-weight="600">13.0%</text>
+  <rect x="617.3" y="200.0" width="54" height="80.0" rx="4" fill="#2740f0"/>
+  <text x="644.3" y="194.0" font-size="12" fill="#101a33" text-anchor="middle" font-weight="600">8.0%</text>
+  <text x="613.3" y="124.0" font-size="14" fill="#e5484d" text-anchor="middle" font-weight="700">−5.0 pp</text>
+  <text x="613.3" y="300.0" font-size="13" fill="#101a33" text-anchor="middle" font-weight="600">All users</text>
+  <text x="613.3" y="317.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">old 10,000 · new 10,000 users</text>
+  <text x="26.0" y="180.0" font-size="13" fill="#4f5b78" text-anchor="middle" font-weight="normal" transform="rotate(-90 26.0 180.0)">Conversion rate</text>
+</svg>

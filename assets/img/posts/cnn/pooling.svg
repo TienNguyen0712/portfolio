@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 342" width="760" height="342" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Max pooling and average pooling of a 4 by 4 feature map with 2 by 2 windows">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4f5b78"/></marker></defs>
+  <rect width="760" height="342" rx="16" fill="#f7f8fc"/>
+  <text x="380" y="32" font-size="15" fill="#101a33" text-anchor="middle" font-weight="700">2×2 pooling with stride 2: each window becomes one number</text>
+  <rect x="50" y="60" width="50" height="50" fill="#dfe5ff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="75" y="90.25" font-size="15" fill="#101a33" text-anchor="middle">3</text>
+  <rect x="100" y="60" width="50" height="50" fill="#dfe5ff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="125" y="90.25" font-size="15" fill="#101a33" text-anchor="middle">0</text>
+  <rect x="150" y="60" width="50" height="50" fill="#fff1cc" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="175" y="90.25" font-size="15" fill="#101a33" text-anchor="middle">4</text>
+  <rect x="200" y="60" width="50" height="50" fill="#fff1cc" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="225" y="90.25" font-size="15" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="50" y="110" width="50" height="50" fill="#dfe5ff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="75" y="140.25" font-size="15" fill="#101a33" text-anchor="middle">2</text>
+  <rect x="100" y="110" width="50" height="50" fill="#dfe5ff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="125" y="140.25" font-size="15" fill="#2740f0" text-anchor="middle" font-weight="700">8</text>
+  <rect x="150" y="110" width="50" height="50" fill="#fff1cc" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="175" y="140.25" font-size="15" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="200" y="110" width="50" height="50" fill="#fff1cc" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="225" y="140.25" font-size="15" fill="#2740f0" text-anchor="middle" font-weight="700">6</text>
+  <rect x="50" y="160" width="50" height="50" fill="#fbdcdd" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="75" y="190.25" font-size="15" fill="#101a33" text-anchor="middle">5</text>
+  <rect x="100" y="160" width="50" height="50" fill="#fbdcdd" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="125" y="190.25" font-size="15" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="150" y="160" width="50" height="50" fill="#e6e9f1" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="175" y="190.25" font-size="15" fill="#101a33" text-anchor="middle">0</text>
+  <rect x="200" y="160" width="50" height="50" fill="#e6e9f1" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="225" y="190.25" font-size="15" fill="#101a33" text-anchor="middle">2</text>
+  <rect x="50" y="210" width="50" height="50" fill="#fbdcdd" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="75" y="240.25" font-size="15" fill="#2740f0" text-anchor="middle" font-weight="700">7</text>
+  <rect x="100" y="210" width="50" height="50" fill="#fbdcdd" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="125" y="240.25" font-size="15" fill="#101a33" text-anchor="middle">3</text>
+  <rect x="150" y="210" width="50" height="50" fill="#e6e9f1" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="175" y="240.25" font-size="15" fill="#2740f0" text-anchor="middle" font-weight="700">9</text>
+  <rect x="200" y="210" width="50" height="50" fill="#e6e9f1" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="225" y="240.25" font-size="15" fill="#101a33" text-anchor="middle">4</text>
+  <path d="M150 60V260M50 160H250" stroke="#101a33" stroke-width="2.5"/>
+  <text x="150" y="284" font-size="13" fill="#4f5b78" text-anchor="middle">Feature map (4×4)</text>
+  <path d="M270 128H384" stroke="#4f5b78" stroke-width="1.8" marker-end="url(#ar)"/>
+  <path d="M270 222H600C630 222 642 220 642 212" stroke="#4f5b78" stroke-width="1.8" fill="none" marker-end="url(#ar)"/>
+  <text x="326" y="120" font-size="12" fill="#4f5b78" text-anchor="middle">max</text>
+  <text x="326" y="214" font-size="12" fill="#4f5b78" text-anchor="middle">average</text>
+  <rect x="396" y="84" width="44" height="44" fill="#dfe5ff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="418" y="111.25" font-size="15" fill="#2740f0" text-anchor="middle" font-weight="700">8</text>
+  <rect x="440" y="84" width="44" height="44" fill="#fff1cc" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="462" y="111.25" font-size="15" fill="#2740f0" text-anchor="middle" font-weight="700">6</text>
+  <rect x="396" y="128" width="44" height="44" fill="#fbdcdd" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="418" y="155.25" font-size="15" fill="#2740f0" text-anchor="middle" font-weight="700">7</text>
+  <rect x="440" y="128" width="44" height="44" fill="#e6e9f1" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="462" y="155.25" font-size="15" fill="#2740f0" text-anchor="middle" font-weight="700">9</text>
+  <text x="440" y="72" font-size="13" fill="#4f5b78" text-anchor="middle">Max pooling</text>
+  <rect x="584" y="84" width="58" height="58" fill="#dfe5ff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="613" y="117.9" font-size="14" fill="#101a33" text-anchor="middle">3.25</text>
+  <rect x="642" y="84" width="58" height="58" fill="#fff1cc" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="671" y="117.9" font-size="14" fill="#101a33" text-anchor="middle">3</text>
+  <rect x="584" y="142" width="58" height="58" fill="#fbdcdd" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="613" y="175.9" font-size="14" fill="#101a33" text-anchor="middle">4</text>
+  <rect x="642" y="142" width="58" height="58" fill="#e6e9f1" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="671" y="175.9" font-size="14" fill="#101a33" text-anchor="middle">3.75</text>
+  <text x="642" y="72" font-size="13" fill="#4f5b78" text-anchor="middle">Average pooling</text>
+  <text x="380" y="322" font-size="12" fill="#4f5b78" text-anchor="middle">No weights to learn. Height and width are halved. A peak that moves inside its window keeps the same max.</text>
+</svg>

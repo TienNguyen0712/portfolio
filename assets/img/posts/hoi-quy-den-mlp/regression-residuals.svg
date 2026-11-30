@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" width="760" height="370" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Scatter of six days of temperature versus iced drinks sold, the least squares line with red residuals, and a flatter dashed line after adding one outlier">
+  <rect width="760" height="370" rx="16" fill="#f7f8fc"/>
+  <rect x="80" y="30" width="420" height="290" fill="#fff" stroke="#d3d9e6"/>
+  <line x1="80.0" y1="320.0" x2="80.0" y2="324.0" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="80.0" y="337.0" font-size="11" fill="#4f5b78" text-anchor="middle">22</text>
+  <line x1="164.0" y1="320.0" x2="164.0" y2="324.0" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="164.0" y="337.0" font-size="11" fill="#4f5b78" text-anchor="middle">25</text>
+  <line x1="248.0" y1="320.0" x2="248.0" y2="324.0" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="248.0" y="337.0" font-size="11" fill="#4f5b78" text-anchor="middle">28</text>
+  <line x1="332.0" y1="320.0" x2="332.0" y2="324.0" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="332.0" y="337.0" font-size="11" fill="#4f5b78" text-anchor="middle">31</text>
+  <line x1="416.0" y1="320.0" x2="416.0" y2="324.0" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="416.0" y="337.0" font-size="11" fill="#4f5b78" text-anchor="middle">34</text>
+  <line x1="500.0" y1="320.0" x2="500.0" y2="324.0" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="500.0" y="337.0" font-size="11" fill="#4f5b78" text-anchor="middle">37</text>
+  <line x1="76.0" y1="320.0" x2="80.0" y2="320.0" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="73.0" y="324.0" font-size="11" fill="#4f5b78" text-anchor="end">30</text>
+  <line x1="76.0" y1="255.6" x2="80.0" y2="255.6" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="73.0" y="259.6" font-size="11" fill="#4f5b78" text-anchor="end">50</text>
+  <line x1="76.0" y1="191.1" x2="80.0" y2="191.1" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="73.0" y="195.1" font-size="11" fill="#4f5b78" text-anchor="end">70</text>
+  <line x1="76.0" y1="126.7" x2="80.0" y2="126.7" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="73.0" y="130.7" font-size="11" fill="#4f5b78" text-anchor="end">90</text>
+  <line x1="76.0" y1="62.2" x2="80.0" y2="62.2" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="73.0" y="66.2" font-size="11" fill="#4f5b78" text-anchor="end">110</text>
+  <text x="290.0" y="354.0" font-size="12" fill="#101a33" text-anchor="middle">Temperature (°C)</text>
+  <text x="42.0" y="175.0" font-size="12" fill="#101a33" text-anchor="middle" transform="rotate(-90 42.0 175.0)">Iced drinks sold</text>
+  <path d="M94.0 219.7 L486.0 184.4" fill="none" stroke="#4f5b78" stroke-width="2" stroke-dasharray="6 5"/>
+  <path d="M94.0 296.2 L486.0 162.2" fill="none" stroke="#2740f0" stroke-width="2.5"/>
+  <line x1="136.0" y1="281.3" x2="136.0" y2="281.9" stroke="#e5484d" stroke-width="1.6"/>
+  <circle cx="136.0" cy="281.3" r="5" fill="#101a33" stroke="#fff" stroke-width="1.5"/>
+  <line x1="220.0" y1="255.6" x2="220.0" y2="253.1" stroke="#e5484d" stroke-width="1.6"/>
+  <circle cx="220.0" cy="255.6" r="5" fill="#101a33" stroke="#fff" stroke-width="1.5"/>
+  <line x1="276.0" y1="229.8" x2="276.0" y2="234.0" stroke="#e5484d" stroke-width="1.6"/>
+  <circle cx="276.0" cy="229.8" r="5" fill="#101a33" stroke="#fff" stroke-width="1.5"/>
+  <line x1="332.0" y1="220.1" x2="332.0" y2="214.8" stroke="#e5484d" stroke-width="1.6"/>
+  <circle cx="332.0" cy="220.1" r="5" fill="#101a33" stroke="#fff" stroke-width="1.5"/>
+  <line x1="388.0" y1="191.1" x2="388.0" y2="195.7" stroke="#e5484d" stroke-width="1.6"/>
+  <circle cx="388.0" cy="191.1" r="5" fill="#101a33" stroke="#fff" stroke-width="1.5"/>
+  <line x1="444.0" y1="178.2" x2="444.0" y2="176.6" stroke="#e5484d" stroke-width="1.6"/>
+  <circle cx="444.0" cy="178.2" r="5" fill="#101a33" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="192.0" cy="62.2" r="6" fill="#ffd166" stroke="#101a33" stroke-width="1.5"/>
+  <text x="202.0" y="66.2" font-size="11" fill="#101a33" text-anchor="start">festival day (26, 110)</text>
+  <line x1="525.0" y1="60.0" x2="553.0" y2="60.0" stroke="#2740f0" stroke-width="2.5"/>
+  <text x="561.0" y="64.0" font-size="12" fill="#101a33" text-anchor="start">fit on 6 normal days</text>
+  <text x="561.0" y="81.0" font-size="12" fill="#2740f0" text-anchor="start" font-weight="700">y = 2.97x − 29.47</text>
+  <line x1="525.0" y1="108.0" x2="553.0" y2="108.0" stroke="#4f5b78" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="561.0" y="112.0" font-size="12" fill="#101a33" text-anchor="start">refit with the outlier</text>
+  <text x="561.0" y="129.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="700">y = 0.78x + 43.50</text>
+  <line x1="539.0" y1="150.0" x2="539.0" y2="170.0" stroke="#e5484d" stroke-width="1.6"/>
+  <text x="561.0" y="165.0" font-size="12" fill="#101a33" text-anchor="start">residual  e = y − ŷ</text>
+  <circle cx="539.0" cy="190.0" r="6" fill="#ffd166" stroke="#101a33" stroke-width="1.5"/>
+  <text x="561.0" y="194.0" font-size="12" fill="#101a33" text-anchor="start">one bad row</text>
+  <text x="525.0" y="232.0" font-size="12" fill="#4f5b78" text-anchor="start">MSE squares each residual,</text>
+  <text x="525.0" y="250.0" font-size="12" fill="#4f5b78" text-anchor="start">so the outlier alone carries</text>
+  <text x="525.0" y="268.0" font-size="12" fill="#4f5b78" text-anchor="start">74% of the refit's squared error</text>
+  <text x="525.0" y="286.0" font-size="12" fill="#4f5b78" text-anchor="start">and flattens the slope.</text>
+</svg>

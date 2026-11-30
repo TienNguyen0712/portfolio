@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "phuong-phap-danh-gia",
+    "file": "content/posts/phuong-phap-danh-gia.md"
+  },
+
+  {
+    "slug": "thay-doi-mo-hinh",
+    "file": "content/posts/thay-doi-mo-hinh.md"
+  },
+
+  {
+    "slug": "mo-hinh-suy-giam",
+    "file": "content/posts/mo-hinh-suy-giam.md"
+  },
+
+  {
+    "slug": "xac-suat-du-doan",
+    "file": "content/posts/xac-suat-du-doan.md"
+  },
+
+  {
+    "slug": "quy-trinh-chan-doan-nguyen-nhan-suy-giam",
+    "file": "content/posts/quy-trinh-chan-doan-nguyen-nhan-suy-giam.md"
+  },
+
+  {
+    "slug": "danh-gia-llm",
+    "file": "content/posts/danh-gia-llm.md"
+  },
+
+  {
+    "slug": "toan-hoc-hoc-sau",
+    "file": "content/posts/toan-hoc-hoc-sau.md"
+  },
+
+  {
+    "slug": "ai-agents",
+    "file": "content/posts/ai-agents.md"
+  },
+
+  {
+    "slug": "transformer",
+    "file": "content/posts/transformer.md"
+  },
+
+  {
+    "slug": "fine-tuning-llm",
+    "file": "content/posts/fine-tuning-llm.md"
+  },
+
+  {
+    "slug": "ensemble-shap",
+    "file": "content/posts/ensemble-shap.md"
+  },
+
+  {
+    "slug": "xac-suat-va-suy-luan",
+    "file": "content/posts/xac-suat-va-suy-luan.md"
+  },
+
+  {
+    "slug": "hoi-quy-den-mlp",
+    "file": "content/posts/hoi-quy-den-mlp.md"
+  },
+
+  {
+    "slug": "huan-luyen-mang-sau",
+    "file": "content/posts/huan-luyen-mang-sau.md"
+  },
+
+  {
+    "slug": "cnn",
+    "file": "content/posts/cnn.md"
+  },
+
+  {
+    "slug": "rnn-lstm",
+    "file": "content/posts/rnn-lstm.md"
+  },
+
+  {
+    "slug": "a-b-testing",
+    "file": "content/posts/a-b-testing.md"
+  },
+
+  {
+    "slug": "nlp-embedding-bert",
+    "file": "content/posts/nlp-embedding-bert.md"
+  },
+
+  {
+    "slug": "sql-data-science",
+    "file": "content/posts/sql-data-science.md"
+  },
+
+  {
+    "slug": "feature-engineering",
+    "file": "content/posts/feature-engineering.md"
+  },
+
+  {
+    "slug": "du-lieu-mat-can-bang",
+    "file": "content/posts/du-lieu-mat-can-bang.md"
+  },
+
+  {
+    "slug": "toi-uu-sieu-tham-so",
+    "file": "content/posts/toi-uu-sieu-tham-so.md"
+  },
+
+  {
+    "slug": "toi-uu-suy-luan-llm",
+    "file": "content/posts/toi-uu-suy-luan-llm.md"
+  },
+
+  {
+    "slug": "thi-giac-may-tinh",
+    "file": "content/posts/thi-giac-may-tinh.md"
+  },
+
+  {
+    "slug": "mo-hinh-sinh",
+    "file": "content/posts/mo-hinh-sinh.md"
+  },
+
+  {
+    "slug": "he-goi-y",
+    "file": "content/posts/he-goi-y.md"
+  },
+
+  {
+    "slug": "thong-ke-bayes",
+    "file": "content/posts/thong-ke-bayes.md"
+  },
+
+  {
+    "slug": "hoc-tang-cuong",
+    "file": "content/posts/hoc-tang-cuong.md"
+  },
+
+  {
+    "slug": "truc-quan-hoa-du-lieu",
+    "file": "content/posts/truc-quan-hoa-du-lieu.md"
+  }
+]

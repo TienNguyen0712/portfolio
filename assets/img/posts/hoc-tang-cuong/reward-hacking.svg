@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Proxy reward and true reward as the policy moves away from the reference model. The proxy keeps rising; the true reward peaks and then falls: reward hacking.">
+  <rect width="760" height="380" rx="16" fill="#f7f8fc"/>
+  <text x="30.0" y="32.0" font-size="14" fill="#101a33" text-anchor="start" font-weight="600">Optimizing a learned reward: proxy keeps rising, true reward turns down</text>
+  <line x1="90.0" y1="300.0" x2="600.0" y2="300.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="82.0" y="304.0" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">0</text>
+  <line x1="90.0" y1="238.8" x2="600.0" y2="238.8" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="82.0" y="242.8" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">1</text>
+  <line x1="90.0" y1="177.5" x2="600.0" y2="177.5" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="82.0" y="181.5" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">2</text>
+  <line x1="90.0" y1="116.2" x2="600.0" y2="116.2" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="82.0" y="120.2" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">3</text>
+  <line x1="90.0" y1="55.0" x2="600.0" y2="55.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="82.0" y="59.0" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">4</text>
+  <line x1="90.0" y1="300.0" x2="90.0" y2="305.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="90.0" y="319.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">0</text>
+  <line x1="168.5" y1="300.0" x2="168.5" y2="305.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="168.5" y="319.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">2</text>
+  <line x1="246.9" y1="300.0" x2="246.9" y2="305.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="246.9" y="319.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">4</text>
+  <line x1="325.4" y1="300.0" x2="325.4" y2="305.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="325.4" y="319.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">6</text>
+  <line x1="403.8" y1="300.0" x2="403.8" y2="305.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="403.8" y="319.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">8</text>
+  <line x1="482.3" y1="300.0" x2="482.3" y2="305.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="482.3" y="319.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">10</text>
+  <line x1="560.8" y1="300.0" x2="560.8" y2="305.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="560.8" y="319.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">12</text>
+  <line x1="90.0" y1="300.0" x2="600.0" y2="300.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="345.0" y="338.0" font-size="13" fill="#4f5b78" text-anchor="middle" font-weight="normal">KL(policy || reference), nats</text>
+  <text x="44.0" y="177.5" font-size="13" fill="#4f5b78" text-anchor="middle" font-weight="normal" transform="rotate(-90 44.0 177.5)">Mean reward</text>
+  <path d="M90.0 317.6 L92.7 291.3 L93.3 288.6 L94.0 285.7 L94.9 282.6 L96.0 279.1 L97.3 275.4 L98.8 271.4 L100.7 267.0 L102.9 262.2 L105.6 257.1 L108.8 251.6 L112.6 245.6 L117.3 239.1 L122.8 232.1 L129.5 224.5 L137.6 216.2 L147.3 207.3 L159.1 197.6 L173.2 187.0 L190.3 175.6 L210.5 163.3 L234.3 150.4 L261.5 137.1 L291.3 124.0 L322.4 111.6 L353.1 100.6 L381.9 91.3 L407.4 83.9 L429.1 78.2 L447.1 74.0 L461.7 70.9 L473.5 68.6 L483.0 67.0 L490.8 65.8 L497.4 64.9 L503.2 64.2 L508.4 63.6 L513.4 63.1 L518.2 62.6 L523.1 62.2" fill="none" stroke="#2740f0" stroke-width="2.5"/>
+  <path d="M90.0 294.1 L92.7 267.9 L93.3 265.3 L94.0 262.4 L94.9 259.3 L96.0 255.9 L97.3 252.3 L98.8 248.3 L100.7 244.0 L102.9 239.3 L105.6 234.3 L108.8 228.9 L112.6 223.0 L117.3 216.7 L122.8 210.0 L129.5 202.8 L137.6 195.0 L147.3 186.7 L159.1 177.8 L173.2 168.5 L190.3 158.8 L210.5 148.9 L234.3 139.3 L261.5 130.6 L291.3 123.6 L322.4 118.8 L353.1 116.8 L381.9 117.5 L407.4 120.5 L429.1 125.2 L447.1 131.0 L461.7 137.4 L473.5 143.9 L483.0 150.3 L490.8 156.5 L497.4 162.5 L503.2 168.3 L508.4 173.7 L513.4 179.0 L518.2 183.9 L523.1 188.6" fill="none" stroke="#e5484d" stroke-width="2.5"/>
+  <circle cx="353.1" cy="116.8" r="5" fill="#e5484d"/>
+  <text x="353.1" y="138.8" font-size="12" fill="#e5484d" text-anchor="middle" font-weight="600">true reward peaks at KL 6.7</text>
+  <text x="610.0" y="66.2" font-size="12" fill="#2740f0" text-anchor="start" font-weight="600">proxy 3.88</text>
+  <text x="610.0" y="192.6" font-size="12" fill="#e5484d" text-anchor="start" font-weight="600">true 1.82</text>
+  <text x="30.0" y="358.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal">Small beta lets the policy drift far; it buys proxy reward mostly with longer answers.</text>
+</svg>

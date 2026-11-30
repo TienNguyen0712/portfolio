@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="BERT input as the sum of token, segment and position embeddings, and the masked language modeling objective">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4f5b78"/></marker></defs>
+<rect width="760" height="470" rx="16" fill="#f7f8fc"/>
+<text x="380" y="30" font-size="15" fill="#101a33" text-anchor="middle" font-weight="700">BERT input = token + segment + position embeddings</text>
+<text x="112" y="71.0" font-size="12" fill="#101a33" text-anchor="end" font-weight="700">Tokens</text>
+<text x="112" y="114.0" font-size="12" fill="#4f5b78" text-anchor="end">Token emb.</text>
+<text x="112" y="146.0" font-size="12" fill="#4f5b78" text-anchor="end">+ Segment</text>
+<text x="112" y="178.0" font-size="12" fill="#4f5b78" text-anchor="end">+ Position</text>
+<rect x="124" y="52" width="44" height="30" rx="6" fill="#eef1ff" stroke="#2740f0" stroke-width="1.5"/>
+<text x="146.0" y="71" font-size="11" fill="#101a33" text-anchor="middle">[CLS]</text>
+<rect x="124" y="98" width="44" height="24" rx="5" fill="#dfe4ff" stroke="#9fb0ff"/>
+<text x="146.0" y="114" font-size="11" fill="#2740f0" text-anchor="middle">E</text>
+<rect x="124" y="130" width="44" height="24" rx="5" fill="#fff3cf" stroke="#d3d9e6"/>
+<text x="146.0" y="146" font-size="11" fill="#101a33" text-anchor="middle">A</text>
+<rect x="124" y="162" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6"/>
+<text x="146.0" y="178" font-size="11" fill="#4f5b78" text-anchor="middle">0</text>
+<path d="M146.0 188V204" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="172" y="52" width="44" height="30" rx="6" fill="#fff" stroke="#2740f0" stroke-width="1.5"/>
+<text x="194.0" y="71" font-size="12" fill="#101a33" text-anchor="middle">the</text>
+<rect x="172" y="98" width="44" height="24" rx="5" fill="#dfe4ff" stroke="#9fb0ff"/>
+<text x="194.0" y="114" font-size="11" fill="#2740f0" text-anchor="middle">E</text>
+<rect x="172" y="130" width="44" height="24" rx="5" fill="#fff3cf" stroke="#d3d9e6"/>
+<text x="194.0" y="146" font-size="11" fill="#101a33" text-anchor="middle">A</text>
+<rect x="172" y="162" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6"/>
+<text x="194.0" y="178" font-size="11" fill="#4f5b78" text-anchor="middle">1</text>
+<path d="M194.0 188V204" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="220" y="52" width="44" height="30" rx="6" fill="#fff" stroke="#2740f0" stroke-width="1.5"/>
+<text x="242.0" y="71" font-size="12" fill="#101a33" text-anchor="middle">tea</text>
+<rect x="220" y="98" width="44" height="24" rx="5" fill="#dfe4ff" stroke="#9fb0ff"/>
+<text x="242.0" y="114" font-size="11" fill="#2740f0" text-anchor="middle">E</text>
+<rect x="220" y="130" width="44" height="24" rx="5" fill="#fff3cf" stroke="#d3d9e6"/>
+<text x="242.0" y="146" font-size="11" fill="#101a33" text-anchor="middle">A</text>
+<rect x="220" y="162" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6"/>
+<text x="242.0" y="178" font-size="11" fill="#4f5b78" text-anchor="middle">2</text>
+<path d="M242.0 188V204" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="268" y="52" width="44" height="30" rx="6" fill="#fff" stroke="#2740f0" stroke-width="1.5"/>
+<text x="290.0" y="71" font-size="12" fill="#101a33" text-anchor="middle">went</text>
+<rect x="268" y="98" width="44" height="24" rx="5" fill="#dfe4ff" stroke="#9fb0ff"/>
+<text x="290.0" y="114" font-size="11" fill="#2740f0" text-anchor="middle">E</text>
+<rect x="268" y="130" width="44" height="24" rx="5" fill="#fff3cf" stroke="#d3d9e6"/>
+<text x="290.0" y="146" font-size="11" fill="#101a33" text-anchor="middle">A</text>
+<rect x="268" y="162" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6"/>
+<text x="290.0" y="178" font-size="11" fill="#4f5b78" text-anchor="middle">3</text>
+<path d="M290.0 188V204" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="316" y="52" width="44" height="30" rx="6" fill="#ffd166" stroke="#2740f0" stroke-width="1.5"/>
+<text x="338.0" y="71" font-size="11" fill="#101a33" text-anchor="middle">[MASK]</text>
+<rect x="316" y="98" width="44" height="24" rx="5" fill="#dfe4ff" stroke="#9fb0ff"/>
+<text x="338.0" y="114" font-size="11" fill="#2740f0" text-anchor="middle">E</text>
+<rect x="316" y="130" width="44" height="24" rx="5" fill="#fff3cf" stroke="#d3d9e6"/>
+<text x="338.0" y="146" font-size="11" fill="#101a33" text-anchor="middle">A</text>
+<rect x="316" y="162" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6"/>
+<text x="338.0" y="178" font-size="11" fill="#4f5b78" text-anchor="middle">4</text>
+<path d="M338.0 188V204" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="364" y="52" width="44" height="30" rx="6" fill="#eef1ff" stroke="#2740f0" stroke-width="1.5"/>
+<text x="386.0" y="71" font-size="11" fill="#101a33" text-anchor="middle">[SEP]</text>
+<rect x="364" y="98" width="44" height="24" rx="5" fill="#dfe4ff" stroke="#9fb0ff"/>
+<text x="386.0" y="114" font-size="11" fill="#2740f0" text-anchor="middle">E</text>
+<rect x="364" y="130" width="44" height="24" rx="5" fill="#fff3cf" stroke="#d3d9e6"/>
+<text x="386.0" y="146" font-size="11" fill="#101a33" text-anchor="middle">A</text>
+<rect x="364" y="162" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6"/>
+<text x="386.0" y="178" font-size="11" fill="#4f5b78" text-anchor="middle">5</text>
+<path d="M386.0 188V204" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="412" y="52" width="44" height="30" rx="6" fill="#fff" stroke="#2740f0" stroke-width="1.5"/>
+<text x="434.0" y="71" font-size="12" fill="#101a33" text-anchor="middle">so</text>
+<rect x="412" y="98" width="44" height="24" rx="5" fill="#dfe4ff" stroke="#9fb0ff"/>
+<text x="434.0" y="114" font-size="11" fill="#2740f0" text-anchor="middle">E</text>
+<rect x="412" y="130" width="44" height="24" rx="5" fill="#ffe1e2" stroke="#d3d9e6"/>
+<text x="434.0" y="146" font-size="11" fill="#101a33" text-anchor="middle">B</text>
+<rect x="412" y="162" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6"/>
+<text x="434.0" y="178" font-size="11" fill="#4f5b78" text-anchor="middle">6</text>
+<path d="M434.0 188V204" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="460" y="52" width="44" height="30" rx="6" fill="#fff" stroke="#2740f0" stroke-width="1.5"/>
+<text x="482.0" y="71" font-size="12" fill="#101a33" text-anchor="middle">i</text>
+<rect x="460" y="98" width="44" height="24" rx="5" fill="#dfe4ff" stroke="#9fb0ff"/>
+<text x="482.0" y="114" font-size="11" fill="#2740f0" text-anchor="middle">E</text>
+<rect x="460" y="130" width="44" height="24" rx="5" fill="#ffe1e2" stroke="#d3d9e6"/>
+<text x="482.0" y="146" font-size="11" fill="#101a33" text-anchor="middle">B</text>
+<rect x="460" y="162" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6"/>
+<text x="482.0" y="178" font-size="11" fill="#4f5b78" text-anchor="middle">7</text>
+<path d="M482.0 188V204" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="508" y="52" width="44" height="30" rx="6" fill="#fff" stroke="#2740f0" stroke-width="1.5"/>
+<text x="530.0" y="71" font-size="12" fill="#101a33" text-anchor="middle">re</text>
+<rect x="508" y="98" width="44" height="24" rx="5" fill="#dfe4ff" stroke="#9fb0ff"/>
+<text x="530.0" y="114" font-size="11" fill="#2740f0" text-anchor="middle">E</text>
+<rect x="508" y="130" width="44" height="24" rx="5" fill="#ffe1e2" stroke="#d3d9e6"/>
+<text x="530.0" y="146" font-size="11" fill="#101a33" text-anchor="middle">B</text>
+<rect x="508" y="162" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6"/>
+<text x="530.0" y="178" font-size="11" fill="#4f5b78" text-anchor="middle">8</text>
+<path d="M530.0 188V204" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="556" y="52" width="44" height="30" rx="6" fill="#fff" stroke="#2740f0" stroke-width="1.5"/>
+<text x="578.0" y="71" font-size="11" fill="#101a33" text-anchor="middle">##heat</text>
+<rect x="556" y="98" width="44" height="24" rx="5" fill="#dfe4ff" stroke="#9fb0ff"/>
+<text x="578.0" y="114" font-size="11" fill="#2740f0" text-anchor="middle">E</text>
+<rect x="556" y="130" width="44" height="24" rx="5" fill="#ffe1e2" stroke="#d3d9e6"/>
+<text x="578.0" y="146" font-size="11" fill="#101a33" text-anchor="middle">B</text>
+<rect x="556" y="162" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6"/>
+<text x="578.0" y="178" font-size="11" fill="#4f5b78" text-anchor="middle">9</text>
+<path d="M578.0 188V204" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="604" y="52" width="44" height="30" rx="6" fill="#fff" stroke="#2740f0" stroke-width="1.5"/>
+<text x="626.0" y="71" font-size="12" fill="#101a33" text-anchor="middle">##ed</text>
+<rect x="604" y="98" width="44" height="24" rx="5" fill="#dfe4ff" stroke="#9fb0ff"/>
+<text x="626.0" y="114" font-size="11" fill="#2740f0" text-anchor="middle">E</text>
+<rect x="604" y="130" width="44" height="24" rx="5" fill="#ffe1e2" stroke="#d3d9e6"/>
+<text x="626.0" y="146" font-size="11" fill="#101a33" text-anchor="middle">B</text>
+<rect x="604" y="162" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6"/>
+<text x="626.0" y="178" font-size="11" fill="#4f5b78" text-anchor="middle">10</text>
+<path d="M626.0 188V204" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="652" y="52" width="44" height="30" rx="6" fill="#fff" stroke="#2740f0" stroke-width="1.5"/>
+<text x="674.0" y="71" font-size="12" fill="#101a33" text-anchor="middle">it</text>
+<rect x="652" y="98" width="44" height="24" rx="5" fill="#dfe4ff" stroke="#9fb0ff"/>
+<text x="674.0" y="114" font-size="11" fill="#2740f0" text-anchor="middle">E</text>
+<rect x="652" y="130" width="44" height="24" rx="5" fill="#ffe1e2" stroke="#d3d9e6"/>
+<text x="674.0" y="146" font-size="11" fill="#101a33" text-anchor="middle">B</text>
+<rect x="652" y="162" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6"/>
+<text x="674.0" y="178" font-size="11" fill="#4f5b78" text-anchor="middle">11</text>
+<path d="M674.0 188V204" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="700" y="52" width="44" height="30" rx="6" fill="#eef1ff" stroke="#2740f0" stroke-width="1.5"/>
+<text x="722.0" y="71" font-size="11" fill="#101a33" text-anchor="middle">[SEP]</text>
+<rect x="700" y="98" width="44" height="24" rx="5" fill="#dfe4ff" stroke="#9fb0ff"/>
+<text x="722.0" y="114" font-size="11" fill="#2740f0" text-anchor="middle">E</text>
+<rect x="700" y="130" width="44" height="24" rx="5" fill="#ffe1e2" stroke="#d3d9e6"/>
+<text x="722.0" y="146" font-size="11" fill="#101a33" text-anchor="middle">B</text>
+<rect x="700" y="162" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6"/>
+<text x="722.0" y="178" font-size="11" fill="#4f5b78" text-anchor="middle">12</text>
+<path d="M722.0 188V204" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="124" y="206" width="620" height="40" rx="10" fill="#2740f0"/>
+<text x="434.0" y="231" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">Transformer encoder: 12 layers, every token attends to both sides</text>
+<text x="112" y="230" font-size="12" fill="#101a33" text-anchor="end" font-weight="700">BERT</text>
+<path d="M146.0 248V262" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="124" y="264" width="44" height="24" rx="5" fill="#fff" stroke="#2740f0" stroke-width="2"/>
+<text x="146.0" y="280" font-size="11" fill="#101a33" text-anchor="middle">h₀</text>
+<path d="M194.0 248V262" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="172" y="264" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+<text x="194.0" y="280" font-size="11" fill="#4f5b78" text-anchor="middle">h₁</text>
+<path d="M242.0 248V262" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="220" y="264" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+<text x="242.0" y="280" font-size="11" fill="#4f5b78" text-anchor="middle">h₂</text>
+<path d="M290.0 248V262" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="268" y="264" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+<text x="290.0" y="280" font-size="11" fill="#4f5b78" text-anchor="middle">h₃</text>
+<path d="M338.0 248V262" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="316" y="264" width="44" height="24" rx="5" fill="#fff" stroke="#2740f0" stroke-width="2"/>
+<text x="338.0" y="280" font-size="11" fill="#101a33" text-anchor="middle">h₄</text>
+<path d="M386.0 248V262" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="364" y="264" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+<text x="386.0" y="280" font-size="11" fill="#4f5b78" text-anchor="middle">h₅</text>
+<path d="M434.0 248V262" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="412" y="264" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+<text x="434.0" y="280" font-size="11" fill="#4f5b78" text-anchor="middle">h₆</text>
+<path d="M482.0 248V262" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="460" y="264" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+<text x="482.0" y="280" font-size="11" fill="#4f5b78" text-anchor="middle">h₇</text>
+<path d="M530.0 248V262" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="508" y="264" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+<text x="530.0" y="280" font-size="11" fill="#4f5b78" text-anchor="middle">h₈</text>
+<path d="M578.0 248V262" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="556" y="264" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+<text x="578.0" y="280" font-size="11" fill="#4f5b78" text-anchor="middle">h₉</text>
+<path d="M626.0 248V262" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="604" y="264" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+<text x="626.0" y="280" font-size="11" fill="#4f5b78" text-anchor="middle">h₁₀</text>
+<path d="M674.0 248V262" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="652" y="264" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+<text x="674.0" y="280" font-size="11" fill="#4f5b78" text-anchor="middle">h₁₁</text>
+<path d="M722.0 248V262" stroke="#4f5b78" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="700" y="264" width="44" height="24" rx="5" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+<text x="722.0" y="280" font-size="11" fill="#4f5b78" text-anchor="middle">h₁₂</text>
+<text x="112" y="280" font-size="12" fill="#101a33" text-anchor="end" font-weight="700">Outputs</text>
+<path d="M146.0 290V318" stroke="#4f5b78" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M338.0 290V318" stroke="#4f5b78" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="30" y="320" width="250" height="58" rx="10" fill="#fff" stroke="#d3d9e6" stroke-width="1.5"/>
+<text x="46" y="343" font-size="12" fill="#101a33" text-anchor="start" font-weight="700">NSP head (original BERT only)</text>
+<text x="46" y="363" font-size="11" fill="#4f5b78" text-anchor="start">Is segment B the real next one?</text>
+<rect x="300" y="320" width="430" height="58" rx="10" fill="#fff" stroke="#2740f0" stroke-width="2"/>
+<text x="316" y="343" font-size="12" fill="#101a33" text-anchor="start" font-weight="700">MLM head: softmax over the whole WordPiece vocabulary</text>
+<text x="316" y="363" font-size="11" fill="#4f5b78" text-anchor="start">target at the [MASK] position: &quot;cold&quot;, loss = −log p(cold)</text>
+<text x="30" y="410" font-size="12" fill="#4f5b78" text-anchor="start">Pre-training picks 15% of the non-special tokens. Of those: 80% become [MASK],</text>
+<text x="30" y="428" font-size="12" fill="#4f5b78" text-anchor="start">10% become a random token, 10% stay unchanged. The loss is computed only at the picked positions.</text>
+<text x="30" y="452" font-size="12" fill="#4f5b78" text-anchor="start">Segment A = first sentence, B = second. Position ids 0 to 12 are learned vectors, not sinusoids.</text>
+</svg>

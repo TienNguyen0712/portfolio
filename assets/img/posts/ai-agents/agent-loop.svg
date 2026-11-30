@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="The AI agent loop: the LLM chooses an action, orchestrator code calls a tool, the result comes back as an observation, repeating until there is an answer">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#4f5b78"/>
+    </marker>
+  </defs>
+  <rect width="760" height="360" rx="16" fill="#f7f8fc"/>
+
+  <!-- goal -->
+  <rect x="20" y="40" width="160" height="64" rx="10" fill="#fff" stroke="#d3d9e6" stroke-width="1.5"/>
+  <text x="100" y="66" font-size="14" font-weight="700" fill="#101a33" text-anchor="middle">Goal</text>
+  <text x="100" y="86" font-size="12" fill="#4f5b78" text-anchor="middle">the user's request</text>
+
+  <!-- LLM -->
+  <rect x="230" y="30" width="200" height="84" rx="10" fill="#101a33"/>
+  <text x="330" y="62" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">LLM</text>
+  <text x="330" y="84" font-size="12" fill="#c9d1ea" text-anchor="middle">thought: what is the next step?</text>
+  <text x="330" y="102" font-size="12" fill="#c9d1ea" text-anchor="middle">call a tool or answer?</text>
+
+  <!-- orchestrator -->
+  <rect x="500" y="30" width="240" height="84" rx="10" fill="#fff" stroke="#2740f0" stroke-width="2"/>
+  <text x="620" y="60" font-size="15" font-weight="700" fill="#2740f0" text-anchor="middle">Orchestrator code</text>
+  <text x="620" y="82" font-size="12" fill="#101a33" text-anchor="middle">checks the tool name, parameters,</text>
+  <text x="620" y="100" font-size="12" fill="#101a33" text-anchor="middle">permissions and steps used so far</text>
+
+  <!-- tools -->
+  <rect x="500" y="170" width="240" height="84" rx="10" fill="#fff" stroke="#d3d9e6" stroke-width="1.5"/>
+  <text x="620" y="196" font-size="15" font-weight="700" fill="#101a33" text-anchor="middle">Tools</text>
+  <text x="620" y="218" font-size="12" fill="#4f5b78" text-anchor="middle">lookup (RAG, read-only SQL),</text>
+  <text x="620" y="236" font-size="12" fill="#4f5b78" text-anchor="middle">calculator, external APIs</text>
+
+  <!-- observation -->
+  <rect x="270" y="180" width="160" height="64" rx="10" fill="#dfe5ff"/>
+  <text x="350" y="206" font-size="14" font-weight="700" fill="#101a33" text-anchor="middle">Observation</text>
+  <text x="350" y="226" font-size="12" fill="#101a33" text-anchor="middle">the tool's result</text>
+
+  <!-- final answer -->
+  <rect x="20" y="180" width="160" height="64" rx="10" fill="#dcf3e6"/>
+  <text x="100" y="206" font-size="14" font-weight="700" fill="#1f7a45" text-anchor="middle">Final answer</text>
+  <text x="100" y="226" font-size="12" fill="#185f36" text-anchor="middle">once there is enough info</text>
+
+  <g stroke="#4f5b78" stroke-width="2" fill="none" marker-end="url(#ar)">
+    <path d="M180 72h46"/>
+    <path d="M430 72h66"/>
+    <path d="M620 114v52"/>
+    <path d="M500 212H434"/>
+    <path d="M350 180V118"/>
+    <path d="M245 114V212H184"/>
+  </g>
+  <g font-size="11" fill="#4f5b78">
+    <text x="442" y="64">tool call</text>
+    <text x="358" y="152">repeat</text>
+  </g>
+
+  <!-- guardrails -->
+  <rect x="20" y="276" width="720" height="64" rx="10" fill="none" stroke="#e5484d" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="36" y="300" font-size="13" font-weight="700" fill="#c4302b">Guardrails around the whole loop</text>
+  <text x="36" y="322" font-size="12" fill="#101a33">step and cost limits · least-privilege tools · irreversible actions need human approval</text>
+</svg>

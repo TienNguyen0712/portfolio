@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Throughput versus time per output token as batch size grows, from the ideal roofline model. For 7B FP16 throughput climbs from 143 to about 9,400 tokens per second while per-token time rises from 7 to 27 ms. 70B INT4 tops out near 2,100 tokens per second at about 44 ms.">
+  <rect width="760" height="400" rx="16" fill="#f7f8fc"/>
+  <rect x="20.0" y="20.0" width="720.0" height="360.0" rx="12" fill="#fff" stroke="#d3d9e6"/>
+  <text x="380.0" y="46.0" font-size="14" fill="#101a33" text-anchor="middle" font-weight="700">Ideal decode lower bound, 1,200-token context per sequence (assumed GPU)</text>
+  <line x1="90.0" y1="70.0" x2="90.0" y2="320.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="90.0" y="338.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">0</text>
+  <line x1="212.0" y1="70.0" x2="212.0" y2="320.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="212.0" y="338.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">10</text>
+  <line x1="334.0" y1="70.0" x2="334.0" y2="320.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="334.0" y="338.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">20</text>
+  <line x1="456.0" y1="70.0" x2="456.0" y2="320.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="456.0" y="338.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">30</text>
+  <line x1="578.0" y1="70.0" x2="578.0" y2="320.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="578.0" y="338.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">40</text>
+  <line x1="700.0" y1="70.0" x2="700.0" y2="320.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="700.0" y="338.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">50</text>
+  <line x1="90.0" y1="320.0" x2="700.0" y2="320.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="82.0" y="324.0" font-size="11" fill="#4f5b78" text-anchor="end" font-weight="normal">0</text>
+  <line x1="90.0" y1="270.0" x2="700.0" y2="270.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="82.0" y="274.0" font-size="11" fill="#4f5b78" text-anchor="end" font-weight="normal">2,000</text>
+  <line x1="90.0" y1="220.0" x2="700.0" y2="220.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="82.0" y="224.0" font-size="11" fill="#4f5b78" text-anchor="end" font-weight="normal">4,000</text>
+  <line x1="90.0" y1="170.0" x2="700.0" y2="170.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="82.0" y="174.0" font-size="11" fill="#4f5b78" text-anchor="end" font-weight="normal">6,000</text>
+  <line x1="90.0" y1="120.0" x2="700.0" y2="120.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="82.0" y="124.0" font-size="11" fill="#4f5b78" text-anchor="end" font-weight="normal">8,000</text>
+  <line x1="90.0" y1="70.0" x2="700.0" y2="70.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="82.0" y="74.0" font-size="11" fill="#4f5b78" text-anchor="end" font-weight="normal">10,000</text>
+  <text x="395.0" y="358.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">Time per output token for each user (ms)</text>
+  <text x="36" y="195" font-size="12" fill="#4f5b78" text-anchor="middle" transform="rotate(-90 36 195)">Total output tokens/s</text>
+  <polyline fill="none" stroke="#2740f0" stroke-width="2.5" points="176.4,316.5 179.2,306.3 190.8,271.6 206.1,235.9 236.8,187.0 298.2,132.5 421.0,84.1"/>
+  <circle cx="176.4" cy="316.5" r="4" fill="#2740f0"/>
+  <circle cx="179.2" cy="306.3" r="4" fill="#2740f0"/>
+  <circle cx="190.8" cy="271.6" r="4" fill="#2740f0"/>
+  <text x="197.8" y="275.6" font-size="11" fill="#2740f0" text-anchor="start" font-weight="normal">B=16</text>
+  <circle cx="206.1" cy="235.9" r="4" fill="#2740f0"/>
+  <text x="213.1" y="239.9" font-size="11" fill="#2740f0" text-anchor="start" font-weight="normal">B=32</text>
+  <circle cx="236.8" cy="187.0" r="4" fill="#2740f0"/>
+  <text x="243.8" y="191.0" font-size="11" fill="#2740f0" text-anchor="start" font-weight="normal">B=64</text>
+  <circle cx="298.2" cy="132.5" r="4" fill="#2740f0"/>
+  <text x="305.2" y="136.5" font-size="11" fill="#2740f0" text-anchor="start" font-weight="normal">B=128</text>
+  <circle cx="421.0" cy="84.1" r="4" fill="#2740f0"/>
+  <text x="428.0" y="88.1" font-size="11" fill="#2740f0" text-anchor="start" font-weight="normal">B=256</text>
+  <text x="428.0" y="104.1" font-size="12" fill="#2740f0" text-anchor="start" font-weight="700">7B FP16</text>
+  <polyline fill="none" stroke="#e5484d" stroke-width="2.5" points="305.9,318.6 313.1,314.5 341.9,300.6 380.3,286.4 457.0,266.8 625.2,266.4"/>
+  <circle cx="305.9" cy="318.6" r="4" fill="#e5484d"/>
+  <circle cx="313.1" cy="314.5" r="4" fill="#e5484d"/>
+  <circle cx="341.9" cy="300.6" r="4" fill="#e5484d"/>
+  <text x="348.9" y="304.6" font-size="11" fill="#e5484d" text-anchor="start" font-weight="normal">B=16</text>
+  <circle cx="380.3" cy="286.4" r="4" fill="#e5484d"/>
+  <text x="387.3" y="290.4" font-size="11" fill="#e5484d" text-anchor="start" font-weight="normal">B=32</text>
+  <circle cx="457.0" cy="266.8" r="4" fill="#e5484d"/>
+  <text x="464.0" y="270.8" font-size="11" fill="#e5484d" text-anchor="start" font-weight="normal">B=64</text>
+  <circle cx="625.2" cy="266.4" r="4" fill="#e5484d"/>
+  <text x="632.2" y="270.4" font-size="11" fill="#e5484d" text-anchor="start" font-weight="normal">B=94</text>
+  <text x="632.2" y="286.4" font-size="12" fill="#e5484d" text-anchor="start" font-weight="700">70B INT4</text>
+</svg>

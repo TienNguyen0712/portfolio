@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Retrieve-then-rank pipeline. Candidate generators cut a catalog of millions to about a thousand items, a heavier ranker scores those, and a re-ranking step applies business rules to return the top 10.">
+  <rect width="760" height="330" rx="16" fill="#f7f8fc"/>
+  <defs><marker id="ah101a33" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#101a33"/></marker><marker id="ah2740f0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2740f0"/></marker><marker id="ahe5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#e5484d"/></marker><marker id="ah4f5b78" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4f5b78"/></marker></defs>
+  <text x="380.0" y="32.0" font-size="14" fill="#101a33" text-anchor="middle" font-weight="600">Two-stage recommendation: cheap and wide first, expensive and narrow second</text>
+  <rect x="40.0" y="56.0" width="300.0" height="46.0" rx="8" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="190.0" y="76.0" font-size="13" fill="#101a33" text-anchor="middle" font-weight="600">Catalog</text>
+  <text x="190.0" y="93.0" font-size="11" fill="#101a33" text-anchor="middle" font-weight="normal">millions of books</text>
+  <rect x="73.0" y="116.0" width="234.0" height="46.0" rx="8" fill="#eef1ff" stroke="#2740f0" stroke-width="1"/>
+  <text x="190.0" y="136.0" font-size="13" fill="#101a33" text-anchor="middle" font-weight="600">Retrieval</text>
+  <text x="190.0" y="153.0" font-size="11" fill="#101a33" text-anchor="middle" font-weight="normal">~1,000 candidates</text>
+  <text x="372.0" y="144.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal">two-tower + ANN, item-CF, popular</text>
+  <rect x="106.0" y="176.0" width="168.0" height="46.0" rx="8" fill="#9fb0ff" stroke="#2740f0" stroke-width="1"/>
+  <text x="190.0" y="196.0" font-size="13" fill="#101a33" text-anchor="middle" font-weight="600">Ranking</text>
+  <text x="190.0" y="213.0" font-size="11" fill="#101a33" text-anchor="middle" font-weight="normal">~100 scored</text>
+  <text x="372.0" y="204.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal">GBDT or deep model, rich features</text>
+  <rect x="136.0" y="236.0" width="108.0" height="46.0" rx="8" fill="#2740f0" stroke="#2740f0" stroke-width="1"/>
+  <text x="190.0" y="256.0" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">Re-ranking</text>
+  <text x="190.0" y="273.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="normal">top 10 shown</text>
+  <text x="372.0" y="264.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal">diversity, freshness, rules</text>
+  <line x1="190.0" y1="102.0" x2="190.0" y2="115.0" stroke="#4f5b78" stroke-width="1" marker-end="url(#ah4f5b78)"/>
+  <line x1="190.0" y1="162.0" x2="190.0" y2="175.0" stroke="#4f5b78" stroke-width="1" marker-end="url(#ah4f5b78)"/>
+  <line x1="190.0" y1="222.0" x2="190.0" y2="235.0" stroke="#4f5b78" stroke-width="1" marker-end="url(#ah4f5b78)"/>
+  <text x="372.0" y="84.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="normal">every book is a candidate</text>
+  <text x="40.0" y="300.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal">Retrieval must be fast and high-recall. Ranking can be slow per item because it sees few items.</text>
+</svg>

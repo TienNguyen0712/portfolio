@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="The original Transformer: an encoder stack of self-attention and feed-forward layers, and a decoder stack of masked self-attention, cross-attention and feed-forward layers, each followed by Add and Norm, ending in linear plus softmax">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#4f5b78"/>
+    </marker>
+  </defs>
+  <rect width="760" height="440" rx="16" fill="#f7f8fc"/>
+
+  <!-- encoder -->
+  <text x="200" y="30" font-size="15" font-weight="700" fill="#2740f0" text-anchor="middle">Encoder</text>
+  <rect x="60" y="140" width="280" height="226" rx="14" fill="#fff" stroke="#2740f0" stroke-width="1.5"/>
+  <text x="40" y="258" font-size="14" font-weight="700" fill="#2740f0" text-anchor="middle">N×</text>
+  <g text-anchor="middle">
+    <rect x="80" y="300" width="240" height="34" rx="8" fill="#9fb0ff"/><text x="200" y="322" font-size="13" font-weight="600" fill="#101a33">Multi-head self-attention</text>
+    <rect x="80" y="262" width="240" height="26" rx="8" fill="#eef1f8"/><text x="200" y="280" font-size="12" fill="#101a33">Add &amp; Norm</text>
+    <rect x="80" y="200" width="240" height="34" rx="8" fill="#ffd166"/><text x="200" y="222" font-size="13" font-weight="600" fill="#101a33">Feed forward</text>
+    <rect x="80" y="162" width="240" height="26" rx="8" fill="#eef1f8"/><text x="200" y="180" font-size="12" fill="#101a33">Add &amp; Norm</text>
+    <rect x="70" y="380" width="260" height="44" rx="10" fill="#101a33"/>
+    <text x="200" y="398" font-size="12" font-weight="600" fill="#fff">Input embedding</text><text x="200" y="415" font-size="11" fill="#c9d1ea">+ positional encoding</text>
+  </g>
+
+  <!-- decoder -->
+  <text x="560" y="30" font-size="15" font-weight="700" fill="#101a33" text-anchor="middle">Decoder</text>
+  <rect x="420" y="88" width="280" height="278" rx="14" fill="#fff" stroke="#101a33" stroke-width="1.5"/>
+  <text x="722" y="232" font-size="14" font-weight="700" fill="#101a33" text-anchor="middle">N×</text>
+  <g text-anchor="middle">
+    <rect x="440" y="316" width="240" height="34" rx="8" fill="#9fb0ff"/><text x="560" y="338" font-size="13" font-weight="600" fill="#101a33">Masked multi-head self-attention</text>
+    <rect x="440" y="282" width="240" height="24" rx="8" fill="#eef1f8"/><text x="560" y="299" font-size="12" fill="#101a33">Add &amp; Norm</text>
+    <rect x="440" y="226" width="240" height="44" rx="8" fill="#2740f0"/><text x="560" y="245" font-size="13" font-weight="600" fill="#fff">Cross-attention</text><text x="560" y="262" font-size="11" fill="#dfe5ff">Q from decoder · K, V from encoder</text>
+    <rect x="440" y="192" width="240" height="24" rx="8" fill="#eef1f8"/><text x="560" y="209" font-size="12" fill="#101a33">Add &amp; Norm</text>
+    <rect x="440" y="146" width="240" height="34" rx="8" fill="#ffd166"/><text x="560" y="168" font-size="13" font-weight="600" fill="#101a33">Feed forward</text>
+    <rect x="440" y="110" width="240" height="24" rx="8" fill="#eef1f8"/><text x="560" y="127" font-size="12" fill="#101a33">Add &amp; Norm</text>
+    <rect x="430" y="380" width="260" height="44" rx="10" fill="#101a33"/>
+    <text x="560" y="398" font-size="12" font-weight="600" fill="#fff">Output embedding (shifted right)</text><text x="560" y="415" font-size="11" fill="#c9d1ea">+ positional encoding</text>
+    <rect x="460" y="40" width="200" height="34" rx="10" fill="#e5484d"/><text x="560" y="62" font-size="13" font-weight="600" fill="#fff">Linear + softmax</text>
+  </g>
+
+  <g stroke="#4f5b78" stroke-width="1.6" fill="none" marker-end="url(#ar)">
+    <path d="M200 380V368"/><path d="M200 366V336"/><path d="M200 300V290"/><path d="M200 262V236"/><path d="M200 200V190"/><path d="M200 162V142"/>
+    <path d="M560 380V368"/><path d="M560 366V352"/><path d="M560 316V308"/><path d="M560 282V272"/><path d="M560 226V218"/><path d="M560 192V182"/><path d="M560 146V136"/><path d="M560 110V90"/><path d="M560 88V76"/>
+  </g>
+  <path d="M200 140V110H390V248H436" fill="none" stroke="#2740f0" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="295" y="102" font-size="11" fill="#2740f0" text-anchor="middle">encoder output → K, V</text>
+  <text x="380" y="62" font-size="11" fill="#4f5b78" text-anchor="end">next-token probabilities</text>
+</svg>

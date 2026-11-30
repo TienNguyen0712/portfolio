@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 368" width="760" height="368" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="A 3 by 3 kernel slides over a 6 by 6 image and produces a 4 by 4 feature map">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4f5b78"/></marker></defs>
+  <rect width="760" height="368" rx="16" fill="#f7f8fc"/>
+  <text x="380" y="32" font-size="15" fill="#101a33" text-anchor="middle" font-weight="700">Convolution in deep learning (cross-correlation): slide, multiply, sum</text>
+  <rect x="30" y="60" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="48" y="82.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="66" y="60" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="84" y="82.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="102" y="60" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="120" y="82.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="138" y="60" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="156" y="82.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="174" y="60" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="192" y="82.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="210" y="60" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="228" y="82.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="30" y="96" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="48" y="118.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="66" y="96" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="84" y="118.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="102" y="96" width="36" height="36" fill="#9fb0ff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="120" y="118.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="138" y="96" width="36" height="36" fill="#9fb0ff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="156" y="118.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="174" y="96" width="36" height="36" fill="#9fb0ff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="192" y="118.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="210" y="96" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="228" y="118.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="30" y="132" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="48" y="154.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="66" y="132" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="84" y="154.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="102" y="132" width="36" height="36" fill="#9fb0ff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="120" y="154.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="138" y="132" width="36" height="36" fill="#9fb0ff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="156" y="154.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="174" y="132" width="36" height="36" fill="#9fb0ff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="192" y="154.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="210" y="132" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="228" y="154.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="30" y="168" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="48" y="190.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="66" y="168" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="84" y="190.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="102" y="168" width="36" height="36" fill="#9fb0ff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="120" y="190.55" font-size="13" fill="#101a33" text-anchor="middle">5</text>
+  <rect x="138" y="168" width="36" height="36" fill="#9fb0ff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="156" y="190.55" font-size="13" fill="#101a33" text-anchor="middle">5</text>
+  <rect x="174" y="168" width="36" height="36" fill="#9fb0ff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="192" y="190.55" font-size="13" fill="#101a33" text-anchor="middle">5</text>
+  <rect x="210" y="168" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="228" y="190.55" font-size="13" fill="#101a33" text-anchor="middle">5</text>
+  <rect x="30" y="204" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="48" y="226.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="66" y="204" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="84" y="226.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="102" y="204" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="120" y="226.55" font-size="13" fill="#101a33" text-anchor="middle">5</text>
+  <rect x="138" y="204" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="156" y="226.55" font-size="13" fill="#101a33" text-anchor="middle">5</text>
+  <rect x="174" y="204" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="192" y="226.55" font-size="13" fill="#101a33" text-anchor="middle">5</text>
+  <rect x="210" y="204" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="228" y="226.55" font-size="13" fill="#101a33" text-anchor="middle">5</text>
+  <rect x="30" y="240" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="48" y="262.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="66" y="240" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="84" y="262.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="102" y="240" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="120" y="262.55" font-size="13" fill="#101a33" text-anchor="middle">5</text>
+  <rect x="138" y="240" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="156" y="262.55" font-size="13" fill="#101a33" text-anchor="middle">5</text>
+  <rect x="174" y="240" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="192" y="262.55" font-size="13" fill="#101a33" text-anchor="middle">5</text>
+  <rect x="210" y="240" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="228" y="262.55" font-size="13" fill="#101a33" text-anchor="middle">5</text>
+  <rect x="102" y="96" width="108" height="108" fill="none" stroke="#2740f0" stroke-width="3"/>
+  <text x="138" y="296" font-size="13" fill="#4f5b78" text-anchor="middle">Input I (6×6)</text>
+  <text x="272" y="182" font-size="28" fill="#101a33" text-anchor="middle">∗</text>
+  <rect x="298" y="114" width="36" height="36" fill="#fff4d6" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="316" y="136.55" font-size="13" fill="#101a33" text-anchor="middle">−1</text>
+  <rect x="334" y="114" width="36" height="36" fill="#fff4d6" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="352" y="136.55" font-size="13" fill="#101a33" text-anchor="middle">−2</text>
+  <rect x="370" y="114" width="36" height="36" fill="#fff4d6" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="388" y="136.55" font-size="13" fill="#101a33" text-anchor="middle">−1</text>
+  <rect x="298" y="150" width="36" height="36" fill="#fff4d6" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="316" y="172.55" font-size="13" fill="#101a33" text-anchor="middle">0</text>
+  <rect x="334" y="150" width="36" height="36" fill="#fff4d6" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="352" y="172.55" font-size="13" fill="#101a33" text-anchor="middle">0</text>
+  <rect x="370" y="150" width="36" height="36" fill="#fff4d6" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="388" y="172.55" font-size="13" fill="#101a33" text-anchor="middle">0</text>
+  <rect x="298" y="186" width="36" height="36" fill="#fff4d6" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="316" y="208.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <rect x="334" y="186" width="36" height="36" fill="#fff4d6" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="352" y="208.55" font-size="13" fill="#101a33" text-anchor="middle">2</text>
+  <rect x="370" y="186" width="36" height="36" fill="#fff4d6" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="388" y="208.55" font-size="13" fill="#101a33" text-anchor="middle">1</text>
+  <text x="352" y="242" font-size="13" fill="#4f5b78" text-anchor="middle">Kernel K (3×3)</text>
+  <text x="432" y="180" font-size="24" fill="#101a33" text-anchor="middle">=</text>
+  <rect x="462" y="96" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="480" y="118.55" font-size="13" fill="#101a33" text-anchor="middle">0</text>
+  <rect x="498" y="96" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="516" y="118.55" font-size="13" fill="#101a33" text-anchor="middle">0</text>
+  <rect x="534" y="96" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="552" y="118.55" font-size="13" fill="#101a33" text-anchor="middle">0</text>
+  <rect x="570" y="96" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="588" y="118.55" font-size="13" fill="#101a33" text-anchor="middle">0</text>
+  <rect x="462" y="132" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="480" y="154.55" font-size="13" fill="#101a33" text-anchor="middle">4</text>
+  <rect x="498" y="132" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="516" y="154.55" font-size="13" fill="#101a33" text-anchor="middle">12</text>
+  <rect x="534" y="132" width="36" height="36" fill="#2740f0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="552" y="154.55" font-size="13" fill="#fff" text-anchor="middle">16</text>
+  <rect x="570" y="132" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="588" y="154.55" font-size="13" fill="#101a33" text-anchor="middle">16</text>
+  <rect x="462" y="168" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="480" y="190.55" font-size="13" fill="#101a33" text-anchor="middle">4</text>
+  <rect x="498" y="168" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="516" y="190.55" font-size="13" fill="#101a33" text-anchor="middle">12</text>
+  <rect x="534" y="168" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="552" y="190.55" font-size="13" fill="#101a33" text-anchor="middle">16</text>
+  <rect x="570" y="168" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="588" y="190.55" font-size="13" fill="#101a33" text-anchor="middle">16</text>
+  <rect x="462" y="204" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="480" y="226.55" font-size="13" fill="#101a33" text-anchor="middle">0</text>
+  <rect x="498" y="204" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="516" y="226.55" font-size="13" fill="#101a33" text-anchor="middle">0</text>
+  <rect x="534" y="204" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="552" y="226.55" font-size="13" fill="#101a33" text-anchor="middle">0</text>
+  <rect x="570" y="204" width="36" height="36" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="588" y="226.55" font-size="13" fill="#101a33" text-anchor="middle">0</text>
+  <text x="534" y="260" font-size="13" fill="#4f5b78" text-anchor="middle">Feature map O (4×4)</text>
+  <text x="622" y="150" font-size="12" fill="#4f5b78" text-anchor="start">rows 1–2: edge</text>
+  <text x="622" y="166" font-size="12" fill="#4f5b78" text-anchor="start">(dark above,</text>
+  <text x="622" y="182" font-size="12" fill="#4f5b78" text-anchor="start">bright below)</text>
+  <text x="622" y="214" font-size="12" fill="#4f5b78" text-anchor="start">rows 0, 3: flat → 0</text>
+  <text x="30" y="326" font-size="13" fill="#101a33" text-anchor="start">O[1,2] = (−1·1 − 2·1 − 1·1) + (0·1 + 0·1 + 0·1) + (1·5 + 2·5 + 1·5) = −4 + 0 + 20 = 16</text>
+  <text x="30" y="348" font-size="13" fill="#4f5b78" text-anchor="start">The same 9 weights are reused at every position (weight sharing).</text>
+</svg>

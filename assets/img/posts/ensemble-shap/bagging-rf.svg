@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Bagging and random forest: bootstrap samples of the original data each train one tree, a random forest also picks a random subset of features at every split, and the trees' votes are combined by majority">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#4f5b78"/>
+    </marker>
+  </defs>
+  <rect width="760" height="340" rx="16" fill="#f7f8fc"/>
+  <g text-anchor="middle">
+    <rect x="280" y="18" width="200" height="40" rx="10" fill="#101a33"/>
+    <text x="380" y="43" font-size="14" font-weight="700" fill="#fff">Training data (n rows)</text>
+
+    <g font-size="12">
+      <rect x="70" y="92" width="160" height="44" rx="8" fill="#fff" stroke="#d3d9e6" stroke-width="1.5"/>
+      <text x="150" y="111" font-weight="700" fill="#101a33">Bootstrap D1</text><text x="150" y="127" fill="#4f5b78">A B B D E F H H I J</text>
+      <rect x="300" y="92" width="160" height="44" rx="8" fill="#fff" stroke="#d3d9e6" stroke-width="1.5"/>
+      <text x="380" y="111" font-weight="700" fill="#101a33">Bootstrap D2</text><text x="380" y="127" fill="#4f5b78">A A C C E F G I I J</text>
+      <rect x="530" y="92" width="160" height="44" rx="8" fill="#fff" stroke="#d3d9e6" stroke-width="1.5"/>
+      <text x="610" y="111" font-weight="700" fill="#101a33">Bootstrap D3</text><text x="610" y="127" fill="#4f5b78">B C D D E G G H I J</text>
+    </g>
+
+    <g font-size="13" font-weight="700">
+      <rect x="90" y="170" width="120" height="50" rx="10" fill="#2740f0"/><text x="150" y="192" fill="#fff">Tree 1</text>
+      <rect x="320" y="170" width="120" height="50" rx="10" fill="#2740f0"/><text x="380" y="192" fill="#fff">Tree 2</text>
+      <rect x="550" y="170" width="120" height="50" rx="10" fill="#2740f0"/><text x="610" y="192" fill="#fff">Tree 3</text>
+    </g>
+    <g font-size="10" fill="#dfe5ff">
+      <text x="150" y="209">features: Age, Score</text><text x="380" y="209">features: Exp, Degree</text><text x="610" y="209">features: Score, Exp</text>
+    </g>
+
+    <g font-size="13" font-weight="700">
+      <text x="150" y="250" fill="#2740f0">Pass</text><text x="380" y="250" fill="#e5484d">Fail</text><text x="610" y="250" fill="#2740f0">Pass</text>
+    </g>
+    <rect x="280" y="280" width="200" height="44" rx="10" fill="#ffd166"/>
+    <text x="380" y="300" font-size="13" font-weight="700" fill="#101a33">Majority vote → Pass</text>
+    <text x="380" y="316" font-size="11" fill="#101a33">regression: average instead</text>
+  </g>
+  <g stroke="#4f5b78" stroke-width="1.6" fill="none" marker-end="url(#ar)">
+    <path d="M330 58L170 90"/><path d="M380 58V90"/><path d="M430 58L590 90"/>
+    <path d="M150 136V168"/><path d="M380 136V168"/><path d="M610 136V168"/>
+    <path d="M150 256L300 282"/><path d="M380 256V278"/><path d="M610 256L460 282"/>
+  </g>
+  <text x="740" y="300" font-size="11" fill="#4f5b78" text-anchor="end">C and G never drawn into D1:</text>
+  <text x="740" y="316" font-size="11" fill="#4f5b78" text-anchor="end">out-of-bag data for Tree 1.</text>
+  <text x="20" y="300" font-size="11" fill="#4f5b78">Bagging: bootstrap only.</text>
+  <text x="20" y="316" font-size="11" fill="#4f5b78">Random forest: + random</text>
+  <text x="20" y="332" font-size="11" fill="#4f5b78">features at every split.</text>
+</svg>

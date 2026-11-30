@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" width="760" height="410" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Matrix A = [[4, 1], [2, 3]] stretches (1, 1) by 5 and (1, -2) by 2, but turns (1, 0)">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2740f0"/></marker><marker id="al" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9fb0ff"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e5484d"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f2a7a9"/></marker></defs>
+<rect width="760" height="410" rx="16" fill="#f7f8fc"/>
+<path d="M57 34V374M91 34V374M125 34V374M159 34V374M193 34V374M227 34V374M261 34V374M40 357H278M40 323H278M40 289H278M40 255H278M40 221H278M40 187H278M40 153H278M40 119H278M40 85H278M40 51H278" stroke="#e4e8f1" stroke-width="1"/>
+<path d="M40 221H278M91 34V374" stroke="#4f5b78" stroke-width="1.5"/>
+<g font-size="11" fill="#4f5b78" text-anchor="middle"><text x="125" y="236">1</text><text x="159" y="236">2</text><text x="193" y="236">3</text><text x="227" y="236">4</text><text x="261" y="236">5</text><text x="79" y="361">−4</text><text x="79" y="293">−2</text><text x="79" y="157">2</text><text x="79" y="89">4</text></g>
+<path d="M40.0 272.0L278.0 34.0" stroke="#2740f0" stroke-width="1.2" stroke-dasharray="5 4" opacity="0.6"/>
+<path d="M65.5 170.0L167.5 374.0" stroke="#2740f0" stroke-width="1.2" stroke-dasharray="5 4" opacity="0.6"/>
+<path d="M91.0 221.0L261.0 51.0" stroke="#2740f0" stroke-width="3" marker-end="url(#ab)"/>
+<path d="M91.0 221.0L159.0 357.0" stroke="#2740f0" stroke-width="3" marker-end="url(#ab)"/>
+<path d="M91.0 221.0L227.0 153.0" stroke="#e5484d" stroke-width="3" marker-end="url(#ar)"/>
+<path d="M91.0 221.0L125.0 187.0" stroke="#9fb0ff" stroke-width="4" marker-end="url(#al)"/>
+<path d="M91.0 221.0L125.0 289.0" stroke="#9fb0ff" stroke-width="4" marker-end="url(#al)"/>
+<path d="M91.0 221.0L125.0 221.0" stroke="#f2a7a9" stroke-width="4" marker-end="url(#ag)"/>
+<g font-size="13" font-weight="600"><text x="163" y="45" fill="#2740f0">Av₁ = (5, 5)</text><text x="101" y="185" fill="#4f5b78">v₁</text><text x="169" y="361" fill="#2740f0">Av₂ = (2, −4)</text><text x="135" y="293" fill="#4f5b78">v₂</text><text x="219" y="141" fill="#e5484d">Ax = (4, 2)</text><text x="131" y="213" fill="#4f5b78">x</text></g>
+<rect x="400" y="24" width="340" height="362" rx="12" fill="#fff" stroke="#d3d9e6" stroke-width="1.5"/>
+<text x="418" y="56" font-size="15" font-weight="700" fill="#101a33">A = [[4, 1], [2, 3]]</text>
+<text x="418" y="82" font-size="12" font-weight="400" fill="#4f5b78">det(A − λI) = λ² − 7λ + 10 = (λ − 5)(λ − 2)</text>
+<text x="418" y="118" font-size="14" font-weight="700" fill="#2740f0">Eigenvector v₁ = (1, 1), λ₁ = 5</text>
+<text x="418" y="140" font-size="13" font-weight="400" fill="#101a33">A·(1, 1) = (5, 5): same line, 5× longer</text>
+<text x="418" y="174" font-size="14" font-weight="700" fill="#2740f0">Eigenvector v₂ = (1, −2), λ₂ = 2</text>
+<text x="418" y="196" font-size="13" font-weight="400" fill="#101a33">A·(1, −2) = (2, −4): same line, 2× longer</text>
+<text x="418" y="230" font-size="14" font-weight="700" fill="#e5484d">Not an eigenvector: x = (1, 0)</text>
+<text x="418" y="252" font-size="13" font-weight="400" fill="#101a33">A·(1, 0) = (4, 2): the direction changes</text>
+<path d="M418 290h30" stroke="#9fb0ff" stroke-width="5"/><text x="458" y="294" font-size="12" fill="#4f5b78">before: v</text>
+<path d="M570 290h30" stroke="#2740f0" stroke-width="3"/><text x="610" y="294" font-size="12" fill="#4f5b78">after: Av</text>
+<path d="M418 316h30" stroke="#2740f0" stroke-width="1.2" stroke-dasharray="5 4"/><text x="458" y="320" font-size="12" fill="#4f5b78">eigen-directions: A only stretches here</text>
+<text x="418" y="350" font-size="12" fill="#4f5b78">A is not symmetric, so v₁ and v₂ are</text>
+<text x="418" y="368" font-size="12" fill="#4f5b78">not orthogonal (unlike a covariance matrix).</text>
+</svg>

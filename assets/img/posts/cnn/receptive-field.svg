@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 394" width="760" height="394" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Cross-section showing how the receptive field grows from 3 to 10 pixels across four layers">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4f5b78"/></marker></defs>
+  <rect width="760" height="394" rx="16" fill="#f7f8fc"/>
+  <text x="380" y="30" font-size="15" fill="#101a33" text-anchor="middle" font-weight="700">Receptive field grows with depth (one row of pixels shown)</text>
+  <rect x="150" y="60" width="80" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <rect x="230" y="60" width="80" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <rect x="310" y="60" width="80" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <rect x="390" y="60" width="80" height="28" fill="#2740f0" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="470" y="60" width="80" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <rect x="550" y="60" width="80" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <rect x="630" y="60" width="80" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <text x="20" y="73" font-size="13" fill="#101a33" text-anchor="start" font-weight="700">conv 3×3 (3)</text>
+  <text x="20" y="88" font-size="12" fill="#2740f0" text-anchor="start">RF = 10 px</text>
+  <path d="M390 88L470 88L550 125L310 125Z" fill="#9fb0ff" fill-opacity="0.3"/>
+  <rect x="150" y="125" width="80" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <rect x="230" y="125" width="80" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <rect x="310" y="125" width="80" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="390" y="125" width="80" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="470" y="125" width="80" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="550" y="125" width="80" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <rect x="630" y="125" width="80" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <text x="20" y="138" font-size="13" fill="#101a33" text-anchor="start" font-weight="700">max pool 2×2</text>
+  <text x="20" y="153" font-size="12" fill="#2740f0" text-anchor="start">RF = 6 px</text>
+  <path d="M310 153L550 153L550 190L310 190Z" fill="#9fb0ff" fill-opacity="0.3"/>
+  <rect x="150" y="190" width="40" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <rect x="190" y="190" width="40" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <rect x="230" y="190" width="40" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <rect x="270" y="190" width="40" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <rect x="310" y="190" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="350" y="190" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="390" y="190" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="430" y="190" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="470" y="190" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="510" y="190" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="550" y="190" width="40" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <rect x="590" y="190" width="40" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <rect x="630" y="190" width="40" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <rect x="670" y="190" width="40" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <text x="20" y="203" font-size="13" fill="#101a33" text-anchor="start" font-weight="700">conv 3×3 (2)</text>
+  <text x="20" y="218" font-size="12" fill="#2740f0" text-anchor="start">RF = 5 px</text>
+  <path d="M310 218L550 218L590 255L270 255Z" fill="#9fb0ff" fill-opacity="0.3"/>
+  <rect x="150" y="255" width="40" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <rect x="190" y="255" width="40" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <rect x="230" y="255" width="40" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <rect x="270" y="255" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="310" y="255" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="350" y="255" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="390" y="255" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="430" y="255" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="470" y="255" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="510" y="255" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="550" y="255" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="590" y="255" width="40" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <rect x="630" y="255" width="40" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <rect x="670" y="255" width="40" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <text x="20" y="268" font-size="13" fill="#101a33" text-anchor="start" font-weight="700">conv 3×3 (1)</text>
+  <text x="20" y="283" font-size="12" fill="#2740f0" text-anchor="start">RF = 3 px</text>
+  <path d="M270 283L590 283L630 320L230 320Z" fill="#9fb0ff" fill-opacity="0.3"/>
+  <rect x="150" y="320" width="40" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <rect x="190" y="320" width="40" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <rect x="230" y="320" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="270" y="320" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="310" y="320" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="350" y="320" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="390" y="320" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="430" y="320" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="470" y="320" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="510" y="320" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="550" y="320" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="590" y="320" width="40" height="28" fill="#9fb0ff" stroke="#2740f0" stroke-width="1.2"/>
+  <rect x="630" y="320" width="40" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <rect x="670" y="320" width="40" height="28" fill="#fff" stroke="#d3d9e6" stroke-width="1.2"/>
+  <text x="20" y="333" font-size="13" fill="#101a33" text-anchor="start" font-weight="700">input pixels</text>
+  <text x="380" y="376" font-size="12" fill="#4f5b78" text-anchor="middle">One neuron after conv → conv → pool → conv depends on 10 input pixels per axis, i.e. a 10×10 patch.</text>
+</svg>

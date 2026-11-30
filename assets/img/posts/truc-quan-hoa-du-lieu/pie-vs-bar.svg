@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Before and after. Left: a pie chart of 2026 revenue share by channel where Website at 23.3% and App at 22.8% look the same. Right: the same shares as sorted horizontal bars with labels, so the small gap is visible.">
+  <rect width="760" height="330" rx="16" fill="#f7f8fc"/>
+  <text x="380.0" y="30.0" font-size="14" fill="#101a33" text-anchor="middle" font-weight="600">The same five numbers: is Website or App bigger?</text>
+  <rect x="16.0" y="46.0" width="356.0" height="268.0" rx="12" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="30.0" y="68.0" font-size="12" fill="#e5484d" text-anchor="start" font-weight="700">Before</text>
+  <text x="80.2" y="68.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="normal">pie chart, legend, default colors</text>
+  <text x="194.0" y="92.0" font-size="12" fill="#101a33" text-anchor="middle" font-weight="600">Revenue by channel, 2026</text>
+  <path d="M128 196 L128.0 108.0 A88 88 0 0 1 215.5 186.8 Z" fill="#1f77b4" stroke="#fff" stroke-width="1.5"/>
+  <path d="M128 196 L215.5 186.8 A88 88 0 0 1 149.3 281.4 Z" fill="#ff7f0e" stroke="#fff" stroke-width="1.5"/>
+  <path d="M128 196 L149.3 281.4 A88 88 0 0 1 50.1 236.9 Z" fill="#2ca02c" stroke="#fff" stroke-width="1.5"/>
+  <path d="M128 196 L50.1 236.9 A88 88 0 0 1 58.0 142.7 Z" fill="#d62728" stroke="#fff" stroke-width="1.5"/>
+  <path d="M128 196 L58.0 142.7 A88 88 0 0 1 128.0 108.0 Z" fill="#9467bd" stroke="#fff" stroke-width="1.5"/>
+  <rect x="236.0" y="140.0" width="12.0" height="12.0" rx="0" fill="#1f77b4" stroke="none" stroke-width="1"/>
+  <text x="254.0" y="150.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal">Website</text>
+  <rect x="236.0" y="162.0" width="12.0" height="12.0" rx="0" fill="#ff7f0e" stroke="none" stroke-width="1"/>
+  <text x="254.0" y="172.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal">App</text>
+  <rect x="236.0" y="184.0" width="12.0" height="12.0" rx="0" fill="#2ca02c" stroke="none" stroke-width="1"/>
+  <text x="254.0" y="194.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal">Marketplace A</text>
+  <rect x="236.0" y="206.0" width="12.0" height="12.0" rx="0" fill="#d62728" stroke="none" stroke-width="1"/>
+  <text x="254.0" y="216.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal">Marketplace B</text>
+  <rect x="236.0" y="228.0" width="12.0" height="12.0" rx="0" fill="#9467bd" stroke="none" stroke-width="1"/>
+  <text x="254.0" y="238.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal">Social</text>
+  <text x="194.0" y="302.0" font-size="12" fill="#e5484d" text-anchor="middle" font-weight="normal">Angles of 23.3% and 22.8% look identical</text>
+  <rect x="388.0" y="46.0" width="356.0" height="268.0" rx="12" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="402.0" y="68.0" font-size="12" fill="#2740f0" text-anchor="start" font-weight="700">After</text>
+  <text x="445.6" y="68.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="normal">sorted bars, direct labels</text>
+  <text x="566.0" y="92.0" font-size="13" fill="#101a33" text-anchor="middle" font-weight="600">Website and App lead, almost tied</text>
+  <line x1="506.0" y1="108.0" x2="506.0" y2="280.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="498.0" y="128.0" font-size="12" fill="#101a33" text-anchor="end" font-weight="normal">Website</text>
+  <rect x="506.0" y="112.0" width="167.9" height="22.0" rx="0" fill="#2740f0" stroke="none" stroke-width="1"/>
+  <text x="679.9" y="128.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="600">23.3%</text>
+  <text x="498.0" y="162.0" font-size="12" fill="#101a33" text-anchor="end" font-weight="normal">App</text>
+  <rect x="506.0" y="146.0" width="164.1" height="22.0" rx="0" fill="#2740f0" stroke="none" stroke-width="1"/>
+  <text x="676.1" y="162.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="600">22.8%</text>
+  <text x="498.0" y="196.0" font-size="12" fill="#101a33" text-anchor="end" font-weight="normal">Marketplace A</text>
+  <rect x="506.0" y="180.0" width="152.6" height="22.0" rx="0" fill="#2740f0" stroke="none" stroke-width="1"/>
+  <text x="664.6" y="196.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="600">21.2%</text>
+  <text x="498.0" y="230.0" font-size="12" fill="#101a33" text-anchor="end" font-weight="normal">Marketplace B</text>
+  <rect x="506.0" y="214.0" width="130.0" height="22.0" rx="0" fill="#2740f0" stroke="none" stroke-width="1"/>
+  <text x="642.0" y="230.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="600">18.0%</text>
+  <text x="498.0" y="264.0" font-size="12" fill="#101a33" text-anchor="end" font-weight="normal">Social</text>
+  <rect x="506.0" y="248.0" width="105.4" height="22.0" rx="0" fill="#2740f0" stroke="none" stroke-width="1"/>
+  <text x="617.4" y="264.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="600">14.6%</text>
+  <text x="566.0" y="302.0" font-size="12" fill="#2740f0" text-anchor="middle" font-weight="normal">One baseline: a 0.5-point gap is visible</text>
+</svg>

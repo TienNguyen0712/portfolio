@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Six steps for diagnosing why a model's performance degraded">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#4f5b78"/>
+    </marker>
+  </defs>
+  <rect width="760" height="320" rx="16" fill="#f7f8fc"/>
+
+  <!-- row 1: detect and scope -->
+  <g font-size="12" fill="#4f5b78">
+    <rect x="20" y="30" width="220" height="96" rx="12" fill="#fff" stroke="#d3d9e6" stroke-width="1.5"/>
+    <circle cx="44" cy="54" r="14" fill="#2740f0"/><text x="44" y="59" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+    <text x="66" y="59" font-size="15" font-weight="700" fill="#101a33">Confirm the drop</text>
+    <text x="34" y="88">Against the baseline, same</text><text x="34" y="106">metric definition: is it real?</text>
+
+    <rect x="270" y="30" width="220" height="96" rx="12" fill="#fff" stroke="#d3d9e6" stroke-width="1.5"/>
+    <circle cx="294" cy="54" r="14" fill="#2740f0"/><text x="294" y="59" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+    <text x="316" y="59" font-size="15" font-weight="700" fill="#101a33">Scope it</text>
+    <text x="284" y="88">Data quality, drift, concept</text><text x="284" y="106">drift, threshold, serving system</text>
+
+    <rect x="520" y="30" width="220" height="96" rx="12" fill="#fff" stroke="#d3d9e6" stroke-width="1.5"/>
+    <circle cx="544" cy="54" r="14" fill="#2740f0"/><text x="544" y="59" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+    <text x="566" y="59" font-size="15" font-weight="700" fill="#101a33">Test hypotheses</text>
+    <text x="534" y="88">Pick a method for each</text><text x="534" y="106">suspected cause</text>
+  </g>
+  <!-- row 2: quantify and act -->
+  <g font-size="12" fill="#4f5b78">
+    <rect x="20" y="190" width="220" height="96" rx="12" fill="#fff" stroke="#d3d9e6" stroke-width="1.5"/>
+    <circle cx="44" cy="214" r="14" fill="#2740f0"/><text x="44" y="219" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+    <text x="66" y="219" font-size="15" font-weight="700" fill="#101a33">Break down the drop</text>
+    <text x="34" y="248">By group and over time:</text><text x="34" y="266">which cause explains what?</text>
+
+    <rect x="270" y="190" width="220" height="96" rx="12" fill="#fff" stroke="#d3d9e6" stroke-width="1.5"/>
+    <circle cx="294" cy="214" r="14" fill="#2740f0"/><text x="294" y="219" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+    <text x="316" y="219" font-size="15" font-weight="700" fill="#101a33">Conclude with proof</text>
+    <text x="284" y="248">Metric + confidence interval</text><text x="284" y="266">(e.g. paired bootstrap)</text>
+
+    <rect x="520" y="190" width="220" height="96" rx="12" fill="#2740f0"/>
+    <circle cx="544" cy="214" r="14" fill="#fff"/><text x="544" y="219" font-size="14" font-weight="700" fill="#2740f0" text-anchor="middle">6</text>
+    <text x="566" y="219" font-size="15" font-weight="700" fill="#fff">Act</text>
+    <text x="534" y="248" fill="#dfe5ff">Fix the data, recalibrate or</text><text x="534" y="266" fill="#dfe5ff">retrain, then evaluate again</text>
+  </g>
+  <g stroke="#4f5b78" stroke-width="2" fill="none" marker-end="url(#ar)">
+    <path d="M240 78h26"/><path d="M490 78h26"/>
+    <path d="M630 126v28H130v32"/>
+    <path d="M240 238h26"/><path d="M490 238h26"/>
+  </g>
+  <text x="380" y="146" font-size="12" fill="#4f5b78" text-anchor="middle">detect → explain → prove</text>
+</svg>

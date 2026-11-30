@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Norm of the Jacobian product dh_t/dh_0 over 50 steps for a tanh RNN with weight scale gamma 0.8, 1.0 and 1.5, log scale">
+<rect width="760" height="360" rx="16" fill="#f7f8fc"/>
+<path d="M80 290.0H650" stroke="#d3d9e6" stroke-width="1"/>
+<text x="72" y="294.0" font-size="11" fill="#4f5b78" text-anchor="end">10<tspan dy="-5" font-size="9">−6</tspan></text>
+<path d="M80 262.2H650" stroke="#d3d9e6" stroke-width="1"/>
+<text x="72" y="266.2" font-size="11" fill="#4f5b78" text-anchor="end">10<tspan dy="-5" font-size="9">−5</tspan></text>
+<path d="M80 234.4H650" stroke="#d3d9e6" stroke-width="1"/>
+<text x="72" y="238.4" font-size="11" fill="#4f5b78" text-anchor="end">10<tspan dy="-5" font-size="9">−4</tspan></text>
+<path d="M80 206.7H650" stroke="#d3d9e6" stroke-width="1"/>
+<text x="72" y="210.7" font-size="11" fill="#4f5b78" text-anchor="end">10<tspan dy="-5" font-size="9">−3</tspan></text>
+<path d="M80 178.9H650" stroke="#d3d9e6" stroke-width="1"/>
+<text x="72" y="182.9" font-size="11" fill="#4f5b78" text-anchor="end">10<tspan dy="-5" font-size="9">−2</tspan></text>
+<path d="M80 151.1H650" stroke="#d3d9e6" stroke-width="1"/>
+<text x="72" y="155.1" font-size="11" fill="#4f5b78" text-anchor="end">10<tspan dy="-5" font-size="9">−1</tspan></text>
+<path d="M80 123.3H650" stroke="#d3d9e6" stroke-width="1"/>
+<text x="72" y="127.3" font-size="11" fill="#4f5b78" text-anchor="end">10<tspan dy="-5" font-size="9">0</tspan></text>
+<path d="M80 95.6H650" stroke="#d3d9e6" stroke-width="1"/>
+<text x="72" y="99.6" font-size="11" fill="#4f5b78" text-anchor="end">10<tspan dy="-5" font-size="9">1</tspan></text>
+<path d="M80 67.8H650" stroke="#d3d9e6" stroke-width="1"/>
+<text x="72" y="71.8" font-size="11" fill="#4f5b78" text-anchor="end">10<tspan dy="-5" font-size="9">2</tspan></text>
+<path d="M80 40.0H650" stroke="#d3d9e6" stroke-width="1"/>
+<text x="72" y="44.0" font-size="11" fill="#4f5b78" text-anchor="end">10<tspan dy="-5" font-size="9">3</tspan></text>
+<path d="M80 123.3H650" stroke="#101a33" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="86" y="117.3" font-size="11" fill="#101a33">norm = 1 (signal kept intact)</text>
+<path d="M80 290H650M80 290V40" stroke="#4f5b78" stroke-width="1.5"/>
+<text x="80.0" y="308" font-size="11" fill="#4f5b78" text-anchor="middle">0</text>
+<text x="194.0" y="308" font-size="11" fill="#4f5b78" text-anchor="middle">10</text>
+<text x="308.0" y="308" font-size="11" fill="#4f5b78" text-anchor="middle">20</text>
+<text x="422.0" y="308" font-size="11" fill="#4f5b78" text-anchor="middle">30</text>
+<text x="536.0" y="308" font-size="11" fill="#4f5b78" text-anchor="middle">40</text>
+<text x="650.0" y="308" font-size="11" fill="#4f5b78" text-anchor="middle">50</text>
+<text x="365.0" y="334" font-size="13" fill="#101a33" text-anchor="middle">number of steps the gradient travels back (t)</text>
+<text x="22" y="165.0" font-size="13" fill="#101a33" text-anchor="middle" transform="rotate(-90 22 165.0)">norm of ∂h_t / ∂h_0 (log scale)</text>
+<path d="M80.0 123.3 L91.4 118.4 L102.8 113.6 L114.2 108.8 L125.6 104.3 L137.0 100.5 L148.4 96.9 L159.8 93.9 L171.2 92.4 L182.6 89.6 L194.0 89.2 L205.4 87.1 L216.8 85.7 L228.2 84.6 L239.6 84.3 L251.0 82.4 L262.4 81.7 L273.8 81.4 L285.2 80.8 L296.6 80.7 L308.0 81.4 L319.4 79.8 L330.8 80.3 L342.2 82.1 L353.6 82.1 L365.0 80.5 L376.4 79.7 L387.8 79.4 L399.2 77.7 L410.6 75.4 L422.0 72.6 L433.4 71.8 L444.8 71.5 L456.2 70.8 L467.6 69.5 L479.0 68.3 L490.4 68.1 L501.8 66.9 L513.2 66.8 L524.6 66.3 L536.0 66.4 L547.4 63.8 L558.8 64.3 L570.2 61.5 L581.6 60.1 L593.0 58.4 L604.4 57.5 L615.8 55.6 L627.2 56.1 L638.6 54.6 L650.0 53.3" fill="none" stroke="#e5484d" stroke-width="2.5"/>
+<text x="658" y="51.3" font-size="13" font-weight="700" fill="#e5484d">γ = 1.5</text>
+<text x="658" y="66.3" font-size="11" fill="#e5484d">explodes</text>
+<path d="M80.0 123.3 L91.4 123.3 L102.8 123.4 L114.2 123.4 L125.6 123.6 L137.0 124.0 L148.4 124.4 L159.8 124.9 L171.2 125.6 L182.6 126.4 L194.0 127.3 L205.4 128.2 L216.8 128.6 L228.2 129.2 L239.6 129.6 L251.0 130.1 L262.4 130.4 L273.8 131.2 L285.2 131.6 L296.6 132.5 L308.0 133.3 L319.4 134.3 L330.8 135.2 L342.2 136.2 L353.6 137.2 L365.0 138.0 L376.4 139.0 L387.8 139.7 L399.2 140.0 L410.6 141.2 L422.0 141.9 L433.4 143.0 L444.8 143.8 L456.2 144.6 L467.6 145.4 L479.0 145.9 L490.4 146.5 L501.8 147.3 L513.2 147.8 L524.6 149.0 L536.0 150.0 L547.4 150.7 L558.8 151.3 L570.2 152.4 L581.6 153.4 L593.0 153.9 L604.4 154.5 L615.8 155.0 L627.2 155.6 L638.6 156.2 L650.0 156.9" fill="none" stroke="#4f5b78" stroke-width="2.5"/>
+<text x="658" y="154.9" font-size="13" font-weight="700" fill="#4f5b78">γ = 1.0</text>
+<text x="658" y="169.9" font-size="11" fill="#4f5b78">still fades</text>
+<path d="M80.0 123.3 L91.4 126.0 L102.8 128.7 L114.2 131.5 L125.6 134.4 L137.0 137.3 L148.4 140.2 L159.8 143.1 L171.2 146.2 L182.6 149.4 L194.0 152.4 L205.4 155.5 L216.8 158.4 L228.2 161.2 L239.6 163.9 L251.0 166.7 L262.4 169.4 L273.8 172.1 L285.2 174.8 L296.6 178.1 L308.0 181.2 L319.4 184.2 L330.8 187.3 L342.2 190.6 L353.6 193.8 L365.0 196.6 L376.4 199.7 L387.8 202.6 L399.2 205.4 L410.6 208.4 L422.0 211.2 L433.4 214.0 L444.8 216.8 L456.2 219.7 L467.6 222.7 L479.0 225.7 L490.4 228.7 L501.8 231.6 L513.2 234.4 L524.6 237.9 L536.0 241.2 L547.4 244.4 L558.8 247.3 L570.2 250.6 L581.6 253.4 L593.0 256.2 L604.4 259.0 L615.8 261.9 L627.2 264.6 L638.6 267.4 L650.0 270.4" fill="none" stroke="#2740f0" stroke-width="2.5"/>
+<text x="658" y="268.4" font-size="13" font-weight="700" fill="#2740f0">γ = 0.8</text>
+<text x="658" y="283.4" font-size="11" fill="#2740f0">vanishes</text>
+</svg>

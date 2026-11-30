@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 384" width="760" height="384" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Train and test AUC for five ways to encode the district column. No district: train 0.744, test 0.728; One-hot, standardized: train 0.844, test 0.670; One-hot, kept 0/1: train 0.769, test 0.734; Target enc., naive: train 0.829, test 0.700; Target enc., out-of-fold: train 0.756, test 0.733.">
+  <rect width="760" height="384" rx="16" fill="#f7f8fc"/>
+  <text x="30.0" y="32.0" font-size="15" fill="#101a33" text-anchor="start" font-weight="600">Encoding a 299-level district column: train vs test AUC</text>
+  <rect x="470.0" y="46.0" width="12.0" height="12.0" fill="#9fb0ff"/>
+  <text x="488.0" y="57.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="normal">train</text>
+  <rect x="540.0" y="46.0" width="12.0" height="12.0" fill="#2740f0"/>
+  <text x="558.0" y="57.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="normal">test (2026)</text>
+  <line x1="230.0" y1="74.0" x2="230.0" y2="330.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="230.0" y="348.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">0.60</text>
+  <line x1="308.3" y1="74.0" x2="308.3" y2="330.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="308.3" y="348.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">0.65</text>
+  <line x1="386.7" y1="74.0" x2="386.7" y2="330.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="386.7" y="348.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">0.70</text>
+  <line x1="465.0" y1="74.0" x2="465.0" y2="330.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="465.0" y="348.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">0.75</text>
+  <line x1="543.3" y1="74.0" x2="543.3" y2="330.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="543.3" y="348.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">0.80</text>
+  <line x1="621.7" y1="74.0" x2="621.7" y2="330.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="621.7" y="348.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">0.85</text>
+  <line x1="700.0" y1="74.0" x2="700.0" y2="330.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="700.0" y="348.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">0.90</text>
+  <text x="220.0" y="104.0" font-size="13" fill="#101a33" text-anchor="end" font-weight="normal">No district</text>
+  <rect x="230.0" y="82.0" width="225.6" height="16.0" fill="#9fb0ff"/>
+  <rect x="230.0" y="100.0" width="200.5" height="16.0" fill="#2740f0"/>
+  <text x="460.6" y="95.0" font-size="11" fill="#4f5b78" text-anchor="start" font-weight="normal">0.744</text>
+  <text x="435.5" y="113.0" font-size="11" fill="#101a33" text-anchor="start" font-weight="normal">0.728</text>
+  <text x="220.0" y="154.0" font-size="13" fill="#e5484d" text-anchor="end" font-weight="normal">One-hot, standardized</text>
+  <rect x="230.0" y="132.0" width="382.3" height="16.0" fill="#9fb0ff"/>
+  <rect x="230.0" y="150.0" width="109.7" height="16.0" fill="#2740f0"/>
+  <text x="617.3" y="145.0" font-size="11" fill="#4f5b78" text-anchor="start" font-weight="normal">0.844</text>
+  <text x="344.7" y="163.0" font-size="11" fill="#101a33" text-anchor="start" font-weight="normal">0.670</text>
+  <text x="220.0" y="204.0" font-size="13" fill="#101a33" text-anchor="end" font-weight="normal">One-hot, kept 0/1</text>
+  <rect x="230.0" y="182.0" width="264.8" height="16.0" fill="#9fb0ff"/>
+  <rect x="230.0" y="200.0" width="209.9" height="16.0" fill="#2740f0"/>
+  <text x="499.8" y="195.0" font-size="11" fill="#4f5b78" text-anchor="start" font-weight="normal">0.769</text>
+  <text x="444.9" y="213.0" font-size="11" fill="#101a33" text-anchor="start" font-weight="normal">0.734</text>
+  <text x="220.0" y="254.0" font-size="13" fill="#e5484d" text-anchor="end" font-weight="normal">Target enc., naive</text>
+  <rect x="230.0" y="232.0" width="358.8" height="16.0" fill="#9fb0ff"/>
+  <rect x="230.0" y="250.0" width="156.7" height="16.0" fill="#2740f0"/>
+  <text x="593.8" y="245.0" font-size="11" fill="#4f5b78" text-anchor="start" font-weight="normal">0.829</text>
+  <text x="391.7" y="263.0" font-size="11" fill="#101a33" text-anchor="start" font-weight="normal">0.700</text>
+  <text x="220.0" y="304.0" font-size="13" fill="#101a33" text-anchor="end" font-weight="normal">Target enc., out-of-fold</text>
+  <rect x="230.0" y="282.0" width="244.4" height="16.0" fill="#9fb0ff"/>
+  <rect x="230.0" y="300.0" width="208.4" height="16.0" fill="#2740f0"/>
+  <text x="479.4" y="295.0" font-size="11" fill="#4f5b78" text-anchor="start" font-weight="normal">0.756</text>
+  <text x="443.4" y="313.0" font-size="11" fill="#101a33" text-anchor="start" font-weight="normal">0.733</text>
+  <text x="465.0" y="366.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">AUC (axis starts at 0.60)</text>
+</svg>

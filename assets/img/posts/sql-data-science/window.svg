@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="A table of orders for three users. Each user is a partition sorted by order date. ROW_NUMBER restarts at 1 in each partition and LAG returns the previous order date, which is NULL on the first row of each user.">
+  <rect width="760" height="340" rx="16" fill="#f7f8fc"/>
+  <defs>
+    <marker id="ah101a33" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#101a33"/></marker>
+    <marker id="ah2740f0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2740f0"/></marker>
+    <marker id="ahe5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#e5484d"/></marker>
+    <marker id="ah4f5b78" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4f5b78"/></marker>
+  </defs>
+  <text x="380.0" y="30.0" font-size="14" fill="#101a33" text-anchor="middle" font-weight="600">ROW_NUMBER() and LAG() OVER (PARTITION BY user_id ORDER BY order_date)</text>
+  <rect x="130.0" y="62.0" width="585.0" height="226.0" rx="8" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="140.0" y="82.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="600" font-family="Consolas, 'Courier New', monospace">user_id</text>
+  <text x="220.0" y="82.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="600" font-family="Consolas, 'Courier New', monospace">order_date</text>
+  <text x="335.0" y="82.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="600" font-family="Consolas, 'Courier New', monospace">LAG(order_date)</text>
+  <text x="480.0" y="82.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="600" font-family="Consolas, 'Courier New', monospace">days since prev</text>
+  <text x="610.0" y="82.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="600" font-family="Consolas, 'Courier New', monospace">ROW_NUMBER()</text>
+  <rect x="131" y="92" width="583" height="28" fill="#eef1ff"/>
+  <text x="140.0" y="111.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">2</text>
+  <text x="220.0" y="111.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">2026-02-27</text>
+  <text x="335.0" y="111.0" font-size="12" fill="#e5484d" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">NULL</text>
+  <text x="480.0" y="111.0" font-size="12" fill="#e5484d" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">NULL</text>
+  <text x="610.0" y="111.0" font-size="12" fill="#2740f0" text-anchor="start" font-weight="700" font-family="Consolas, 'Courier New', monospace">1</text>
+  <rect x="131" y="120" width="583" height="28" fill="#eef1ff"/>
+  <text x="140.0" y="139.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">2</text>
+  <text x="220.0" y="139.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">2026-03-26</text>
+  <text x="335.0" y="139.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">2026-02-27</text>
+  <text x="480.0" y="139.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">27</text>
+  <text x="610.0" y="139.0" font-size="12" fill="#2740f0" text-anchor="start" font-weight="700" font-family="Consolas, 'Courier New', monospace">2</text>
+  <rect x="131" y="148" width="583" height="28" fill="#eef1ff"/>
+  <text x="140.0" y="167.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">2</text>
+  <text x="220.0" y="167.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">2026-06-19</text>
+  <text x="335.0" y="167.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">2026-03-26</text>
+  <text x="480.0" y="167.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">85</text>
+  <text x="610.0" y="167.0" font-size="12" fill="#2740f0" text-anchor="start" font-weight="700" font-family="Consolas, 'Courier New', monospace">3</text>
+  <rect x="131" y="176" width="583" height="28" fill="#eef1ff"/>
+  <text x="140.0" y="195.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">2</text>
+  <text x="220.0" y="195.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">2026-08-27</text>
+  <text x="335.0" y="195.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">2026-06-19</text>
+  <text x="480.0" y="195.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">69</text>
+  <text x="610.0" y="195.0" font-size="12" fill="#2740f0" text-anchor="start" font-weight="700" font-family="Consolas, 'Courier New', monospace">4</text>
+  <rect x="131" y="204" width="583" height="28" fill="#fff6db"/>
+  <line x1="130.0" y1="204.0" x2="715.0" y2="204.0" stroke="#101a33" stroke-width="1.5"/>
+  <text x="140.0" y="223.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">4</text>
+  <text x="220.0" y="223.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">2026-06-05</text>
+  <text x="335.0" y="223.0" font-size="12" fill="#e5484d" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">NULL</text>
+  <text x="480.0" y="223.0" font-size="12" fill="#e5484d" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">NULL</text>
+  <text x="610.0" y="223.0" font-size="12" fill="#2740f0" text-anchor="start" font-weight="700" font-family="Consolas, 'Courier New', monospace">1</text>
+  <rect x="131" y="232" width="583" height="28" fill="#e9f7ef"/>
+  <line x1="130.0" y1="232.0" x2="715.0" y2="232.0" stroke="#101a33" stroke-width="1.5"/>
+  <text x="140.0" y="251.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">8</text>
+  <text x="220.0" y="251.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">2026-07-20</text>
+  <text x="335.0" y="251.0" font-size="12" fill="#e5484d" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">NULL</text>
+  <text x="480.0" y="251.0" font-size="12" fill="#e5484d" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">NULL</text>
+  <text x="610.0" y="251.0" font-size="12" fill="#2740f0" text-anchor="start" font-weight="700" font-family="Consolas, 'Courier New', monospace">1</text>
+  <rect x="131" y="260" width="583" height="28" fill="#e9f7ef"/>
+  <text x="140.0" y="279.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">8</text>
+  <text x="220.0" y="279.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">2026-08-04</text>
+  <text x="335.0" y="279.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">2026-07-20</text>
+  <text x="480.0" y="279.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">15</text>
+  <text x="610.0" y="279.0" font-size="12" fill="#2740f0" text-anchor="start" font-weight="700" font-family="Consolas, 'Courier New', monospace">2</text>
+  <path d="M 292.0 102.0 C 312.0 102.0, 310.0 130.0, 330.0 130.0" fill="none" stroke="#2740f0" stroke-width="1.5" marker-end="url(#ah2740f0)"/>
+  <path d="M 120 96 L 114 96 L 114 200 L 120 200" fill="none" stroke="#4f5b78" stroke-width="1.5"/>
+  <text x="108.0" y="152.0" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">partition 2</text>
+  <path d="M 120 208 L 114 208 L 114 228 L 120 228" fill="none" stroke="#4f5b78" stroke-width="1.5"/>
+  <text x="108.0" y="222.0" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">partition 4</text>
+  <path d="M 120 236 L 114 236 L 114 284 L 120 284" fill="none" stroke="#4f5b78" stroke-width="1.5"/>
+  <text x="108.0" y="264.0" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">partition 8</text>
+  <text x="380.0" y="318.0" font-size="12" fill="#101a33" text-anchor="middle" font-weight="normal">Numbering restarts at 1 in each partition; LAG is NULL on the first row of each partition.</text>
+</svg>

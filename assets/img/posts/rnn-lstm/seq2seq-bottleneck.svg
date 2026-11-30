@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Sequence-to-sequence model: an encoder RNN compresses the whole input into one fixed-size context vector, which a decoder RNN unrolls into the output">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#4f5b78"/>
+    </marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#e5484d"/>
+    </marker>
+  </defs>
+  <rect width="760" height="320" rx="16" fill="#f7f8fc"/>
+
+  <text x="169" y="36" font-size="14" font-weight="700" fill="#101a33" text-anchor="middle">Encoder</text>
+  <text x="563" y="36" font-size="14" font-weight="700" fill="#101a33" text-anchor="middle">Decoder</text>
+
+  <!-- encoder cells -->
+  <g fill="#fff" stroke="#2740f0" stroke-width="2">
+    <rect x="30" y="120" width="56" height="50" rx="10"/><rect x="104" y="120" width="56" height="50" rx="10"/>
+    <rect x="178" y="120" width="56" height="50" rx="10"/><rect x="252" y="120" width="56" height="50" rx="10"/>
+  </g>
+  <g stroke="#4f5b78" stroke-width="1.8" marker-end="url(#a)">
+    <path d="M86 145H102"/><path d="M160 145H176"/><path d="M234 145H250"/>
+    <path d="M58 225V172"/><path d="M132 225V172"/><path d="M206 225V172"/><path d="M280 225V172"/>
+  </g>
+  <g font-size="14" fill="#101a33" text-anchor="middle">
+    <text x="58" y="244">x₁</text><text x="132" y="244">x₂</text><text x="206" y="244">x₃</text><text x="280" y="244">x₄</text>
+  </g>
+
+  <!-- context vector bottleneck -->
+  <path d="M308 145H334" stroke="#e5484d" stroke-width="2.5" marker-end="url(#r)"/>
+  <rect x="336" y="112" width="60" height="66" rx="8" fill="#ffd166" stroke="#e5484d" stroke-width="2.5"/>
+  <text x="366" y="150" font-size="16" font-weight="700" fill="#101a33" text-anchor="middle">c</text>
+  <text x="366" y="96" font-size="12" fill="#e5484d" text-anchor="middle">context vector</text>
+  <text x="366" y="198" font-size="12" fill="#e5484d" text-anchor="middle">fixed size</text>
+  <path d="M396 145H422" stroke="#e5484d" stroke-width="2.5" marker-end="url(#r)"/>
+
+  <!-- decoder cells -->
+  <g fill="#fff" stroke="#e5484d" stroke-width="2">
+    <rect x="424" y="120" width="56" height="50" rx="10"/><rect x="498" y="120" width="56" height="50" rx="10"/>
+    <rect x="572" y="120" width="56" height="50" rx="10"/><rect x="646" y="120" width="56" height="50" rx="10"/>
+  </g>
+  <g stroke="#4f5b78" stroke-width="1.8" marker-end="url(#a)">
+    <path d="M480 145H496"/><path d="M554 145H570"/><path d="M628 145H644"/>
+    <path d="M452 120V72"/><path d="M526 120V72"/><path d="M600 120V72"/><path d="M674 120V72"/>
+  </g>
+  <g font-size="14" fill="#101a33" text-anchor="middle">
+    <text x="452" y="62">y₁</text><text x="526" y="62">y₂</text><text x="600" y="62">y₃</text><text x="674" y="62">y₄</text>
+  </g>
+  <!-- previous output fed back -->
+  <g stroke="#9fb0ff" stroke-width="1.5" fill="none" stroke-dasharray="4 3" marker-end="url(#a)">
+    <path d="M466 82C486 90 498 200 512 172"/><path d="M540 82C560 90 572 200 586 172"/><path d="M614 82C634 90 646 200 660 172"/>
+  </g>
+  <text x="563" y="214" font-size="11" fill="#4f5b78" text-anchor="middle">each output is fed back as the next input</text>
+
+  <text x="380" y="270" font-size="13" fill="#101a33" text-anchor="middle">However long the input is, it has to squeeze through one fixed-size vector c.</text>
+  <text x="380" y="292" font-size="13" fill="#2740f0" text-anchor="middle">Attention removes the bottleneck: the decoder can look back at every encoder state.</text>
+</svg>

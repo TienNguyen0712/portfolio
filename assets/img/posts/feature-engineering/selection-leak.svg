@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Cross-validated AUC on pure noise versus number of selected columns. Selecting the top columns on all rows gives AUC from 0.63 to 0.95; selecting inside each fold stays near 0.5 (0.50 to 0.58).">
+  <rect width="760" height="360" rx="16" fill="#f7f8fc"/>
+  <text x="30.0" y="32.0" font-size="15" fill="#101a33" text-anchor="start" font-weight="600">Pure noise: 1,000 random columns, random labels, 200 rows</text>
+  <line x1="80.0" y1="300.0" x2="720.0" y2="300.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="72.0" y="304.0" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">0.3</text>
+  <line x1="80.0" y1="267.1" x2="720.0" y2="267.1" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="72.0" y="271.1" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">0.4</text>
+  <line x1="80.0" y1="234.3" x2="720.0" y2="234.3" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="72.0" y="238.3" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">0.5</text>
+  <line x1="80.0" y1="201.4" x2="720.0" y2="201.4" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="72.0" y="205.4" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">0.6</text>
+  <line x1="80.0" y1="168.6" x2="720.0" y2="168.6" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="72.0" y="172.6" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">0.7</text>
+  <line x1="80.0" y1="135.7" x2="720.0" y2="135.7" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="72.0" y="139.7" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">0.8</text>
+  <line x1="80.0" y1="102.9" x2="720.0" y2="102.9" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="72.0" y="106.9" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">0.9</text>
+  <line x1="80.0" y1="70.0" x2="720.0" y2="70.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="72.0" y="74.0" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">1.0</text>
+  <line x1="80.0" y1="300.0" x2="80.0" y2="305.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="80.0" y="320.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">1</text>
+  <line x1="163.7" y1="300.0" x2="163.7" y2="305.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="163.7" y="320.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">2</text>
+  <line x1="274.4" y1="300.0" x2="274.4" y2="305.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="274.4" y="320.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">5</text>
+  <line x1="358.1" y1="300.0" x2="358.1" y2="305.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="358.1" y="320.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">10</text>
+  <line x1="441.9" y1="300.0" x2="441.9" y2="305.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="441.9" y="320.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">20</text>
+  <line x1="552.5" y1="300.0" x2="552.5" y2="305.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="552.5" y="320.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">50</text>
+  <line x1="636.3" y1="300.0" x2="636.3" y2="305.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="636.3" y="320.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">100</text>
+  <line x1="720.0" y1="300.0" x2="720.0" y2="305.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="720.0" y="320.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">200</text>
+  <text x="400.0" y="340.0" font-size="13" fill="#4f5b78" text-anchor="middle" font-weight="normal">Number of columns kept (k, log scale)</text>
+  <text x="26.0" y="185.0" font-size="13" fill="#4f5b78" text-anchor="middle" font-weight="normal" transform="rotate(-90 26 185.0)">5-fold CV AUC</text>
+  <line x1="80.0" y1="234.3" x2="720.0" y2="234.3" stroke="#101a33" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="88.0" y="252.3" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal">no signal = 0.5</text>
+  <polyline points="80.0,190.2 163.7,178.0 274.4,159.2 358.1,135.1 441.9,120.2 552.5,103.3 636.3,91.0 720.0,86.7" fill="none" stroke="#e5484d" stroke-width="2.5"/>
+  <circle cx="80.0" cy="190.2" r="3.5" fill="#e5484d"/>
+  <circle cx="163.7" cy="178.0" r="3.5" fill="#e5484d"/>
+  <circle cx="274.4" cy="159.2" r="3.5" fill="#e5484d"/>
+  <circle cx="358.1" cy="135.1" r="3.5" fill="#e5484d"/>
+  <circle cx="441.9" cy="120.2" r="3.5" fill="#e5484d"/>
+  <circle cx="552.5" cy="103.3" r="3.5" fill="#e5484d"/>
+  <circle cx="636.3" cy="91.0" r="3.5" fill="#e5484d"/>
+  <circle cx="720.0" cy="86.7" r="3.5" fill="#e5484d"/>
+  <polyline points="80.0,231.9 163.7,230.0 274.4,226.0 358.1,212.0 441.9,227.0 552.5,235.2 636.3,209.3 720.0,223.1" fill="none" stroke="#2740f0" stroke-width="2.5"/>
+  <circle cx="80.0" cy="231.9" r="3.5" fill="#2740f0"/>
+  <circle cx="163.7" cy="230.0" r="3.5" fill="#2740f0"/>
+  <circle cx="274.4" cy="226.0" r="3.5" fill="#2740f0"/>
+  <circle cx="358.1" cy="212.0" r="3.5" fill="#2740f0"/>
+  <circle cx="441.9" cy="227.0" r="3.5" fill="#2740f0"/>
+  <circle cx="552.5" cy="235.2" r="3.5" fill="#2740f0"/>
+  <circle cx="636.3" cy="209.3" r="3.5" fill="#2740f0"/>
+  <circle cx="720.0" cy="223.1" r="3.5" fill="#2740f0"/>
+  <line x1="96.0" y1="82.0" x2="120.0" y2="82.0" stroke="#e5484d" stroke-width="2.5"/>
+  <text x="126.0" y="86.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal">select on all rows, then CV</text>
+  <line x1="96.0" y1="102.0" x2="120.0" y2="102.0" stroke="#2740f0" stroke-width="2.5"/>
+  <text x="126.0" y="106.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal">select inside each fold</text>
+</svg>

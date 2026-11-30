@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Average over 2000 resamples: the best cross-validated log-loss among n random trials keeps falling as n grows, while the true log-loss of the chosen configuration levels off. The gap between them, the optimism from selection, grows from about 0.002 at one trial to about 0.009 at 150 trials.">
+  <rect width="760" height="340" rx="16" fill="#f7f8fc"/>
+  <text x="30.0" y="36.0" font-size="14" fill="#101a33" text-anchor="start" font-weight="600">Best of n random trials: CV score vs true score of the chosen configuration</text>
+  <line x1="90.0" y1="246.7" x2="600.0" y2="246.7" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="82.0" y="250.7" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">0.48</text>
+  <line x1="90.0" y1="200.0" x2="600.0" y2="200.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="82.0" y="204.0" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">0.50</text>
+  <line x1="90.0" y1="153.3" x2="600.0" y2="153.3" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="82.0" y="157.3" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">0.52</text>
+  <line x1="90.0" y1="106.7" x2="600.0" y2="106.7" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="82.0" y="110.7" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">0.54</text>
+  <line x1="90.0" y1="60.0" x2="600.0" y2="60.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="82.0" y="64.0" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">0.56</text>
+  <line x1="90.0" y1="270.0" x2="90.0" y2="275.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="90.0" y="290.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">1</text>
+  <line x1="201.8" y1="270.0" x2="201.8" y2="275.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="201.8" y="290.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">3</text>
+  <line x1="324.4" y1="270.0" x2="324.4" y2="275.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="324.4" y="290.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">10</text>
+  <line x1="436.2" y1="270.0" x2="436.2" y2="275.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="436.2" y="290.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">30</text>
+  <line x1="558.7" y1="270.0" x2="558.7" y2="275.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="558.7" y="290.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">100</text>
+  <line x1="600.0" y1="270.0" x2="600.0" y2="275.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="600.0" y="290.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">150</text>
+  <text x="345.0" y="312.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">number of trials n (log scale)</text>
+  <text x="34.0" y="165.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal" transform="rotate(-90 34.0 165.0)">log-loss (lower is better)</text>
+  <path d="M90.0 75.6 L160.6 156.5 L201.8 184.0 L253.8 206.2 L288.1 217.6 L324.4 223.9 L365.6 228.0 L394.9 230.2 L436.2 232.2 L488.2 233.6 L529.4 234.5 L558.7 235.1 L600.0 236.5 L600.0 257.0 L558.7 255.0 L529.4 254.0 L488.2 252.0 L436.2 249.5 L394.9 246.5 L365.6 243.8 L324.4 238.4 L288.1 231.3 L253.8 219.1 L201.8 194.4 L160.6 165.8 L90.0 79.8 Z" fill="#ffd166" fill-opacity="0.45" stroke="none"/>
+  <path d="M90.0 75.6 L160.6 156.5 L201.8 184.0 L253.8 206.2 L288.1 217.6 L324.4 223.9 L365.6 228.0 L394.9 230.2 L436.2 232.2 L488.2 233.6 L529.4 234.5 L558.7 235.1 L600.0 236.5" fill="none" stroke="#e5484d" stroke-width="2.5"/>
+  <path d="M90.0 79.8 L160.6 165.8 L201.8 194.4 L253.8 219.1 L288.1 231.3 L324.4 238.4 L365.6 243.8 L394.9 246.5 L436.2 249.5 L488.2 252.0 L529.4 254.0 L558.7 255.0 L600.0 257.0" fill="none" stroke="#2740f0" stroke-width="2.5"/>
+  <circle cx="90.0" cy="75.6" r="3.5" fill="#e5484d" stroke="none" stroke-width="1.5"/>
+  <circle cx="160.6" cy="156.5" r="3.5" fill="#e5484d" stroke="none" stroke-width="1.5"/>
+  <circle cx="201.8" cy="184.0" r="3.5" fill="#e5484d" stroke="none" stroke-width="1.5"/>
+  <circle cx="253.8" cy="206.2" r="3.5" fill="#e5484d" stroke="none" stroke-width="1.5"/>
+  <circle cx="288.1" cy="217.6" r="3.5" fill="#e5484d" stroke="none" stroke-width="1.5"/>
+  <circle cx="324.4" cy="223.9" r="3.5" fill="#e5484d" stroke="none" stroke-width="1.5"/>
+  <circle cx="365.6" cy="228.0" r="3.5" fill="#e5484d" stroke="none" stroke-width="1.5"/>
+  <circle cx="394.9" cy="230.2" r="3.5" fill="#e5484d" stroke="none" stroke-width="1.5"/>
+  <circle cx="436.2" cy="232.2" r="3.5" fill="#e5484d" stroke="none" stroke-width="1.5"/>
+  <circle cx="488.2" cy="233.6" r="3.5" fill="#e5484d" stroke="none" stroke-width="1.5"/>
+  <circle cx="529.4" cy="234.5" r="3.5" fill="#e5484d" stroke="none" stroke-width="1.5"/>
+  <circle cx="558.7" cy="235.1" r="3.5" fill="#e5484d" stroke="none" stroke-width="1.5"/>
+  <circle cx="600.0" cy="236.5" r="3.5" fill="#e5484d" stroke="none" stroke-width="1.5"/>
+  <circle cx="90.0" cy="79.8" r="3.5" fill="#2740f0" stroke="none" stroke-width="1.5"/>
+  <circle cx="160.6" cy="165.8" r="3.5" fill="#2740f0" stroke="none" stroke-width="1.5"/>
+  <circle cx="201.8" cy="194.4" r="3.5" fill="#2740f0" stroke="none" stroke-width="1.5"/>
+  <circle cx="253.8" cy="219.1" r="3.5" fill="#2740f0" stroke="none" stroke-width="1.5"/>
+  <circle cx="288.1" cy="231.3" r="3.5" fill="#2740f0" stroke="none" stroke-width="1.5"/>
+  <circle cx="324.4" cy="238.4" r="3.5" fill="#2740f0" stroke="none" stroke-width="1.5"/>
+  <circle cx="365.6" cy="243.8" r="3.5" fill="#2740f0" stroke="none" stroke-width="1.5"/>
+  <circle cx="394.9" cy="246.5" r="3.5" fill="#2740f0" stroke="none" stroke-width="1.5"/>
+  <circle cx="436.2" cy="249.5" r="3.5" fill="#2740f0" stroke="none" stroke-width="1.5"/>
+  <circle cx="488.2" cy="252.0" r="3.5" fill="#2740f0" stroke="none" stroke-width="1.5"/>
+  <circle cx="529.4" cy="254.0" r="3.5" fill="#2740f0" stroke="none" stroke-width="1.5"/>
+  <circle cx="558.7" cy="255.0" r="3.5" fill="#2740f0" stroke="none" stroke-width="1.5"/>
+  <circle cx="600.0" cy="257.0" r="3.5" fill="#2740f0" stroke="none" stroke-width="1.5"/>
+  <text x="612.0" y="234.5" font-size="12" fill="#e5484d" text-anchor="start" font-weight="600">true score: 0.4844</text>
+  <text x="612.0" y="269.0" font-size="12" fill="#2740f0" text-anchor="start" font-weight="600">best CV: 0.4756</text>
+  <text x="612.0" y="120.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="normal">shaded gap =</text>
+  <text x="612.0" y="136.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="normal">optimism from</text>
+  <text x="612.0" y="152.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="normal">picking the best</text>
+</svg>

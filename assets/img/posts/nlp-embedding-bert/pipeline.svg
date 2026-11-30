@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="NLP pipeline: normalize, tokenize, represent, model">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4f5b78"/></marker></defs>
+<rect width="760" height="300" rx="16" fill="#f7f8fc"/>
+<text x="380" y="34" font-size="15" fill="#101a33" text-anchor="middle" font-weight="700">A classic NLP pipeline</text>
+<rect x="30" y="60" width="145" height="46" rx="10" fill="#fff" stroke="#2740f0" stroke-width="2"/>
+<text x="102.5" y="89" font-size="14" fill="#101a33" text-anchor="middle" font-weight="700">1. Normalize</text>
+<text x="102.5" y="132" font-size="12" fill="#4f5b78" text-anchor="middle">Unicode NFC</text>
+<text x="102.5" y="152" font-size="12" fill="#4f5b78" text-anchor="middle">consistent tone marks</text>
+<text x="102.5" y="172" font-size="12" fill="#4f5b78" text-anchor="middle">lowercase? URLs, emoji</text>
+<path d="M177 83H213" stroke="#4f5b78" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="215" y="60" width="145" height="46" rx="10" fill="#fff" stroke="#2740f0" stroke-width="2"/>
+<text x="287.5" y="89" font-size="14" fill="#101a33" text-anchor="middle" font-weight="700">2. Tokenize</text>
+<text x="287.5" y="132" font-size="12" fill="#4f5b78" text-anchor="middle">syllables to words</text>
+<text x="287.5" y="152" font-size="12" fill="#4f5b78" text-anchor="middle">(word segmentation)</text>
+<text x="287.5" y="172" font-size="12" fill="#4f5b78" text-anchor="middle">or subword pieces</text>
+<path d="M362 83H398" stroke="#4f5b78" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="400" y="60" width="145" height="46" rx="10" fill="#fff" stroke="#2740f0" stroke-width="2"/>
+<text x="472.5" y="89" font-size="14" fill="#101a33" text-anchor="middle" font-weight="700">3. Represent</text>
+<text x="472.5" y="132" font-size="12" fill="#4f5b78" text-anchor="middle">one-hot, BoW, TF-IDF</text>
+<text x="472.5" y="152" font-size="12" fill="#4f5b78" text-anchor="middle">word2vec, fastText</text>
+<text x="472.5" y="172" font-size="12" fill="#4f5b78" text-anchor="middle">contextual (BERT)</text>
+<path d="M547 83H583" stroke="#4f5b78" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="585" y="60" width="145" height="46" rx="10" fill="#fff" stroke="#2740f0" stroke-width="2"/>
+<text x="657.5" y="89" font-size="14" fill="#101a33" text-anchor="middle" font-weight="700">4. Model</text>
+<text x="657.5" y="132" font-size="12" fill="#4f5b78" text-anchor="middle">text classifier</text>
+<text x="657.5" y="152" font-size="12" fill="#4f5b78" text-anchor="middle">sequence tagger (NER)</text>
+<text x="657.5" y="172" font-size="12" fill="#4f5b78" text-anchor="middle">retrieval, QA</text>
+<text x="102" y="210" font-size="12" fill="#4f5b78" text-anchor="middle">raw text</text>
+<text x="658" y="210" font-size="12" fill="#4f5b78" text-anchor="middle">prediction</text>
+<path d="M140 206H620" stroke="#d3d9e6" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<rect x="400" y="228" width="330" height="50" rx="10" fill="#eef1ff" stroke="#9fb0ff"/>
+<text x="565" y="249" font-size="12" fill="#101a33" text-anchor="middle" font-weight="700">With BERT, steps 3 and 4 merge:</text>
+<text x="565" y="267" font-size="12" fill="#4f5b78" text-anchor="middle">one encoder learns the vectors and the task</text>
+<path d="M400 56V48H730V56" fill="none" stroke="#9fb0ff" stroke-width="2"/>
+<text x="30" y="249" font-size="12" fill="#101a33" text-anchor="start" font-weight="700">Vietnamese adds two traps:</text>
+<text x="30" y="267" font-size="12" fill="#4f5b78" text-anchor="start">spaces split syllables, and one letter can have</text>
+<text x="30" y="285" font-size="12" fill="#4f5b78" text-anchor="start">several Unicode encodings</text>
+</svg>

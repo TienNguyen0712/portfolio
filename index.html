@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Tien Nguyen — Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio và blog của một sinh viên Khoa học dữ liệu: dự án, ghi chép về đánh giá mô hình học máy, suy giảm mô hình, LLM và RAG."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Tien Nguyen — Portfolio" />
+    <meta
+      property="og:description"
+      content="Dự án và ghi chép về học máy, đánh giá mô hình, LLM và RAG."
+    />
+    <meta name="theme-color" content="#2740f0" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232740f0'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3ETN%3C/text%3E%3C/svg%3E"
+    />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <!-- media=print + onload: CDN stylesheets load in the background instead of blocking the page -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Be+Vietnam+Pro:wght@400;500;600&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css"
+      media="print"
+      onload="this.media='all'"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="top wrap">
+        <a
+          class="brand"
+          href="#profile"
+          data-go="profile"
+          aria-label="Tien Nguyen"
+          ><span class="mk">TN</span></a
+        >
+        <nav class="tabs">
+          <button
+            class="tab"
+            data-page="profile"
+            aria-current="page"
+            data-i="nav1"
+          ></button
+          ><button class="tab" data-page="blog" data-i="nav2"></button>
+        </nav>
+        <button
+          class="tool"
+          id="lang"
+          aria-label="Đổi ngôn ngữ / Switch language"
+        >
+          EN</button
+        ><button
+          class="sw"
+          id="theme"
+          role="switch"
+          aria-checked="false"
+          aria-label="Chế độ tối / Dark mode"
+        >
+          <span aria-hidden="true">☀</span><span aria-hidden="true">☾</span>
+        </button>
+      </header>
+
+      <main class="wrap" id="profile">
+        <section class="hero">
+          <div>
+            <p class="role" data-i="role"></p>
+            <h1 class="name" id="name" aria-label="Tien Nguyen">Tien Nguyen</h1>
+            <svg
+              class="scr"
+              viewBox="0 0 300 14"
+              preserveAspectRatio="none"
+              aria-hidden="true"
+            >
+              <path
+                pathLength="1"
+                d="M2 9c30-10 50 8 80 0s50-8 80 0 50 8 80 0 40-6 56-2"
+              />
+            </svg>
+            <h2 class="tag" data-i="h1"></h2>
+            <p class="lead" data-i="lead"></p>
+            <div class="acts">
+              <a class="btn pri" href="#contact" data-i="c1"></a
+              ><a class="btn" href="#projects" data-i="c2"></a
+              ><a class="btn" href="cv.pdf" download data-i="c3"></a>
+            </div>
+          </div>
+          <div class="viz">
+            <div class="pt">
+              <!-- Example portrait: swap the file for your own photo (4:5 ratio) -->
+              <img
+                src="assets/img/portrait.svg"
+                alt="Tien Nguyen"
+                width="400"
+                height="500"
+              />
+            </div>
+          </div>
+        </section>
+        <dl class="facts">
+          <div>
+            <dt data-i="f1"></dt>
+            <dd data-i="f1v"></dd>
+          </div>
+          <div>
+            <dt data-i="f2"></dt>
+            <dd>2023–2027</dd>
+          </div>
+          <div>
+            <dt>GPA</dt>
+            <dd>3.25 / 4.0</dd>
+          </div>
+        </dl>
+        <div class="mq" aria-hidden="true"><div class="mt" id="mt"></div></div>
+        <section class="sec rv" id="projects">
+          <div class="sh">
+            <h2 data-i="projH"></h2>
+            <p data-i="projP"></p>
+          </div>
+          <div id="plist"></div>
+          <p style="margin: 24px 0 0">
+            <a
+              class="btn"
+              href="https://github.com/"
+              target="_blank"
+              rel="noreferrer"
+              data-i="moreProj"
+            ></a>
+          </p>
+        </section>
+        <section class="sec rv" id="trending">
+          <div class="sh">
+            <h2 data-i="trH"></h2>
+            <p data-i="trP"></p>
+          </div>
+          <div class="cards" id="trend"></div>
+          <p style="margin: 24px 0 0">
+            <button class="btn" data-page="blog" data-i="all2"></button>
+          </p>
+        </section>
+        <section class="sec rv" id="contact">
+          <div class="contact">
+            <h2 data-i="ct"></h2>
+            <p data-i="cp"></p>
+            <div class="acts">
+              <button class="btn pri" id="copy" data-i="copy"></button
+              ><a
+                class="btn"
+                href="https://github.com/"
+                target="_blank"
+                rel="noreferrer"
+                >GitHub</a
+              ><a
+                class="btn"
+                href="https://www.linkedin.com/"
+                target="_blank"
+                rel="noreferrer"
+                >LinkedIn</a
+              >
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <main class="wrap hidden" id="blog">
+        <section class="bh">
+          <h1 data-i="bh"></h1>
+          <p data-i="bp"></p>
+        </section>
+        <div class="bt">
+          <input
+            type="search"
+            id="q"
+            data-ph="ph"
+            aria-label="Tìm bài viết"
+          /><span id="chips"></span
+          ><span class="cnt" id="cnt" aria-live="polite"></span>
+        </div>
+        <div class="cards" id="plist2"></div>
+        <nav class="pager" id="pager"></nav>
+      </main>
+      <main class="wrap hidden" id="article"></main>
+      <footer class="wrap foot">
+        © 2026 Tien Nguyen · <span data-i="foot"></span>
+      </footer>
+      <div id="toast" role="status"></div>
+    </div>
+    <!-- async: a slow CDN must not hold up the page; re-render the open post once math is available -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"
+      async
+      onload="window.renderArticle && renderArticle()"
+    ></script>
+    <script src="assets/js/app.js" defer></script>
+  </body>
+</html>

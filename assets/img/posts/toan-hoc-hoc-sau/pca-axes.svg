@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="PCA on 8 weeks of sales: PC1 follows the long axis of the point cloud and explains 92 percent of the variance">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2740f0"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e5484d"/></marker></defs>
+<rect width="760" height="380" rx="16" fill="#f7f8fc"/>
+<path d="M70 340H385M70 340V46" stroke="#4f5b78" stroke-width="1.5"/>
+<g font-size="11" fill="#4f5b78" text-anchor="middle"><text x="112" y="355">8</text><text x="154" y="355">10</text><text x="196" y="355">12</text><text x="238" y="355">14</text><text x="280" y="355">16</text><text x="322" y="355">18</text><text x="364" y="355">20</text><text x="58" y="302">8</text><text x="58" y="260">10</text><text x="58" y="218">12</text><text x="58" y="176">14</text><text x="58" y="134">16</text><text x="58" y="92">18</text></g>
+<text x="257" y="332" font-size="12" fill="#101a33">branch A (×100 cups)</text>
+<text x="78" y="50" font-size="12" fill="#101a33">branch B (×100 cups)</text>
+<path d="M98.8 323.0L356.2 94.5" stroke="#2740f0" stroke-width="1.2" fill="none" stroke-dasharray="5 4"/>
+<path d="M196.0 256.0L186.4 245.2" stroke="#9fb0ff" stroke-width="1.2" fill="none" />
+<path d="M259.0 151.0L273.8 167.7" stroke="#9fb0ff" stroke-width="1.2" fill="none" />
+<path d="M133.0 277.0L140.8 285.7" stroke="#9fb0ff" stroke-width="1.2" fill="none" />
+<path d="M322.0 172.0L298.6 145.6" stroke="#9fb0ff" stroke-width="1.2" fill="none" />
+<path d="M238.0 235.0L220.3 215.1" stroke="#9fb0ff" stroke-width="1.2" fill="none" />
+<path d="M175.0 256.0L174.7 255.6" stroke="#9fb0ff" stroke-width="1.2" fill="none" />
+<path d="M280.0 130.0L296.0 148.0" stroke="#9fb0ff" stroke-width="1.2" fill="none" />
+<path d="M217.0 193.0L229.4 207.0" stroke="#9fb0ff" stroke-width="1.2" fill="none" />
+<path d="M227.5 208.8L344.5 104.9" stroke="#2740f0" stroke-width="3" fill="none" marker-end="url(#ab)"/>
+<path d="M227.5 208.8L258.1 243.2" stroke="#e5484d" stroke-width="3" fill="none" marker-end="url(#ar)"/>
+<g fill="#101a33"><circle cx="196.0" cy="256.0" r="5"/><circle cx="259.0" cy="151.0" r="5"/><circle cx="133.0" cy="277.0" r="5"/><circle cx="322.0" cy="172.0" r="5"/><circle cx="238.0" cy="235.0" r="5"/><circle cx="175.0" cy="256.0" r="5"/><circle cx="280.0" cy="130.0" r="5"/><circle cx="217.0" cy="193.0" r="5"/></g>
+<circle cx="227.5" cy="208.8" r="5" fill="#ffd166" stroke="#101a33" stroke-width="1.5"/>
+<text x="98" y="199" font-size="12" fill="#4f5b78">mean (13.5, 12.25)</text>
+<text x="346" y="127" font-size="13" font-weight="700" fill="#2740f0">PC1</text>
+<text x="266" y="255" font-size="13" font-weight="700" fill="#e5484d">PC2</text>
+<text x="220" y="304" font-size="12" fill="#4f5b78">light lines: projection onto PC1</text>
+<rect x="430" y="24" width="310" height="332" rx="12" fill="#fff" stroke="#d3d9e6" stroke-width="1.5"/>
+<text x="448" y="54" font-size="15" font-weight="700" fill="#101a33">Explained variance</text>
+<text x="448" y="76" font-size="12" fill="#4f5b78">Eigenvalues of the 2×2 covariance matrix</text>
+<rect x="490" y="123.6" width="70" height="156.4" fill="#2740f0" rx="4"/>
+<text x="525" y="115.6" font-size="13" font-weight="700" fill="#2740f0" text-anchor="middle">92.0%</text>
+<text x="525" y="298" font-size="13" fill="#101a33" text-anchor="middle">PC1</text>
+<text x="525" y="314" font-size="11" fill="#4f5b78" text-anchor="middle">λ = 13.866</text>
+<rect x="610" y="266.4" width="70" height="13.6" fill="#e5484d" rx="4"/>
+<text x="645" y="258.4" font-size="13" font-weight="700" fill="#e5484d" text-anchor="middle">8.0%</text>
+<text x="645" y="298" font-size="13" fill="#101a33" text-anchor="middle">PC2</text>
+<text x="645" y="314" font-size="11" fill="#4f5b78" text-anchor="middle">λ = 1.205</text>
+<path d="M460 280H720" stroke="#4f5b78" stroke-width="1.2"/>
+<text x="448" y="340" font-size="12" fill="#4f5b78">Keeping k = 1 component keeps 92% of the variance.</text>
+</svg>

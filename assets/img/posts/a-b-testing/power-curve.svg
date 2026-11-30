@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" width="760" height="350" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Power of a two-proportion test versus users per group for lifts of 0.5, 1 and 2 percentage points from a 10% baseline. Reaching 80% power needs 57,763, 14,751 and 3,841 users per group; simulated points match the formula.">
+  <rect width="760" height="350" rx="16" fill="#f7f8fc"/>
+  <text x="30.0" y="32.0" font-size="14" fill="#101a33" text-anchor="start" font-weight="600">Power vs sample size per group (baseline conversion 10%, α = 0.05, two-sided)</text>
+  <line x1="80.0" y1="290.0" x2="720.0" y2="290.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="72.0" y="294.0" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">0.0</text>
+  <line x1="80.0" y1="244.0" x2="720.0" y2="244.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="72.0" y="248.0" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">0.2</text>
+  <line x1="80.0" y1="198.0" x2="720.0" y2="198.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="72.0" y="202.0" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">0.4</text>
+  <line x1="80.0" y1="152.0" x2="720.0" y2="152.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="72.0" y="156.0" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">0.6</text>
+  <line x1="80.0" y1="106.0" x2="720.0" y2="106.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="72.0" y="110.0" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">0.8</text>
+  <line x1="80.0" y1="60.0" x2="720.0" y2="60.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="72.0" y="64.0" font-size="12" fill="#4f5b78" text-anchor="end" font-weight="normal">1.0</text>
+  <line x1="80.0" y1="290.0" x2="80.0" y2="295.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="80.0" y="310.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">1k</text>
+  <line x1="163.7" y1="290.0" x2="163.7" y2="295.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="163.7" y="310.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">2k</text>
+  <line x1="274.4" y1="290.0" x2="274.4" y2="295.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="274.4" y="310.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">5k</text>
+  <line x1="358.1" y1="290.0" x2="358.1" y2="295.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="358.1" y="310.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">10k</text>
+  <line x1="441.9" y1="290.0" x2="441.9" y2="295.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="441.9" y="310.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">20k</text>
+  <line x1="552.5" y1="290.0" x2="552.5" y2="295.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="552.5" y="310.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">50k</text>
+  <line x1="636.3" y1="290.0" x2="636.3" y2="295.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="636.3" y="310.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">100k</text>
+  <line x1="720.0" y1="290.0" x2="720.0" y2="295.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="720.0" y="310.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">200k</text>
+  <text x="400.0" y="330.0" font-size="13" fill="#4f5b78" text-anchor="middle" font-weight="normal">Users per group (log scale)</text>
+  <text x="26.0" y="175.0" font-size="13" fill="#4f5b78" text-anchor="middle" font-weight="normal" transform="rotate(-90 26.0 175.0)">Power</text>
+  <line x1="80.0" y1="106.0" x2="720.0" y2="106.0" stroke="#e5484d" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="716.0" y="100.0" font-size="12" fill="#e5484d" text-anchor="end" font-weight="normal">80% target</text>
+  <path d="M80.0 221.5 L84.0 219.6 L88.1 217.6 L92.1 215.6 L96.1 213.5 L100.1 211.3 L104.2 209.1 L108.2 206.8 L112.2 204.5 L116.2 202.1 L120.3 199.6 L124.3 197.1 L128.3 194.5 L132.3 191.9 L136.4 189.2 L140.4 186.4 L144.4 183.6 L148.4 180.7 L152.5 177.8 L156.5 174.9 L160.5 171.8 L164.5 168.8 L168.6 165.6 L172.6 162.5 L176.6 159.3 L180.6 156.1 L184.7 152.8 L188.7 149.5 L192.7 146.2 L196.7 142.9 L200.8 139.6 L204.8 136.2 L208.8 132.9 L212.8 129.6 L216.9 126.3 L220.9 123.0 L224.9 119.7 L228.9 116.5 L233.0 113.3 L237.0 110.2 L241.0 107.2 L245.0 104.2 L249.1 101.2 L253.1 98.4 L257.1 95.6 L261.1 93.0 L265.2 90.4 L269.2 87.9 L273.2 85.5 L277.2 83.3 L281.3 81.2 L285.3 79.1 L289.3 77.2 L293.3 75.4 L297.4 73.8 L301.4 72.2 L305.4 70.8 L309.4 69.5 L313.5 68.3 L317.5 67.2 L321.5 66.2 L325.5 65.4 L329.6 64.6 L333.6 63.9 L337.6 63.3 L341.6 62.7 L345.7 62.3 L349.7 61.9 L353.7 61.5 L357.7 61.2 L361.8 61.0 L365.8 60.8 L369.8 60.6 L373.8 60.5 L377.9 60.4 L381.9 60.3 L385.9 60.2 L389.9 60.2 L394.0 60.1 L398.0 60.1 L402.0 60.1 L406.0 60.0 L410.1 60.0 L414.1 60.0 L418.1 60.0 L422.1 60.0 L426.2 60.0 L430.2 60.0 L434.2 60.0 L438.2 60.0 L442.3 60.0 L446.3 60.0 L450.3 60.0 L454.3 60.0 L458.4 60.0 L462.4 60.0 L466.4 60.0 L470.4 60.0 L474.5 60.0 L478.5 60.0 L482.5 60.0 L486.5 60.0 L490.6 60.0 L494.6 60.0 L498.6 60.0 L502.6 60.0 L506.7 60.0 L510.7 60.0 L514.7 60.0 L518.7 60.0 L522.8 60.0 L526.8 60.0 L530.8 60.0 L534.8 60.0 L538.9 60.0 L542.9 60.0 L546.9 60.0 L550.9 60.0 L555.0 60.0 L559.0 60.0 L563.0 60.0 L567.0 60.0 L571.1 60.0 L575.1 60.0 L579.1 60.0 L583.1 60.0 L587.2 60.0 L591.2 60.0 L595.2 60.0 L599.2 60.0 L603.3 60.0 L607.3 60.0 L611.3 60.0 L615.3 60.0 L619.4 60.0 L623.4 60.0 L627.4 60.0 L631.4 60.0 L635.5 60.0 L639.5 60.0 L643.5 60.0 L647.5 60.0 L651.6 60.0 L655.6 60.0 L659.6 60.0 L663.6 60.0 L667.7 60.0 L671.7 60.0 L675.7 60.0 L679.7 60.0 L683.8 60.0 L687.8 60.0 L691.8 60.0 L695.8 60.0 L699.9 60.0 L703.9 60.0 L707.9 60.0 L711.9 60.0 L716.0 60.0 L720.0 60.0" fill="none" stroke="#4f5b78" stroke-width="2.5"/>
+  <line x1="242.6" y1="106.0" x2="242.6" y2="290.0" stroke="#4f5b78" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <circle cx="242.6" cy="106.0" r="4" fill="#4f5b78"/>
+  <text x="247.6" y="122.0" font-size="11" fill="#4f5b78" text-anchor="start" font-weight="600">3,841</text>
+  <path d="M80.0 264.9 L84.0 264.3 L88.1 263.8 L92.1 263.2 L96.1 262.6 L100.1 262.0 L104.2 261.4 L108.2 260.8 L112.2 260.1 L116.2 259.4 L120.3 258.7 L124.3 258.0 L128.3 257.2 L132.3 256.4 L136.4 255.6 L140.4 254.8 L144.4 253.9 L148.4 253.1 L152.5 252.1 L156.5 251.2 L160.5 250.2 L164.5 249.2 L168.6 248.1 L172.6 247.1 L176.6 245.9 L180.6 244.8 L184.7 243.6 L188.7 242.4 L192.7 241.1 L196.7 239.8 L200.8 238.4 L204.8 237.0 L208.8 235.6 L212.8 234.1 L216.9 232.5 L220.9 230.9 L224.9 229.3 L228.9 227.6 L233.0 225.9 L237.0 224.1 L241.0 222.2 L245.0 220.3 L249.1 218.3 L253.1 216.3 L257.1 214.2 L261.1 212.1 L265.2 209.9 L269.2 207.7 L273.2 205.4 L277.2 203.0 L281.3 200.5 L285.3 198.0 L289.3 195.5 L293.3 192.9 L297.4 190.2 L301.4 187.5 L305.4 184.7 L309.4 181.8 L313.5 178.9 L317.5 176.0 L321.5 173.0 L325.5 169.9 L329.6 166.8 L333.6 163.7 L337.6 160.5 L341.6 157.3 L345.7 154.0 L349.7 150.8 L353.7 147.5 L357.7 144.1 L361.8 140.8 L365.8 137.5 L369.8 134.2 L373.8 130.8 L377.9 127.5 L381.9 124.2 L385.9 121.0 L389.9 117.7 L394.0 114.5 L398.0 111.4 L402.0 108.3 L406.0 105.3 L410.1 102.3 L414.1 99.5 L418.1 96.7 L422.1 94.0 L426.2 91.4 L430.2 88.8 L434.2 86.4 L438.2 84.1 L442.3 82.0 L446.3 79.9 L450.3 77.9 L454.3 76.1 L458.4 74.4 L462.4 72.8 L466.4 71.3 L470.4 70.0 L474.5 68.8 L478.5 67.6 L482.5 66.6 L486.5 65.7 L490.6 64.9 L494.6 64.1 L498.6 63.5 L502.6 62.9 L506.7 62.4 L510.7 62.0 L514.7 61.6 L518.7 61.3 L522.8 61.1 L526.8 60.9 L530.8 60.7 L534.8 60.5 L538.9 60.4 L542.9 60.3 L546.9 60.2 L550.9 60.2 L555.0 60.1 L559.0 60.1 L563.0 60.1 L567.0 60.1 L571.1 60.0 L575.1 60.0 L579.1 60.0 L583.1 60.0 L587.2 60.0 L591.2 60.0 L595.2 60.0 L599.2 60.0 L603.3 60.0 L607.3 60.0 L611.3 60.0 L615.3 60.0 L619.4 60.0 L623.4 60.0 L627.4 60.0 L631.4 60.0 L635.5 60.0 L639.5 60.0 L643.5 60.0 L647.5 60.0 L651.6 60.0 L655.6 60.0 L659.6 60.0 L663.6 60.0 L667.7 60.0 L671.7 60.0 L675.7 60.0 L679.7 60.0 L683.8 60.0 L687.8 60.0 L691.8 60.0 L695.8 60.0 L699.9 60.0 L703.9 60.0 L707.9 60.0 L711.9 60.0 L716.0 60.0 L720.0 60.0" fill="none" stroke="#9fb0ff" stroke-width="2.5"/>
+  <line x1="405.1" y1="106.0" x2="405.1" y2="290.0" stroke="#9fb0ff" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <circle cx="405.1" cy="106.0" r="4" fill="#9fb0ff"/>
+  <text x="410.1" y="122.0" font-size="11" fill="#5f74e0" text-anchor="start" font-weight="600">14,751</text>
+  <path d="M80.0 277.2 L84.0 277.0 L88.1 276.8 L92.1 276.7 L96.1 276.5 L100.1 276.3 L104.2 276.1 L108.2 276.0 L112.2 275.8 L116.2 275.6 L120.3 275.4 L124.3 275.1 L128.3 274.9 L132.3 274.7 L136.4 274.5 L140.4 274.2 L144.4 274.0 L148.4 273.7 L152.5 273.5 L156.5 273.2 L160.5 272.9 L164.5 272.7 L168.6 272.4 L172.6 272.1 L176.6 271.8 L180.6 271.5 L184.7 271.1 L188.7 270.8 L192.7 270.5 L196.7 270.1 L200.8 269.7 L204.8 269.4 L208.8 269.0 L212.8 268.6 L216.9 268.1 L220.9 267.7 L224.9 267.3 L228.9 266.8 L233.0 266.4 L237.0 265.9 L241.0 265.4 L245.0 264.9 L249.1 264.3 L253.1 263.8 L257.1 263.2 L261.1 262.6 L265.2 262.0 L269.2 261.4 L273.2 260.7 L277.2 260.1 L281.3 259.4 L285.3 258.7 L289.3 258.0 L293.3 257.2 L297.4 256.4 L301.4 255.6 L305.4 254.8 L309.4 253.9 L313.5 253.0 L317.5 252.1 L321.5 251.1 L325.5 250.2 L329.6 249.1 L333.6 248.1 L337.6 247.0 L341.6 245.9 L345.7 244.7 L349.7 243.5 L353.7 242.3 L357.7 241.0 L361.8 239.7 L365.8 238.3 L369.8 236.9 L373.8 235.5 L377.9 234.0 L381.9 232.5 L385.9 230.9 L389.9 229.2 L394.0 227.5 L398.0 225.8 L402.0 224.0 L406.0 222.1 L410.1 220.2 L414.1 218.3 L418.1 216.2 L422.1 214.2 L426.2 212.0 L430.2 209.8 L434.2 207.6 L438.2 205.3 L442.3 202.9 L446.3 200.4 L450.3 197.9 L454.3 195.4 L458.4 192.8 L462.4 190.1 L466.4 187.4 L470.4 184.6 L474.5 181.7 L478.5 178.8 L482.5 175.9 L486.5 172.9 L490.6 169.8 L494.6 166.7 L498.6 163.6 L502.6 160.4 L506.7 157.2 L510.7 153.9 L514.7 150.6 L518.7 147.3 L522.8 144.0 L526.8 140.7 L530.8 137.4 L534.8 134.0 L538.9 130.7 L542.9 127.4 L546.9 124.1 L550.9 120.8 L555.0 117.6 L559.0 114.4 L563.0 111.3 L567.0 108.2 L571.1 105.2 L575.1 102.2 L579.1 99.4 L583.1 96.6 L587.2 93.9 L591.2 91.3 L595.2 88.8 L599.2 86.4 L603.3 84.1 L607.3 81.9 L611.3 79.8 L615.3 77.9 L619.4 76.1 L623.4 74.4 L627.4 72.8 L631.4 71.3 L635.5 69.9 L639.5 68.7 L643.5 67.6 L647.5 66.6 L651.6 65.7 L655.6 64.8 L659.6 64.1 L663.6 63.5 L667.7 62.9 L671.7 62.4 L675.7 62.0 L679.7 61.6 L683.8 61.3 L687.8 61.1 L691.8 60.8 L695.8 60.7 L699.9 60.5 L703.9 60.4 L707.9 60.3 L711.9 60.2 L716.0 60.2 L720.0 60.1" fill="none" stroke="#2740f0" stroke-width="2.5"/>
+  <line x1="570.0" y1="106.0" x2="570.0" y2="290.0" stroke="#2740f0" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <circle cx="570.0" cy="106.0" r="4" fill="#2740f0"/>
+  <text x="575.0" y="122.0" font-size="11" fill="#2740f0" text-anchor="start" font-weight="600">57,763</text>
+  <circle cx="163.7" cy="271.4" r="4" fill="#fff" stroke="#2740f0" stroke-width="1.8"/>
+  <circle cx="274.4" cy="258.8" r="4" fill="#fff" stroke="#2740f0" stroke-width="1.8"/>
+  <circle cx="358.1" cy="241.1" r="4" fill="#fff" stroke="#2740f0" stroke-width="1.8"/>
+  <circle cx="441.9" cy="206.2" r="4" fill="#fff" stroke="#2740f0" stroke-width="1.8"/>
+  <circle cx="525.6" cy="140.1" r="4" fill="#fff" stroke="#2740f0" stroke-width="1.8"/>
+  <circle cx="570.0" cy="107.6" r="4" fill="#fff" stroke="#2740f0" stroke-width="1.8"/>
+  <circle cx="609.3" cy="81.6" r="4" fill="#fff" stroke="#2740f0" stroke-width="1.8"/>
+  <circle cx="658.3" cy="64.3" r="4" fill="#fff" stroke="#2740f0" stroke-width="1.8"/>
+  <circle cx="720.0" cy="60.2" r="4" fill="#fff" stroke="#2740f0" stroke-width="1.8"/>
+  <rect x="516" y="196" width="200" height="86" rx="8" fill="#fff" stroke="#d3d9e6"/>
+  <line x1="526.0" y1="212.0" x2="546.0" y2="212.0" stroke="#2740f0" stroke-width="2.5"/>
+  <text x="552.0" y="216.0" font-size="11" fill="#101a33" text-anchor="start" font-weight="normal">Lift 10% → 10.5% (0.5 pp)</text>
+  <line x1="526.0" y1="230.0" x2="546.0" y2="230.0" stroke="#9fb0ff" stroke-width="2.5"/>
+  <text x="552.0" y="234.0" font-size="11" fill="#101a33" text-anchor="start" font-weight="normal">Lift 10% → 11% (1 pp)</text>
+  <line x1="526.0" y1="248.0" x2="546.0" y2="248.0" stroke="#4f5b78" stroke-width="2.5"/>
+  <text x="552.0" y="252.0" font-size="11" fill="#101a33" text-anchor="start" font-weight="normal">Lift 10% → 12% (2 pp)</text>
+  <circle cx="536" cy="266" r="4" fill="#fff" stroke="#2740f0" stroke-width="1.8"/>
+  <text x="552.0" y="270.0" font-size="11" fill="#101a33" text-anchor="start" font-weight="normal">Simulated, 0.5 pp (4,000 tests)</text>
+</svg>

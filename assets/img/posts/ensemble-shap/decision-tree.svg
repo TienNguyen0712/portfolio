@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="A decision tree for hiring: the root asks whether experience is over 3 years; if yes the leaf predicts pass; if no, a second node asks whether the technical score is over 7, leading to pass or fail leaves">
+  <rect width="760" height="300" rx="16" fill="#f7f8fc"/>
+  <g stroke="#4f5b78" stroke-width="1.8" fill="none">
+    <path d="M330 84L230 132"/><path d="M430 84L520 132"/>
+    <path d="M180 176L120 222"/><path d="M280 176L340 222"/>
+  </g>
+  <g font-size="12" font-weight="600" fill="#4f5b78" text-anchor="middle">
+    <text x="262" y="104">no</text><text x="494" y="104">yes</text>
+    <text x="136" y="196">no</text><text x="324" y="196">yes</text>
+  </g>
+  <g text-anchor="middle">
+    <rect x="270" y="36" width="220" height="48" rx="10" fill="#101a33"/>
+    <text x="380" y="58" font-size="14" font-weight="700" fill="#fff">Experience &gt; 3 years?</text>
+    <text x="380" y="75" font-size="11" fill="#c9d1ea">10 candidates · 6 pass, 4 fail</text>
+
+    <rect x="130" y="132" width="200" height="44" rx="10" fill="#2740f0"/>
+    <text x="230" y="152" font-size="13" font-weight="700" fill="#fff">Technical score &gt; 7?</text>
+    <text x="230" y="168" font-size="11" fill="#dfe5ff">4 candidates · 1 pass, 3 fail</text>
+
+    <rect x="460" y="132" width="120" height="44" rx="10" fill="#9fb0ff"/>
+    <text x="520" y="152" font-size="14" font-weight="700" fill="#101a33">Pass</text>
+    <text x="520" y="168" font-size="11" fill="#101a33">5 pass, 1 fail</text>
+
+    <rect x="60" y="222" width="120" height="44" rx="10" fill="#fde2e3"/>
+    <text x="120" y="242" font-size="14" font-weight="700" fill="#101a33">Fail</text>
+    <text x="120" y="258" font-size="11" fill="#101a33">0 pass, 3 fail</text>
+
+    <rect x="280" y="222" width="120" height="44" rx="10" fill="#9fb0ff"/>
+    <text x="340" y="242" font-size="14" font-weight="700" fill="#101a33">Pass</text>
+    <text x="340" y="258" font-size="11" fill="#101a33">1 pass, 0 fail</text>
+  </g>
+  <!-- legend -->
+  <g font-size="12" fill="#101a33">
+    <rect x="600" y="40" width="14" height="14" rx="3" fill="#101a33"/><text x="622" y="52">Root node</text>
+    <rect x="600" y="66" width="14" height="14" rx="3" fill="#2740f0"/><text x="622" y="78">Decision node</text>
+    <rect x="600" y="92" width="14" height="14" rx="3" fill="#9fb0ff"/><text x="622" y="104">Leaf: prediction</text>
+    <path d="M600 125h14" stroke="#4f5b78" stroke-width="1.8"/><text x="622" y="129">Branch</text>
+  </g>
+  <text x="440" y="252" font-size="12" fill="#4f5b78">A leaf predicts the majority class</text>
+  <text x="440" y="270" font-size="12" fill="#4f5b78">of the training samples that reach it.</text>
+</svg>

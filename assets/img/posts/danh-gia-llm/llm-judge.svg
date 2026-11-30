@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="LLM-as-a-judge pipeline: the judge sees both answer orders, inconsistent verdicts become ties, and the judge is calibrated against human labels">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4f5b78"/></marker><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e5484d"/></marker></defs>
+<rect width="760" height="430" rx="16" fill="#f7f8fc"/>
+<text x="20" y="32" font-size="15" font-weight="700" fill="#2740f0">Pairwise LLM-as-a-judge with a position-bias check</text>
+<rect x="20" y="48" width="160" height="176" rx="10" fill="#fff" stroke="#d3d9e6" stroke-width="1.5"/>
+<text x="36" y="74" font-size="14" font-weight="700" fill="#101a33">Inputs</text>
+<text x="36" y="102" font-size="13" fill="#4f5b78">• Question</text>
+<text x="36" y="126" font-size="13" fill="#4f5b78">• Answer A</text>
+<text x="36" y="150" font-size="13" fill="#4f5b78">• Answer B</text>
+<text x="36" y="174" font-size="13" fill="#4f5b78">• Rubric (criteria,</text>
+<text x="36" y="198" font-size="13" fill="#4f5b78">  scale, examples)</text>
+<rect x="220" y="52" width="190" height="64" rx="10" fill="#fff" stroke="#d3d9e6" stroke-width="1.5"/>
+<text x="315.0" y="80" font-size="14" font-weight="600" fill="#101a33" text-anchor="middle">Judge run 1</text>
+<text x="315.0" y="100" font-size="12" fill="#4f5b78" text-anchor="middle">order: A, then B</text>
+<rect x="220" y="156" width="190" height="64" rx="10" fill="#fff" stroke="#d3d9e6" stroke-width="1.5"/>
+<text x="315.0" y="184" font-size="14" font-weight="600" fill="#101a33" text-anchor="middle">Judge run 2</text>
+<text x="315.0" y="204" font-size="12" fill="#4f5b78" text-anchor="middle">order: B, then A</text>
+<path d="M180 100H214" stroke="#4f5b78" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<path d="M180 180H214" stroke="#4f5b78" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<rect x="450" y="96" width="130" height="80" rx="10" fill="#eef1ff" stroke="#9fb0ff" stroke-width="1.5"/>
+<text x="515.0" y="132" font-size="13" font-weight="600" fill="#101a33" text-anchor="middle">Same winner</text>
+<text x="515.0" y="152" font-size="12" fill="#4f5b78" text-anchor="middle">in both orders?</text>
+<path d="M410 84H430V120H444" stroke="#4f5b78" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<path d="M410 188H430V152H444" stroke="#4f5b78" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<rect x="610" y="52" width="130" height="64" rx="10" fill="#2740f0" stroke="#2740f0" stroke-width="1.5"/>
+<text x="675.0" y="80" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">Yes</text>
+<text x="675.0" y="100" font-size="12" fill="#dfe5ff" text-anchor="middle">keep the verdict</text>
+<rect x="610" y="156" width="130" height="64" rx="10" fill="#fff" stroke="#e5484d" stroke-width="1.5"/>
+<text x="675.0" y="184" font-size="14" font-weight="600" fill="#e5484d" text-anchor="middle">No</text>
+<text x="675.0" y="204" font-size="12" fill="#4f5b78" text-anchor="middle">tie + flag for review</text>
+<path d="M580 120H595V84H604" stroke="#4f5b78" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<path d="M580 152H595V188H604" stroke="#4f5b78" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<rect x="20" y="244" width="720" height="120" rx="10" fill="#fff" stroke="#d3d9e6" stroke-width="1.5"/>
+<g font-size="12" fill="#101a33">
+<text x="36" y="268" font-weight="700">Known bias</text><text x="180" y="268" font-weight="700">What it does</text><text x="440" y="268" font-weight="700">Mitigation</text>
+<path d="M36 278H724" stroke="#d3d9e6"/>
+<text x="36" y="300" font-weight="600" fill="#e5484d">Position</text><text x="180" y="300" fill="#4f5b78">favors one slot, often the first</text><text x="440" y="300">swap the order; keep only consistent verdicts</text>
+<text x="36" y="324" font-weight="600" fill="#e5484d">Verbosity</text><text x="180" y="324" fill="#4f5b78">favors longer answers</text><text x="440" y="324">rubric says length is not quality</text>
+<text x="36" y="348" font-weight="600" fill="#e5484d">Self-preference</text><text x="180" y="348" fill="#4f5b78">favors its own model family</text><text x="440" y="348">judge from a different model family</text>
+</g>
+<rect x="20" y="378" width="720" height="40" rx="10" fill="#eef1ff" stroke="#9fb0ff" stroke-width="1.5"/>
+<text x="36" y="403" font-size="12" fill="#101a33"><tspan font-weight="700">Calibrate first:</tspan> on 200 human-labeled items the judge agrees 85% of the time (Cohen’s κ = 0.66).</text>
+</svg>

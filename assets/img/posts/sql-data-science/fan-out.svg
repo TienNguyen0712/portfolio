@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 346" width="760" height="346" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Order 6 has one row in orders with amount 1500 and three rows in order_items. After the join it appears three times, so summing the order amount gives 4500 instead of 1500.">
+  <rect width="760" height="346" rx="16" fill="#f7f8fc"/>
+  <defs>
+    <marker id="ah101a33" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#101a33"/></marker>
+    <marker id="ah2740f0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2740f0"/></marker>
+    <marker id="ahe5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#e5484d"/></marker>
+    <marker id="ah4f5b78" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4f5b78"/></marker>
+  </defs>
+  <text x="380.0" y="32.0" font-size="14" fill="#101a33" text-anchor="middle" font-weight="600">Joining a one-row-per-order table to a one-row-per-item table</text>
+  <text x="24.0" y="60.0" font-size="13" fill="#101a33" text-anchor="start" font-weight="700" font-family="Consolas, 'Courier New', monospace">orders</text>
+  <rect x="24.0" y="70.0" width="180.0" height="54.0" rx="8" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <rect x="24" y="70" width="180" height="28" rx="8" fill="#eef1ff"/>
+  <text x="34.0" y="89.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="600" font-family="Consolas, 'Courier New', monospace">order_id</text>
+  <text x="124.0" y="89.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="600" font-family="Consolas, 'Courier New', monospace">amount</text>
+  <line x1="24.0" y1="98.0" x2="204.0" y2="98.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="34.0" y="116.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">6</text>
+  <text x="124.0" y="116.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">1,500</text>
+  <text x="24.0" y="146.0" font-size="13" fill="#101a33" text-anchor="start" font-weight="700" font-family="Consolas, 'Courier New', monospace">order_items</text>
+  <rect x="24.0" y="156.0" width="320.0" height="106.0" rx="8" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <rect x="24" y="156" width="320" height="28" rx="8" fill="#eef1ff"/>
+  <text x="34.0" y="175.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="600" font-family="Consolas, 'Courier New', monospace">order_id</text>
+  <text x="124.0" y="175.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="600" font-family="Consolas, 'Courier New', monospace">product</text>
+  <text x="234.0" y="175.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="600" font-family="Consolas, 'Courier New', monospace">qty</text>
+  <text x="284.0" y="175.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="600" font-family="Consolas, 'Courier New', monospace">price</text>
+  <line x1="24.0" y1="184.0" x2="344.0" y2="184.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="34.0" y="202.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">6</text>
+  <text x="124.0" y="202.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">t-shirt</text>
+  <text x="234.0" y="202.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">1</text>
+  <text x="284.0" y="202.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">150</text>
+  <line x1="24.0" y1="210.0" x2="344.0" y2="210.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="34.0" y="228.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">6</text>
+  <text x="124.0" y="228.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">earbuds</text>
+  <text x="234.0" y="228.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">1</text>
+  <text x="284.0" y="228.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">450</text>
+  <line x1="24.0" y1="236.0" x2="344.0" y2="236.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="34.0" y="254.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">6</text>
+  <text x="124.0" y="254.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">sneakers</text>
+  <text x="234.0" y="254.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">1</text>
+  <text x="284.0" y="254.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">900</text>
+  <line x1="352.0" y1="180.0" x2="404.0" y2="180.0" stroke="#2740f0" stroke-width="2" marker-end="url(#ah2740f0)"/>
+  <text x="378.0" y="168.0" font-size="12" fill="#2740f0" text-anchor="middle" font-weight="700">JOIN</text>
+  <text x="414.0" y="106.0" font-size="13" fill="#101a33" text-anchor="start" font-weight="700" font-family="Consolas, 'Courier New', monospace">orders JOIN order_items</text>
+  <rect x="414.0" y="116.0" width="320.0" height="106.0" rx="8" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <rect x="414" y="116" width="320" height="28" rx="8" fill="#eef1ff"/>
+  <text x="424.0" y="135.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="600" font-family="Consolas, 'Courier New', monospace">order_id</text>
+  <text x="514.0" y="135.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="600" font-family="Consolas, 'Courier New', monospace">product</text>
+  <text x="624.0" y="135.0" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="600" font-family="Consolas, 'Courier New', monospace">o.amount</text>
+  <line x1="414.0" y1="144.0" x2="734.0" y2="144.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="424.0" y="162.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">6</text>
+  <text x="514.0" y="162.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">t-shirt</text>
+  <text x="624.0" y="162.0" font-size="12" fill="#e5484d" text-anchor="start" font-weight="700" font-family="Consolas, 'Courier New', monospace">1,500</text>
+  <line x1="414.0" y1="170.0" x2="734.0" y2="170.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="424.0" y="188.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">6</text>
+  <text x="514.0" y="188.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">earbuds</text>
+  <text x="624.0" y="188.0" font-size="12" fill="#e5484d" text-anchor="start" font-weight="700" font-family="Consolas, 'Courier New', monospace">1,500</text>
+  <line x1="414.0" y1="196.0" x2="734.0" y2="196.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="424.0" y="214.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">6</text>
+  <text x="514.0" y="214.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal" font-family="Consolas, 'Courier New', monospace">sneakers</text>
+  <text x="624.0" y="214.0" font-size="12" fill="#e5484d" text-anchor="start" font-weight="700" font-family="Consolas, 'Courier New', monospace">1,500</text>
+  <rect x="24.0" y="282.0" width="340.0" height="44.0" rx="8" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="40.0" y="309.0" font-size="13" fill="#2740f0" text-anchor="start" font-weight="700" font-family="Consolas, 'Courier New', monospace">SUM(qty * price) = 1,500  (correct)</text>
+  <rect x="414.0" y="282.0" width="320.0" height="44.0" rx="8" fill="#fff" stroke="#e5484d" stroke-width="1"/>
+  <text x="430.0" y="309.0" font-size="13" fill="#e5484d" text-anchor="start" font-weight="700" font-family="Consolas, 'Courier New', monospace">SUM(o.amount) = 4,500  (3x)</text>
+</svg>

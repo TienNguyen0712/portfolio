@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Of 10,000 people, 100 are sick and 99 of them test positive; of 9,900 healthy people, 495 test positive; so only 99 of 594 positives are sick, about 16.7 percent">
+  <rect width="760" height="340" rx="16" fill="#f7f8fc"/>
+  <rect x="300" y="20" width="160" height="50" rx="10" fill="#101a33"/>
+  <text x="380.0" y="42" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">10,000 people</text>
+  <text x="380.0" y="60" font-size="11" fill="#c9d1ea" text-anchor="middle">tested</text>
+  <rect x="120" y="110" width="160" height="50" rx="10" fill="#e5484d"/>
+  <text x="200.0" y="132" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">100 sick</text>
+  <text x="200.0" y="150" font-size="11" fill="#fde2e3" text-anchor="middle">1% prevalence</text>
+  <rect x="480" y="110" width="160" height="50" rx="10" fill="#4f5b78"/>
+  <text x="560.0" y="132" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">9,900 healthy</text>
+  <text x="560.0" y="150" font-size="11" fill="#dfe5ff" text-anchor="middle">99%</text>
+  <rect x="40" y="200" width="140" height="50" rx="10" fill="#e5484d"/>
+  <text x="110.0" y="222" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">99 positive</text>
+  <text x="110.0" y="240" font-size="11" fill="#fde2e3" text-anchor="middle">true positive (99%)</text>
+  <rect x="200" y="200" width="120" height="50" rx="10" fill="#fff" stroke="#d3d9e6"/>
+  <text x="260.0" y="222" font-size="14" fill="#101a33" text-anchor="middle" font-weight="700">1 negative</text>
+  <text x="260.0" y="240" font-size="11" fill="#4f5b78" text-anchor="middle">missed</text>
+  <rect x="420" y="200" width="140" height="50" rx="10" fill="#ffd166"/>
+  <text x="490.0" y="222" font-size="14" fill="#101a33" text-anchor="middle" font-weight="700">495 positive</text>
+  <text x="490.0" y="240" font-size="11" fill="#101a33" text-anchor="middle">false alarm (5%)</text>
+  <rect x="580" y="200" width="140" height="50" rx="10" fill="#fff" stroke="#d3d9e6"/>
+  <text x="650.0" y="222" font-size="14" fill="#101a33" text-anchor="middle" font-weight="700">9,405 negative</text>
+  <text x="650.0" y="240" font-size="11" fill="#4f5b78" text-anchor="middle">true negative</text>
+  <g stroke="#4f5b78" stroke-width="1.6" fill="none"><path d="M350 70L220 110M410 70L540 110M180 160L110 200M220 160L260 200M520 160L490 200M580 160L650 200"/></g>
+  <path d="M110 250V284H490V250" fill="none" stroke="#2740f0" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="300" y="306" font-size="13" fill="#101a33" text-anchor="middle" font-weight="700">All positives: 99 + 495 = 594</text>
+  <text x="300" y="326" font-size="14" fill="#2740f0" text-anchor="middle" font-weight="700">P(sick | positive) = 99 / 594 ≈ 16.7%</text>
+  <text x="740" y="306" font-size="12" fill="#4f5b78" text-anchor="end">False alarms outnumber</text>
+  <text x="740" y="324" font-size="12" fill="#4f5b78" text-anchor="end">real cases 5 to 1.</text>
+</svg>

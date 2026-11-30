@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="A causal mask: a lower-triangular matrix where each position may attend only to itself and earlier positions; future positions are set to minus infinity before softmax">
+  <rect width="760" height="300" rx="16" fill="#f7f8fc"/>
+  <text x="40" y="36" font-size="15" font-weight="700" fill="#101a33">Causal mask in masked self-attention</text>
+  <!-- grid: origin (150,80), cell 50 -->
+  <g font-size="12" fill="#4f5b78" text-anchor="middle">
+    <text x="175" y="72">&lt;s&gt;</text><text x="225" y="72">I</text><text x="275" y="72">love</text><text x="325" y="72">AI</text>
+    <text x="270" y="58" font-size="11">may look at (key) →</text>
+  </g>
+  <g font-size="12" fill="#4f5b78" text-anchor="end">
+    <text x="140" y="110">&lt;s&gt;</text><text x="140" y="160">I</text><text x="140" y="210">love</text><text x="140" y="260">AI</text>
+  </g>
+  <text x="60" y="190" font-size="11" fill="#4f5b78" text-anchor="middle" transform="rotate(-90 60 190)">current position (query) →</text>
+  <g stroke="#fff" stroke-width="2">
+    <rect x="150" y="80" width="50" height="50" fill="#9fb0ff"/><rect x="200" y="80" width="50" height="50" fill="#e4e8f1"/><rect x="250" y="80" width="50" height="50" fill="#e4e8f1"/><rect x="300" y="80" width="50" height="50" fill="#e4e8f1"/>
+    <rect x="150" y="130" width="50" height="50" fill="#9fb0ff"/><rect x="200" y="130" width="50" height="50" fill="#9fb0ff"/><rect x="250" y="130" width="50" height="50" fill="#e4e8f1"/><rect x="300" y="130" width="50" height="50" fill="#e4e8f1"/>
+    <rect x="150" y="180" width="50" height="50" fill="#9fb0ff"/><rect x="200" y="180" width="50" height="50" fill="#9fb0ff"/><rect x="250" y="180" width="50" height="50" fill="#9fb0ff"/><rect x="300" y="180" width="50" height="50" fill="#e4e8f1"/>
+    <rect x="150" y="230" width="50" height="50" fill="#9fb0ff"/><rect x="200" y="230" width="50" height="50" fill="#9fb0ff"/><rect x="250" y="230" width="50" height="50" fill="#9fb0ff"/><rect x="300" y="230" width="50" height="50" fill="#9fb0ff"/>
+  </g>
+  <g font-size="13" text-anchor="middle">
+    <g fill="#101a33"><text x="175" y="110">✓</text><text x="175" y="160">✓</text><text x="225" y="160">✓</text><text x="175" y="210">✓</text><text x="225" y="210">✓</text><text x="275" y="210">✓</text><text x="175" y="260">✓</text><text x="225" y="260">✓</text><text x="275" y="260">✓</text><text x="325" y="260">✓</text></g>
+    <g fill="#8a93ab"><text x="225" y="110">−∞</text><text x="275" y="110">−∞</text><text x="325" y="110">−∞</text><text x="275" y="160">−∞</text><text x="325" y="160">−∞</text><text x="325" y="210">−∞</text></g>
+  </g>
+  <!-- explanation -->
+  <g font-size="13" fill="#101a33">
+    <rect x="400" y="96" width="16" height="16" rx="3" fill="#9fb0ff"/><text x="426" y="109">Allowed: the token itself and earlier tokens</text>
+    <rect x="400" y="128" width="16" height="16" rx="3" fill="#e4e8f1"/><text x="426" y="141">Masked: future tokens, score set to −∞</text>
+  </g>
+  <g font-size="12" fill="#4f5b78">
+    <text x="400" y="186">softmax turns −∞ into a weight of exactly 0,</text>
+    <text x="400" y="204">so position t can only use tokens 1 … t.</text>
+    <text x="400" y="234">During training this lets the model predict every</text>
+    <text x="400" y="252">position of a sentence in parallel without</text>
+    <text x="400" y="270">peeking at the answer.</text>
+  </g>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 326" width="760" height="326" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="A timeline from January to September 2026 with a cutoff on July 1. Point-in-time features count user 2's three orders before the cutoff; leaky features also count the August order that belongs to the label window.">
+  <rect width="760" height="326" rx="16" fill="#f7f8fc"/>
+  <defs>
+    <marker id="ah101a33" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#101a33"/></marker>
+    <marker id="ah2740f0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2740f0"/></marker>
+    <marker id="ahe5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#e5484d"/></marker>
+    <marker id="ah4f5b78" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4f5b78"/></marker>
+  </defs>
+  <text x="380.0" y="30.0" font-size="14" fill="#101a33" text-anchor="middle" font-weight="600">Point-in-time features: the cutoff splits the past from the label window</text>
+  <rect x="150.0" y="50.0" width="386.0" height="26.0" rx="4" fill="#eef1ff" stroke="none" stroke-width="1"/>
+  <text x="343.0" y="68.0" font-size="12" fill="#2740f0" text-anchor="middle" font-weight="600">feature window (before Jul 1)</text>
+  <rect x="536.0" y="50.0" width="194.0" height="26.0" rx="4" fill="#fff6db" stroke="none" stroke-width="1"/>
+  <text x="633.0" y="68.0" font-size="12" fill="#8a6100" text-anchor="middle" font-weight="600">label window (Jul 1 - Sep 30)</text>
+  <line x1="150.0" y1="84.0" x2="150.0" y2="250.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="153.0" y="98.0" font-size="11" fill="#4f5b78" text-anchor="start" font-weight="normal">Jan</text>
+  <line x1="216.1" y1="84.0" x2="216.1" y2="250.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="219.1" y="98.0" font-size="11" fill="#4f5b78" text-anchor="start" font-weight="normal">Feb</text>
+  <line x1="275.8" y1="84.0" x2="275.8" y2="250.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="278.8" y="98.0" font-size="11" fill="#4f5b78" text-anchor="start" font-weight="normal">Mar</text>
+  <line x1="341.9" y1="84.0" x2="341.9" y2="250.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="344.9" y="98.0" font-size="11" fill="#4f5b78" text-anchor="start" font-weight="normal">Apr</text>
+  <line x1="405.9" y1="84.0" x2="405.9" y2="250.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="408.9" y="98.0" font-size="11" fill="#4f5b78" text-anchor="start" font-weight="normal">May</text>
+  <line x1="472.0" y1="84.0" x2="472.0" y2="250.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="475.0" y="98.0" font-size="11" fill="#4f5b78" text-anchor="start" font-weight="normal">Jun</text>
+  <line x1="536.0" y1="84.0" x2="536.0" y2="250.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="539.0" y="98.0" font-size="11" fill="#4f5b78" text-anchor="start" font-weight="normal">Jul</text>
+  <line x1="602.1" y1="84.0" x2="602.1" y2="250.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="605.1" y="98.0" font-size="11" fill="#4f5b78" text-anchor="start" font-weight="normal">Aug</text>
+  <line x1="668.2" y1="84.0" x2="668.2" y2="250.0" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="671.2" y="98.0" font-size="11" fill="#4f5b78" text-anchor="start" font-weight="normal">Sep</text>
+  <line x1="536.0" y1="44.0" x2="536.0" y2="262.0" stroke="#e5484d" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="536.0" y="278.0" font-size="12" fill="#e5484d" text-anchor="middle" font-weight="700">cutoff: Jul 1, 2026</text>
+  <text x="138.0" y="144.0" font-size="12" fill="#101a33" text-anchor="end" font-weight="600">Point-in-time</text>
+  <text x="138.0" y="159.0" font-size="11" fill="#4f5b78" text-anchor="end" font-weight="normal">user 2</text>
+  <line x1="150.0" y1="140.0" x2="730.0" y2="140.0" stroke="#4f5b78" stroke-width="1"/>
+  <circle cx="271.5" cy="140" r="6" fill="#2740f0" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="329.1" cy="140" r="6" fill="#2740f0" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="510.4" cy="140" r="6" fill="#2740f0" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="657.5" cy="140" r="6" fill="#c99a1e" stroke="#fff" stroke-width="1.5"/>
+  <path d="M 261.5 127 L 532.0 127" stroke="#2740f0" stroke-width="2" fill="none"/>
+  <text x="271.5" y="120.0" font-size="12" fill="#2740f0" text-anchor="start" font-weight="700" font-family="Consolas, 'Courier New', monospace">n_orders = 3</text>
+  <line x1="510.4" y1="156.0" x2="534.0" y2="156.0" stroke="#2740f0" stroke-width="1.5" marker-end="url(#ah2740f0)"/>
+  <text x="530.0" y="172.0" font-size="12" fill="#2740f0" text-anchor="end" font-weight="700" font-family="Consolas, 'Courier New', monospace">days_since_last = 12</text>
+  <text x="657.5" y="172.0" font-size="12" fill="#8a6100" text-anchor="middle" font-weight="700" font-family="Consolas, 'Courier New', monospace">label = 1</text>
+  <text x="138.0" y="220.0" font-size="12" fill="#101a33" text-anchor="end" font-weight="600">Leaky</text>
+  <text x="138.0" y="235.0" font-size="11" fill="#4f5b78" text-anchor="end" font-weight="normal">user 2</text>
+  <line x1="150.0" y1="216.0" x2="730.0" y2="216.0" stroke="#4f5b78" stroke-width="1"/>
+  <circle cx="271.5" cy="216" r="6" fill="#2740f0" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="329.1" cy="216" r="6" fill="#2740f0" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="510.4" cy="216" r="6" fill="#2740f0" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="657.5" cy="216" r="6" fill="#c99a1e" stroke="#fff" stroke-width="1.5"/>
+  <path d="M 261.5 203 L 730.0 203" stroke="#e5484d" stroke-width="2" fill="none"/>
+  <text x="271.5" y="196.0" font-size="12" fill="#e5484d" text-anchor="start" font-weight="700" font-family="Consolas, 'Courier New', monospace">n_orders = 4  (counts a label-window order)</text>
+  <line x1="657.5" y1="232.0" x2="728.0" y2="232.0" stroke="#e5484d" stroke-width="1.5" marker-end="url(#ahe5484d)"/>
+  <text x="730.0" y="248.0" font-size="12" fill="#e5484d" text-anchor="end" font-weight="700" font-family="Consolas, 'Courier New', monospace">days_since_last = 34</text>
+  <text x="380.0" y="306.0" font-size="12" fill="#101a33" text-anchor="middle" font-weight="normal">Blue dots: orders the model may see on Jul 1. Gold dots: orders in the future, which only the label may use.</text>
+</svg>

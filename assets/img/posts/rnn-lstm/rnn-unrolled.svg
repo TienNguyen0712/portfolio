@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="An RNN cell with a loop, and the same cell unrolled over four time steps sharing the same weights">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#4f5b78"/>
+    </marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#2740f0"/>
+    </marker>
+  </defs>
+  <rect width="760" height="300" rx="16" fill="#f7f8fc"/>
+
+  <text x="100" y="30" font-size="14" font-weight="700" fill="#101a33" text-anchor="middle">Rolled</text>
+  <text x="500" y="30" font-size="14" font-weight="700" fill="#101a33" text-anchor="middle">Unrolled through time</text>
+
+  <!-- rolled cell -->
+  <rect x="50" y="110" width="100" height="60" rx="10" fill="#fff" stroke="#2740f0" stroke-width="2"/>
+  <text x="100" y="145" font-size="14" fill="#101a33" text-anchor="middle">tanh</text>
+  <path d="M150 126C204 112 204 176 154 160" fill="none" stroke="#2740f0" stroke-width="2" marker-end="url(#r)"/>
+  <text x="178" y="104" font-size="13" fill="#2740f0" text-anchor="middle">W<tspan dy="4" font-size="10">h</tspan></text>
+  <path d="M100 235V172" stroke="#4f5b78" stroke-width="1.8" marker-end="url(#a)"/>
+  <path d="M100 110V72" stroke="#4f5b78" stroke-width="1.8" marker-end="url(#a)"/>
+  <text x="100" y="254" font-size="14" fill="#101a33" text-anchor="middle">x<tspan dy="4" font-size="10">t</tspan></text>
+  <text x="100" y="62" font-size="14" fill="#101a33" text-anchor="middle">h<tspan dy="4" font-size="10">t</tspan></text>
+
+  <text x="230" y="148" font-size="26" fill="#4f5b78" text-anchor="middle">=</text>
+
+  <!-- unrolled -->
+  <text x="262" y="145" font-size="14" fill="#101a33" text-anchor="middle">h₀</text>
+  <path d="M274 140H288" stroke="#2740f0" stroke-width="2" marker-end="url(#r)"/>
+  <g fill="#fff" stroke="#2740f0" stroke-width="2">
+    <rect x="290" y="110" width="80" height="60" rx="10"/>
+    <rect x="404" y="110" width="80" height="60" rx="10"/>
+    <rect x="518" y="110" width="80" height="60" rx="10"/>
+    <rect x="632" y="110" width="80" height="60" rx="10"/>
+  </g>
+  <g font-size="14" fill="#101a33" text-anchor="middle">
+    <text x="330" y="145">tanh</text><text x="444" y="145">tanh</text><text x="558" y="145">tanh</text><text x="672" y="145">tanh</text>
+  </g>
+  <g stroke="#2740f0" stroke-width="2" marker-end="url(#r)">
+    <path d="M370 140H402"/><path d="M484 140H516"/><path d="M598 140H630"/>
+  </g>
+  <g font-size="12" fill="#2740f0" text-anchor="middle">
+    <text x="387" y="130">W<tspan dy="4" font-size="9">h</tspan></text>
+    <text x="501" y="130">W<tspan dy="4" font-size="9">h</tspan></text>
+    <text x="615" y="130">W<tspan dy="4" font-size="9">h</tspan></text>
+  </g>
+  <g stroke="#4f5b78" stroke-width="1.8" marker-end="url(#a)">
+    <path d="M330 235V172"/><path d="M444 235V172"/><path d="M558 235V172"/><path d="M672 235V172"/>
+    <path d="M330 110V72"/><path d="M444 110V72"/><path d="M558 110V72"/><path d="M672 110V72"/>
+  </g>
+  <g font-size="14" fill="#101a33" text-anchor="middle">
+    <text x="330" y="254">x₁</text><text x="444" y="254">x₂</text><text x="558" y="254">x₃</text><text x="672" y="254">x₄</text>
+    <text x="330" y="62">h₁</text><text x="444" y="62">h₂</text><text x="558" y="62">h₃</text><text x="672" y="62">h₄</text>
+  </g>
+  <g font-size="11" fill="#4f5b78" text-anchor="middle">
+    <text x="344" y="210">W<tspan dy="3" font-size="9">x</tspan></text>
+    <text x="458" y="210">W<tspan dy="3" font-size="9">x</tspan></text>
+    <text x="572" y="210">W<tspan dy="3" font-size="9">x</tspan></text>
+    <text x="686" y="210">W<tspan dy="3" font-size="9">x</tspan></text>
+  </g>
+
+  <text x="380" y="284" font-size="13" fill="#4f5b78" text-anchor="middle">The same W_h, W_x and b are reused at every step, so the model works for any sequence length.</text>
+</svg>

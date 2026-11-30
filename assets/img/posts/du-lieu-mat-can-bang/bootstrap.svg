@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Bootstrap distributions on the test set. Left: baseline PR-AUC, 95% interval 0.268 to 0.425. Right: paired difference baseline minus SMOTE, 95% interval -0.001 to 0.029, far narrower than the spread of PR-AUC itself.">
+  <rect width="760" height="340" rx="16" fill="#f7f8fc"/>
+  <text x="30.0" y="32.0" font-size="14" fill="#101a33" text-anchor="start" font-weight="600">2,000 bootstrap resamples of the test set (153 fraud)</text>
+  <rect x="60.5" y="260.0" width="9.0" height="0.0" rx="0" fill="#9fb0ff"/>
+  <rect x="70.5" y="260.0" width="9.0" height="0.0" rx="0" fill="#9fb0ff"/>
+  <rect x="80.5" y="260.0" width="9.0" height="0.0" rx="0" fill="#9fb0ff"/>
+  <rect x="90.5" y="257.5" width="9.0" height="2.5" rx="0" fill="#9fb0ff"/>
+  <rect x="100.5" y="251.6" width="9.0" height="8.4" rx="0" fill="#9fb0ff"/>
+  <rect x="110.5" y="249.1" width="9.0" height="10.9" rx="0" fill="#9fb0ff"/>
+  <rect x="120.5" y="238.2" width="9.0" height="21.8" rx="0" fill="#9fb0ff"/>
+  <rect x="130.5" y="229.0" width="9.0" height="31.0" rx="0" fill="#9fb0ff"/>
+  <rect x="140.5" y="210.6" width="9.0" height="49.4" rx="0" fill="#9fb0ff"/>
+  <rect x="150.5" y="196.3" width="9.0" height="63.7" rx="0" fill="#9fb0ff"/>
+  <rect x="160.5" y="167.8" width="9.0" height="92.2" rx="0" fill="#9fb0ff"/>
+  <rect x="170.5" y="142.7" width="9.0" height="117.3" rx="0" fill="#9fb0ff"/>
+  <rect x="180.5" y="109.2" width="9.0" height="150.8" rx="0" fill="#9fb0ff"/>
+  <rect x="190.5" y="110.0" width="9.0" height="150.0" rx="0" fill="#9fb0ff"/>
+  <rect x="200.5" y="78.2" width="9.0" height="181.8" rx="0" fill="#9fb0ff"/>
+  <rect x="210.5" y="99.1" width="9.0" height="160.9" rx="0" fill="#9fb0ff"/>
+  <rect x="220.5" y="115.0" width="9.0" height="145.0" rx="0" fill="#9fb0ff"/>
+  <rect x="230.5" y="132.6" width="9.0" height="127.4" rx="0" fill="#9fb0ff"/>
+  <rect x="240.5" y="138.5" width="9.0" height="121.5" rx="0" fill="#9fb0ff"/>
+  <rect x="250.5" y="176.2" width="9.0" height="83.8" rx="0" fill="#9fb0ff"/>
+  <rect x="260.5" y="203.0" width="9.0" height="57.0" rx="0" fill="#9fb0ff"/>
+  <rect x="270.5" y="218.1" width="9.0" height="41.9" rx="0" fill="#9fb0ff"/>
+  <rect x="280.5" y="234.9" width="9.0" height="25.1" rx="0" fill="#9fb0ff"/>
+  <rect x="290.5" y="240.7" width="9.0" height="19.3" rx="0" fill="#9fb0ff"/>
+  <rect x="300.5" y="253.3" width="9.0" height="6.7" rx="0" fill="#9fb0ff"/>
+  <rect x="310.5" y="255.0" width="9.0" height="5.0" rx="0" fill="#9fb0ff"/>
+  <rect x="320.5" y="259.2" width="9.0" height="0.8" rx="0" fill="#9fb0ff"/>
+  <rect x="330.5" y="258.3" width="9.0" height="1.7" rx="0" fill="#9fb0ff"/>
+  <rect x="340.5" y="260.0" width="9.0" height="0.0" rx="0" fill="#9fb0ff"/>
+  <rect x="350.5" y="260.0" width="9.0" height="0.0" rx="0" fill="#9fb0ff"/>
+  <line x1="128.3" y1="60.0" x2="128.3" y2="260.0" stroke="#e5484d" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <line x1="285.2" y1="60.0" x2="285.2" y2="260.0" stroke="#e5484d" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <line x1="60.0" y1="260.0" x2="60.0" y2="265.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="60.0" y="279.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">0.2</text>
+  <line x1="160.0" y1="260.0" x2="160.0" y2="265.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="160.0" y="279.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">0.3</text>
+  <line x1="260.0" y1="260.0" x2="260.0" y2="265.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="260.0" y="279.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">0.4</text>
+  <line x1="360.0" y1="260.0" x2="360.0" y2="265.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="360.0" y="279.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">0.5</text>
+  <line x1="60.0" y1="260.0" x2="360.0" y2="260.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="210.0" y="298.0" font-size="13" fill="#4f5b78" text-anchor="middle" font-weight="normal">Baseline PR-AUC</text>
+  <text x="14.0" y="160.0" font-size="13" fill="#4f5b78" text-anchor="middle" font-weight="normal" transform="rotate(-90 14.0 160.0)"></text>
+  <text x="210.0" y="54.0" font-size="12" fill="#e5484d" text-anchor="middle" font-weight="600">95% CI [0.268, 0.425]</text>
+  <rect x="420.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="425.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="430.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="435.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="440.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="445.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="450.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="455.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="460.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="465.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="470.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="475.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="480.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="485.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="490.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="495.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="500.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="505.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="510.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="515.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="520.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="525.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="530.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="535.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="540.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="545.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="550.5" y="259.6" width="4.0" height="0.4" rx="0" fill="#2740f0"/>
+  <rect x="555.5" y="258.6" width="4.0" height="1.4" rx="0" fill="#2740f0"/>
+  <rect x="560.5" y="252.5" width="4.0" height="7.5" rx="0" fill="#2740f0"/>
+  <rect x="565.5" y="238.3" width="4.0" height="21.7" rx="0" fill="#2740f0"/>
+  <rect x="570.5" y="173.7" width="4.0" height="86.3" rx="0" fill="#2740f0"/>
+  <rect x="575.5" y="110.5" width="4.0" height="149.5" rx="0" fill="#2740f0"/>
+  <rect x="580.5" y="78.2" width="4.0" height="181.8" rx="0" fill="#2740f0"/>
+  <rect x="585.5" y="113.3" width="4.0" height="146.7" rx="0" fill="#2740f0"/>
+  <rect x="590.5" y="185.8" width="4.0" height="74.2" rx="0" fill="#2740f0"/>
+  <rect x="595.5" y="228.4" width="4.0" height="31.6" rx="0" fill="#2740f0"/>
+  <rect x="600.5" y="254.3" width="4.0" height="5.7" rx="0" fill="#2740f0"/>
+  <rect x="605.5" y="257.5" width="4.0" height="2.5" rx="0" fill="#2740f0"/>
+  <rect x="610.5" y="258.9" width="4.0" height="1.1" rx="0" fill="#2740f0"/>
+  <rect x="615.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="620.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="625.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="630.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="635.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="640.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="645.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="650.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="655.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="660.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="665.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="670.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="675.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="680.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="685.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="690.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="695.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="700.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="705.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="710.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <rect x="715.5" y="260.0" width="4.0" height="0.0" rx="0" fill="#2740f0"/>
+  <line x1="568.6" y1="60.0" x2="568.6" y2="260.0" stroke="#e5484d" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <line x1="598.5" y1="60.0" x2="598.5" y2="260.0" stroke="#e5484d" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <line x1="420.0" y1="260.0" x2="420.0" y2="265.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="420.0" y="279.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">-0.15</text>
+  <line x1="470.0" y1="260.0" x2="470.0" y2="265.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="470.0" y="279.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">-0.10</text>
+  <line x1="520.0" y1="260.0" x2="520.0" y2="265.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="520.0" y="279.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">-0.05</text>
+  <line x1="570.0" y1="260.0" x2="570.0" y2="265.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="570.0" y="279.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">0</text>
+  <line x1="620.0" y1="260.0" x2="620.0" y2="265.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="620.0" y="279.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">+0.05</text>
+  <line x1="670.0" y1="260.0" x2="670.0" y2="265.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="670.0" y="279.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">+0.10</text>
+  <line x1="720.0" y1="260.0" x2="720.0" y2="265.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="720.0" y="279.0" font-size="12" fill="#4f5b78" text-anchor="middle" font-weight="normal">+0.15</text>
+  <line x1="420.0" y1="260.0" x2="720.0" y2="260.0" stroke="#4f5b78" stroke-width="1"/>
+  <text x="570.0" y="298.0" font-size="13" fill="#4f5b78" text-anchor="middle" font-weight="normal">PR-AUC difference: baseline minus SMOTE</text>
+  <text x="374.0" y="160.0" font-size="13" fill="#4f5b78" text-anchor="middle" font-weight="normal" transform="rotate(-90 374.0 160.0)"></text>
+  <line x1="570.0" y1="60.0" x2="570.0" y2="260.0" stroke="#101a33" stroke-width="1"/>
+  <text x="570.0" y="54.0" font-size="12" fill="#e5484d" text-anchor="middle" font-weight="600">95% CI [-0.001, +0.029]</text>
+  <text x="30.0" y="325.0" font-size="12" fill="#101a33" text-anchor="start" font-weight="normal">Same x-scale width (0.3) on both panels: pairing removes most of the noise shared by the two models.</text>
+</svg>

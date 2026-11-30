@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Left: the sigmoid curve with three customers marked. Right: the plane of visits and minutes split by the straight line 0.8 x1 plus 0.5 x2 equals 6, with dashed p = 0.1 and p = 0.9 lines">
+  <rect width="760" height="320" rx="16" fill="#f7f8fc"/>
+  <text x="200.0" y="26.0" font-size="13" fill="#101a33" text-anchor="middle" font-weight="700">Sigmoid squashes z into (0, 1)</text>
+  <rect x="70" y="40" width="260" height="230" fill="#fff" stroke="#d3d9e6"/>
+  <line x1="70.0" y1="270.0" x2="70.0" y2="274.0" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="70.0" y="287.0" font-size="11" fill="#4f5b78" text-anchor="middle">-6</text>
+  <line x1="135.0" y1="270.0" x2="135.0" y2="274.0" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="135.0" y="287.0" font-size="11" fill="#4f5b78" text-anchor="middle">-3</text>
+  <line x1="200.0" y1="270.0" x2="200.0" y2="274.0" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="200.0" y="287.0" font-size="11" fill="#4f5b78" text-anchor="middle">0</text>
+  <line x1="265.0" y1="270.0" x2="265.0" y2="274.0" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="265.0" y="287.0" font-size="11" fill="#4f5b78" text-anchor="middle">3</text>
+  <line x1="330.0" y1="270.0" x2="330.0" y2="274.0" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="330.0" y="287.0" font-size="11" fill="#4f5b78" text-anchor="middle">6</text>
+  <line x1="66.0" y1="270.0" x2="70.0" y2="270.0" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="63.0" y="274.0" font-size="11" fill="#4f5b78" text-anchor="end">0</text>
+  <line x1="66.0" y1="155.0" x2="70.0" y2="155.0" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="63.0" y="159.0" font-size="11" fill="#4f5b78" text-anchor="end">0.5</text>
+  <line x1="66.0" y1="40.0" x2="70.0" y2="40.0" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="63.0" y="44.0" font-size="11" fill="#4f5b78" text-anchor="end">1</text>
+  <text x="200.0" y="304.0" font-size="12" fill="#101a33" text-anchor="middle">z = w·x + b</text>
+  <text x="32.0" y="155.0" font-size="12" fill="#101a33" text-anchor="middle" transform="rotate(-90 32.0 155.0)">p = σ(z)</text>
+  <line x1="70.0" y1="155.0" x2="330.0" y2="155.0" stroke="#d3d9e6" stroke-width="1" stroke-dasharray="4 4"/>
+  <path d="M70.0 269.4 L72.2 269.4 L74.3 269.3 L76.5 269.2 L78.7 269.2 L80.8 269.1 L83.0 269.0 L85.2 268.9 L87.3 268.7 L89.5 268.6 L91.7 268.5 L93.8 268.3 L96.0 268.1 L98.2 267.9 L100.3 267.7 L102.5 267.5 L104.7 267.2 L106.8 266.9 L109.0 266.6 L111.2 266.3 L113.3 265.9 L115.5 265.4 L117.7 265.0 L119.8 264.5 L122.0 263.9 L124.2 263.3 L126.3 262.6 L128.5 261.8 L130.7 261.0 L132.8 260.1 L135.0 259.1 L137.2 258.0 L139.3 256.8 L141.5 255.5 L143.7 254.1 L145.8 252.6 L148.0 250.9 L150.2 249.0 L152.3 247.1 L154.5 244.9 L156.7 242.6 L158.8 240.1 L161.0 237.4 L163.2 234.5 L165.3 231.4 L167.5 228.0 L169.7 224.5 L171.8 220.7 L174.0 216.8 L176.2 212.6 L178.3 208.1 L180.5 203.5 L182.7 198.7 L184.8 193.7 L187.0 188.5 L189.2 183.2 L191.3 177.7 L193.5 172.1 L195.7 166.5 L197.8 160.7 L200.0 155.0 L202.2 149.3 L204.3 143.5 L206.5 137.9 L208.7 132.3 L210.8 126.8 L213.0 121.5 L215.2 116.3 L217.3 111.3 L219.5 106.5 L221.7 101.9 L223.8 97.4 L226.0 93.2 L228.2 89.3 L230.3 85.5 L232.5 82.0 L234.7 78.6 L236.8 75.5 L239.0 72.6 L241.2 69.9 L243.3 67.4 L245.5 65.1 L247.7 62.9 L249.8 61.0 L252.0 59.1 L254.2 57.4 L256.3 55.9 L258.5 54.5 L260.7 53.2 L262.8 52.0 L265.0 50.9 L267.2 49.9 L269.3 49.0 L271.5 48.2 L273.7 47.4 L275.8 46.7 L278.0 46.1 L280.2 45.5 L282.3 45.0 L284.5 44.6 L286.7 44.1 L288.8 43.7 L291.0 43.4 L293.2 43.1 L295.3 42.8 L297.5 42.5 L299.7 42.3 L301.8 42.1 L304.0 41.9 L306.2 41.7 L308.3 41.5 L310.5 41.4 L312.7 41.3 L314.8 41.1 L317.0 41.0 L319.2 40.9 L321.3 40.8 L323.5 40.8 L325.7 40.7 L327.8 40.6 L330.0 40.6" fill="none" stroke="#2740f0" stroke-width="2.5"/>
+  <circle cx="137.2" cy="258.0" r="5" fill="#e5484d" stroke="#fff" stroke-width="1.5"/>
+  <text x="145.2" y="276.0" font-size="11" fill="#101a33" text-anchor="start">(2, 3): 0.05</text>
+  <circle cx="193.5" cy="172.1" r="5" fill="#e5484d" stroke="#fff" stroke-width="1.5"/>
+  <text x="185.5" y="164.1" font-size="11" fill="#101a33" text-anchor="end">(4, 5): 0.43</text>
+  <circle cx="273.7" cy="47.4" r="5" fill="#2740f0" stroke="#fff" stroke-width="1.5"/>
+  <text x="265.7" y="67.4" font-size="11" fill="#101a33" text-anchor="end">(8, 6): 0.97</text>
+  <text x="585.0" y="26.0" font-size="13" fill="#101a33" text-anchor="middle" font-weight="700">Boundary 0.8·x1 + 0.5·x2 = 6 is a line</text>
+  <rect x="440" y="40" width="290" height="230" fill="#fff" stroke="#d3d9e6"/>
+  <line x1="440.0" y1="270.0" x2="440.0" y2="274.0" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="440.0" y="287.0" font-size="11" fill="#4f5b78" text-anchor="middle">0</text>
+  <line x1="498.0" y1="270.0" x2="498.0" y2="274.0" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="498.0" y="287.0" font-size="11" fill="#4f5b78" text-anchor="middle">2</text>
+  <line x1="556.0" y1="270.0" x2="556.0" y2="274.0" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="556.0" y="287.0" font-size="11" fill="#4f5b78" text-anchor="middle">4</text>
+  <line x1="614.0" y1="270.0" x2="614.0" y2="274.0" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="614.0" y="287.0" font-size="11" fill="#4f5b78" text-anchor="middle">6</text>
+  <line x1="672.0" y1="270.0" x2="672.0" y2="274.0" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="672.0" y="287.0" font-size="11" fill="#4f5b78" text-anchor="middle">8</text>
+  <line x1="730.0" y1="270.0" x2="730.0" y2="274.0" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="730.0" y="287.0" font-size="11" fill="#4f5b78" text-anchor="middle">10</text>
+  <line x1="436.0" y1="270.0" x2="440.0" y2="270.0" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="433.0" y="274.0" font-size="11" fill="#4f5b78" text-anchor="end">0</text>
+  <line x1="436.0" y1="193.3" x2="440.0" y2="193.3" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="433.0" y="197.3" font-size="11" fill="#4f5b78" text-anchor="end">4</text>
+  <line x1="436.0" y1="116.7" x2="440.0" y2="116.7" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="433.0" y="120.7" font-size="11" fill="#4f5b78" text-anchor="end">8</text>
+  <line x1="436.0" y1="40.0" x2="440.0" y2="40.0" stroke="#4f5b78" stroke-width="1.2"/>
+  <text x="433.0" y="44.0" font-size="11" fill="#4f5b78" text-anchor="end">12</text>
+  <text x="585.0" y="304.0" font-size="12" fill="#101a33" text-anchor="middle">x1: visits per week</text>
+  <text x="402.0" y="155.0" font-size="12" fill="#101a33" text-anchor="middle" transform="rotate(-90 402.0 155.0)">x2: minutes on page</text>
+  <path d="M440.0 40.0 L440.0 40.0 L730.0 40.0 L730.0 270.0 L657.5 270.0Z" fill="#9fb0ff" fill-opacity="0.35"/>
+  <path d="M519.8 40.1 L527.0 47.8 L534.2 55.4 L541.5 63.1 L548.8 70.8 L556.0 78.4 L563.2 86.1 L570.5 93.8 L577.8 101.4 L585.0 109.1 L592.2 116.8 L599.5 124.4 L606.8 132.1 L614.0 139.8 L621.2 147.4 L628.5 155.1 L635.8 162.8 L643.0 170.4 L650.2 178.1 L657.5 185.8 L664.8 193.4 L672.0 201.1 L679.2 208.8 L686.5 216.4 L693.8 224.1 L701.0 231.8 L708.2 239.4 L715.5 247.1 L722.8 254.8 L730.0 262.4" fill="none" stroke="#4f5b78" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <path d="M440.0 40.0 L447.2 47.7 L454.5 55.3 L461.8 63.0 L469.0 70.7 L476.2 78.3 L483.5 86.0 L490.8 93.7 L498.0 101.3 L505.2 109.0 L512.5 116.7 L519.8 124.3 L527.0 132.0 L534.2 139.7 L541.5 147.3 L548.8 155.0 L556.0 162.7 L563.2 170.3 L570.5 178.0 L577.8 185.7 L585.0 193.3 L592.2 201.0 L599.5 208.7 L606.8 216.3 L614.0 224.0 L621.2 231.7 L628.5 239.3 L635.8 247.0 L643.0 254.7 L650.2 262.3 L657.5 270.0" fill="none" stroke="#2740f0" stroke-width="2.5"/>
+  <path d="M440.0 124.2 L447.2 131.9 L454.5 139.6 L461.8 147.2 L469.0 154.9 L476.2 162.6 L483.5 170.2 L490.8 177.9 L498.0 185.6 L505.2 193.2 L512.5 200.9 L519.8 208.6 L527.0 216.2 L534.2 223.9 L541.5 231.6 L548.8 239.2 L556.0 246.9 L563.2 254.6 L570.5 262.2 L577.8 269.9" fill="none" stroke="#4f5b78" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <text x="448.7" y="105.2" font-size="11" fill="#4f5b78" text-anchor="start">p = 0.1</text>
+  <text x="529.9" y="55.3" font-size="11" fill="#4f5b78" text-anchor="start">p = 0.9</text>
+  <text x="721.3" y="55.3" font-size="12" fill="#2740f0" text-anchor="end" font-weight="700">buy (p &gt; 0.5)</text>
+  <text x="448.7" y="254.7" font-size="12" fill="#4f5b78" text-anchor="start" font-weight="700">no buy</text>
+  <circle cx="498.0" cy="212.5" r="5" fill="#e5484d" stroke="#fff" stroke-width="1.5"/>
+  <text x="506.0" y="227.5" font-size="11" fill="#101a33" text-anchor="start">p = 0.05</text>
+  <circle cx="556.0" cy="174.2" r="5" fill="#e5484d" stroke="#fff" stroke-width="1.5"/>
+  <text x="564.0" y="189.2" font-size="11" fill="#101a33" text-anchor="start">p = 0.43</text>
+  <circle cx="672.0" cy="155.0" r="5" fill="#2740f0" stroke="#fff" stroke-width="1.5"/>
+  <text x="680.0" y="170.0" font-size="11" fill="#101a33" text-anchor="start">p = 0.97</text>
+</svg>

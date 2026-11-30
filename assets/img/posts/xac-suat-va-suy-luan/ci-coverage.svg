@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Twenty 95 percent confidence intervals from twenty samples: nineteen contain the true mean, one misses it">
+  <rect width="760" height="340" rx="16" fill="#f7f8fc"/>
+  <path d="M380 40V300" stroke="#101a33" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="380" y="30" font-size="12" fill="#101a33" text-anchor="middle" font-weight="700">true mean μ = 10</text>
+  <path d="M228.0 50.0H485.0" stroke="#2740f0" stroke-width="2"/>
+  <circle cx="356.5" cy="50.0" r="3" fill="#2740f0"/>
+  <path d="M283.7 62.5H531.1" stroke="#2740f0" stroke-width="2"/>
+  <circle cx="407.4" cy="62.5" r="3" fill="#2740f0"/>
+  <path d="M183.7 75.0H398.0" stroke="#2740f0" stroke-width="2"/>
+  <circle cx="290.9" cy="75.0" r="3" fill="#2740f0"/>
+  <path d="M286.4 87.5H497.5" stroke="#2740f0" stroke-width="2"/>
+  <circle cx="391.9" cy="87.5" r="3" fill="#2740f0"/>
+  <path d="M324.7 100.0H560.3" stroke="#2740f0" stroke-width="2"/>
+  <circle cx="442.5" cy="100.0" r="3" fill="#2740f0"/>
+  <path d="M265.6 112.5H494.2" stroke="#2740f0" stroke-width="2"/>
+  <circle cx="379.9" cy="112.5" r="3" fill="#2740f0"/>
+  <path d="M204.7 125.0H376.0" stroke="#e5484d" stroke-width="3"/>
+  <circle cx="290.3" cy="125.0" r="3" fill="#e5484d"/>
+  <path d="M257.2 137.5H556.4" stroke="#2740f0" stroke-width="2"/>
+  <circle cx="406.8" cy="137.5" r="3" fill="#2740f0"/>
+  <path d="M256.7 150.0H476.7" stroke="#2740f0" stroke-width="2"/>
+  <circle cx="366.7" cy="150.0" r="3" fill="#2740f0"/>
+  <path d="M282.3 162.5H496.6" stroke="#2740f0" stroke-width="2"/>
+  <circle cx="389.5" cy="162.5" r="3" fill="#2740f0"/>
+  <path d="M232.2 175.0H485.0" stroke="#2740f0" stroke-width="2"/>
+  <circle cx="358.6" cy="175.0" r="3" fill="#2740f0"/>
+  <path d="M327.5 187.5H549.5" stroke="#2740f0" stroke-width="2"/>
+  <circle cx="438.5" cy="187.5" r="3" fill="#2740f0"/>
+  <path d="M324.3 200.0H531.7" stroke="#2740f0" stroke-width="2"/>
+  <circle cx="428.0" cy="200.0" r="3" fill="#2740f0"/>
+  <path d="M282.2 212.5H483.5" stroke="#2740f0" stroke-width="2"/>
+  <circle cx="382.8" cy="212.5" r="3" fill="#2740f0"/>
+  <path d="M199.6 225.0H441.2" stroke="#2740f0" stroke-width="2"/>
+  <circle cx="320.4" cy="225.0" r="3" fill="#2740f0"/>
+  <path d="M260.1 237.5H512.5" stroke="#2740f0" stroke-width="2"/>
+  <circle cx="386.3" cy="237.5" r="3" fill="#2740f0"/>
+  <path d="M345.9 250.0H566.8" stroke="#2740f0" stroke-width="2"/>
+  <circle cx="456.4" cy="250.0" r="3" fill="#2740f0"/>
+  <path d="M346.2 262.5H539.4" stroke="#2740f0" stroke-width="2"/>
+  <circle cx="442.8" cy="262.5" r="3" fill="#2740f0"/>
+  <path d="M259.3 275.0H440.0" stroke="#2740f0" stroke-width="2"/>
+  <circle cx="349.6" cy="275.0" r="3" fill="#2740f0"/>
+  <path d="M208.8 287.5H444.3" stroke="#2740f0" stroke-width="2"/>
+  <circle cx="326.6" cy="287.5" r="3" fill="#2740f0"/>
+  <text x="230" y="322" font-size="11" fill="#4f5b78" text-anchor="middle">9</text>
+  <text x="380" y="322" font-size="11" fill="#4f5b78" text-anchor="middle">10</text>
+  <text x="530" y="322" font-size="11" fill="#4f5b78" text-anchor="middle">11</text>
+  <text x="40" y="150" font-size="12" fill="#4f5b78" text-anchor="start">20 samples,</text>
+  <text x="40" y="168" font-size="12" fill="#4f5b78" text-anchor="start">one 95% CI each</text>
+  <text x="620" y="150" font-size="12" fill="#2740f0" text-anchor="start" font-weight="700">19 contain μ</text>
+  <text x="620" y="168" font-size="12" fill="#e5484d" text-anchor="start" font-weight="700">1 misses it</text>
+</svg>

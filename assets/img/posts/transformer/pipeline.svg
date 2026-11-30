@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 210" width="760" height="210" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Transformer pipeline: text, tokens, token IDs, embedding plus position, encoder stack, decoder stack, next-token probabilities">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#4f5b78"/>
+    </marker>
+  </defs>
+  <rect width="760" height="210" rx="16" fill="#f7f8fc"/>
+  <g stroke="#4f5b78" stroke-width="1.8" fill="none" marker-end="url(#ar)">
+    <path d="M108 110h12"/><path d="M214 110h12"/><path d="M320 110h12"/><path d="M426 110h12"/><path d="M532 110h12"/><path d="M638 110h12"/>
+  </g>
+  <g text-anchor="middle">
+    <g font-size="11" font-weight="700" fill="#2740f0">
+      <text x="61" y="52">1</text><text x="167" y="52">2</text><text x="273" y="52">3</text><text x="379" y="52">4</text><text x="485" y="52">5</text><text x="591" y="52">6</text><text x="697" y="52">7</text>
+    </g>
+    <rect x="16" y="64" width="92" height="92" rx="10" fill="#fff" stroke="#d3d9e6" stroke-width="1.5"/>
+    <text x="62" y="94" font-size="13" font-weight="700" fill="#101a33">Text</text>
+    <text x="62" y="124" font-size="12" fill="#4f5b78">"I love AI"</text>
+
+    <rect x="122" y="64" width="92" height="92" rx="10" fill="#fff" stroke="#d3d9e6" stroke-width="1.5"/>
+    <text x="168" y="94" font-size="13" font-weight="700" fill="#101a33">Tokens</text>
+    <text x="168" y="124" font-size="12" fill="#4f5b78">I · love · AI</text>
+
+    <rect x="228" y="64" width="92" height="92" rx="10" fill="#fff" stroke="#d3d9e6" stroke-width="1.5"/>
+    <text x="274" y="94" font-size="13" font-weight="700" fill="#101a33">Token IDs</text>
+    <text x="274" y="124" font-size="12" fill="#4f5b78">12 · 45 · 89</text>
+
+    <rect x="334" y="64" width="92" height="92" rx="10" fill="#9fb0ff"/>
+    <text x="380" y="94" font-size="13" font-weight="700" fill="#101a33">Embedding</text>
+    <text x="380" y="114" font-size="12" fill="#101a33">+ position</text>
+    <text x="380" y="138" font-size="11" fill="#101a33">3 vectors × d</text>
+
+    <rect x="440" y="64" width="92" height="92" rx="10" fill="#2740f0"/>
+    <text x="486" y="94" font-size="13" font-weight="700" fill="#fff">Encoder</text>
+    <text x="486" y="114" font-size="12" fill="#dfe5ff">× N layers</text>
+    <text x="486" y="138" font-size="11" fill="#dfe5ff">reads input</text>
+
+    <rect x="546" y="64" width="92" height="92" rx="10" fill="#101a33"/>
+    <text x="592" y="94" font-size="13" font-weight="700" fill="#fff">Decoder</text>
+    <text x="592" y="114" font-size="12" fill="#c9d1ea">× N layers</text>
+    <text x="592" y="138" font-size="11" fill="#c9d1ea">writes output</text>
+
+    <rect x="652" y="64" width="92" height="92" rx="10" fill="#ffd166"/>
+    <text x="698" y="94" font-size="13" font-weight="700" fill="#101a33">Softmax</text>
+    <text x="698" y="114" font-size="12" fill="#101a33">next-token</text>
+    <text x="698" y="130" font-size="12" fill="#101a33">probabilities</text>
+  </g>
+  <text x="380" y="188" font-size="12" fill="#4f5b78" text-anchor="middle">The chosen token is appended to the output and fed back into the decoder until an end token appears.</text>
+</svg>

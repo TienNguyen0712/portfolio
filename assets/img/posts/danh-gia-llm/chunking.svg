@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Fixed-size chunking compared with sliding window chunking">
+  <defs>
+    <pattern id="tok" width="12" height="28" patternUnits="userSpaceOnUse">
+      <rect width="12" height="28" fill="#fff"/><path d="M11.5 4v20" stroke="#d3d9e6"/>
+    </pattern>
+  </defs>
+  <rect width="760" height="300" rx="16" fill="#f7f8fc"/>
+
+  <!-- document as a sequence of tokens -->
+  <text x="20" y="46" font-size="15" font-weight="700" fill="#101a33">Document</text>
+  <text x="20" y="64" font-size="12" fill="#4f5b78">token sequence</text>
+  <rect x="170" y="34" width="570" height="28" rx="6" fill="url(#tok)" stroke="#d3d9e6" stroke-width="1.5"/>
+
+  <!-- fixed-size: back to back, no overlap -->
+  <text x="20" y="114" font-size="15" font-weight="700" fill="#101a33">Fixed-size</text>
+  <text x="20" y="132" font-size="12" fill="#4f5b78">no overlap</text>
+  <g font-size="13" font-weight="600" text-anchor="middle">
+    <rect x="170" y="100" width="140.5" height="34" rx="6" fill="#2740f0"/><text x="240" y="122" fill="#fff">Chunk 1</text>
+    <rect x="312.5" y="100" width="140.5" height="34" rx="6" fill="#9fb0ff"/><text x="383" y="122" fill="#101a33">Chunk 2</text>
+    <rect x="455" y="100" width="140.5" height="34" rx="6" fill="#2740f0"/><text x="525" y="122" fill="#fff">Chunk 3</text>
+    <rect x="597.5" y="100" width="142.5" height="34" rx="6" fill="#9fb0ff"/><text x="669" y="122" fill="#101a33">Chunk 4</text>
+  </g>
+  <path d="M312 92v50" stroke="#e5484d" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="318" y="156" font-size="12" fill="#e5484d">a sentence can be cut in half at the boundary</text>
+
+  <!-- sliding window: each chunk overlaps the next -->
+  <text x="20" y="196" font-size="15" font-weight="700" fill="#101a33">Sliding window</text>
+  <text x="20" y="214" font-size="12" fill="#4f5b78">with overlap</text>
+  <g fill="#ffd166">
+    <rect x="304" y="180" width="34" height="74"/><rect x="438" y="180" width="34" height="74"/><rect x="572" y="180" width="34" height="74"/>
+  </g>
+  <g font-size="13" font-weight="600" text-anchor="middle">
+    <rect x="170" y="182" width="168" height="30" rx="6" fill="#2740f0" fill-opacity=".9"/><text x="237" y="202" fill="#fff">Chunk 1</text>
+    <rect x="304" y="222" width="168" height="30" rx="6" fill="#9fb0ff" fill-opacity=".9"/><text x="388" y="242" fill="#101a33">Chunk 2</text>
+    <rect x="438" y="182" width="168" height="30" rx="6" fill="#2740f0" fill-opacity=".9"/><text x="522" y="202" fill="#fff">Chunk 3</text>
+    <rect x="572" y="222" width="168" height="30" rx="6" fill="#9fb0ff" fill-opacity=".9"/><text x="656" y="242" fill="#101a33">Chunk 4</text>
+  </g>
+
+  <!-- legend -->
+  <rect x="170" y="270" width="14" height="14" rx="3" fill="#ffd166"/>
+  <text x="192" y="282" font-size="13" fill="#4f5b78">Overlap: text at a boundary stays whole in at least one chunk</text>
+</svg>

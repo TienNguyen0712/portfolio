@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" width="760" height="310" font-family="'Segoe UI', Arial, sans-serif" role="img" aria-label="Two rows of SQL clauses. The written order starts with SELECT. The logical execution order is FROM and JOIN, WHERE, GROUP BY, HAVING, SELECT, ORDER BY, LIMIT, so SELECT runs near the end.">
+  <rect width="760" height="310" rx="16" fill="#f7f8fc"/>
+  <defs>
+    <marker id="ah101a33" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#101a33"/></marker>
+    <marker id="ah2740f0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2740f0"/></marker>
+    <marker id="ahe5484d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#e5484d"/></marker>
+    <marker id="ah4f5b78" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4f5b78"/></marker>
+  </defs>
+  <text x="380.0" y="34.0" font-size="14" fill="#101a33" text-anchor="middle" font-weight="600">The order we write a query vs. the order it is logically evaluated</text>
+  <text x="22.0" y="66.0" font-size="13" fill="#4f5b78" text-anchor="start" font-weight="600">Written order</text>
+  <text x="22.0" y="172.0" font-size="13" fill="#4f5b78" text-anchor="start" font-weight="600">Logical execution order</text>
+  <rect x="22.0" y="76.0" width="92.0" height="34.0" rx="8" fill="#eef1ff" stroke="#2740f0" stroke-width="1.5"/>
+  <text x="68.0" y="98.0" font-size="13" fill="#101a33" text-anchor="middle" font-weight="600" font-family="Consolas, 'Courier New', monospace">SELECT</text>
+  <rect x="126.0" y="76.0" width="92.0" height="34.0" rx="8" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="172.0" y="98.0" font-size="13" fill="#101a33" text-anchor="middle" font-weight="600" font-family="Consolas, 'Courier New', monospace">FROM / JOIN</text>
+  <rect x="230.0" y="76.0" width="92.0" height="34.0" rx="8" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="276.0" y="98.0" font-size="13" fill="#101a33" text-anchor="middle" font-weight="600" font-family="Consolas, 'Courier New', monospace">WHERE</text>
+  <rect x="334.0" y="76.0" width="92.0" height="34.0" rx="8" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="380.0" y="98.0" font-size="13" fill="#101a33" text-anchor="middle" font-weight="600" font-family="Consolas, 'Courier New', monospace">GROUP BY</text>
+  <rect x="438.0" y="76.0" width="92.0" height="34.0" rx="8" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="484.0" y="98.0" font-size="13" fill="#101a33" text-anchor="middle" font-weight="600" font-family="Consolas, 'Courier New', monospace">HAVING</text>
+  <rect x="542.0" y="76.0" width="92.0" height="34.0" rx="8" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="588.0" y="98.0" font-size="13" fill="#101a33" text-anchor="middle" font-weight="600" font-family="Consolas, 'Courier New', monospace">ORDER BY</text>
+  <rect x="646.0" y="76.0" width="92.0" height="34.0" rx="8" fill="#fff" stroke="#d3d9e6" stroke-width="1"/>
+  <text x="692.0" y="98.0" font-size="13" fill="#101a33" text-anchor="middle" font-weight="600" font-family="Consolas, 'Courier New', monospace">LIMIT</text>
+  <rect x="22.0" y="182.0" width="92.0" height="34.0" rx="8" fill="#fff" stroke="#101a33" stroke-width="1.5"/>
+  <text x="68.0" y="204.0" font-size="13" fill="#101a33" text-anchor="middle" font-weight="600" font-family="Consolas, 'Courier New', monospace">FROM / JOIN</text>
+  <line x1="115.0" y1="199.0" x2="125.0" y2="199.0" stroke="#101a33" stroke-width="1.5" marker-end="url(#ah101a33)"/>
+  <text x="68.0" y="238.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">build the rows</text>
+  <rect x="126.0" y="182.0" width="92.0" height="34.0" rx="8" fill="#fff" stroke="#101a33" stroke-width="1.5"/>
+  <text x="172.0" y="204.0" font-size="13" fill="#101a33" text-anchor="middle" font-weight="600" font-family="Consolas, 'Courier New', monospace">WHERE</text>
+  <line x1="219.0" y1="199.0" x2="229.0" y2="199.0" stroke="#101a33" stroke-width="1.5" marker-end="url(#ah101a33)"/>
+  <text x="172.0" y="238.0" font-size="11" fill="#e5484d" text-anchor="middle" font-weight="normal">filter rows</text>
+  <text x="172.0" y="253.0" font-size="11" fill="#e5484d" text-anchor="middle" font-weight="normal">(no COUNT yet)</text>
+  <rect x="230.0" y="182.0" width="92.0" height="34.0" rx="8" fill="#fff" stroke="#101a33" stroke-width="1.5"/>
+  <text x="276.0" y="204.0" font-size="13" fill="#101a33" text-anchor="middle" font-weight="600" font-family="Consolas, 'Courier New', monospace">GROUP BY</text>
+  <line x1="323.0" y1="199.0" x2="333.0" y2="199.0" stroke="#101a33" stroke-width="1.5" marker-end="url(#ah101a33)"/>
+  <text x="276.0" y="238.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">make groups</text>
+  <rect x="334.0" y="182.0" width="92.0" height="34.0" rx="8" fill="#fff" stroke="#101a33" stroke-width="1.5"/>
+  <text x="380.0" y="204.0" font-size="13" fill="#101a33" text-anchor="middle" font-weight="600" font-family="Consolas, 'Courier New', monospace">HAVING</text>
+  <line x1="427.0" y1="199.0" x2="437.0" y2="199.0" stroke="#101a33" stroke-width="1.5" marker-end="url(#ah101a33)"/>
+  <text x="380.0" y="238.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">filter groups</text>
+  <rect x="438.0" y="182.0" width="92.0" height="34.0" rx="8" fill="#eef1ff" stroke="#2740f0" stroke-width="1.5"/>
+  <text x="484.0" y="204.0" font-size="13" fill="#101a33" text-anchor="middle" font-weight="600" font-family="Consolas, 'Courier New', monospace">SELECT</text>
+  <line x1="531.0" y1="199.0" x2="541.0" y2="199.0" stroke="#101a33" stroke-width="1.5" marker-end="url(#ah101a33)"/>
+  <text x="484.0" y="238.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">compute columns,</text>
+  <text x="484.0" y="253.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">create aliases</text>
+  <rect x="542.0" y="182.0" width="92.0" height="34.0" rx="8" fill="#fff" stroke="#101a33" stroke-width="1.5"/>
+  <text x="588.0" y="204.0" font-size="13" fill="#101a33" text-anchor="middle" font-weight="600" font-family="Consolas, 'Courier New', monospace">ORDER BY</text>
+  <line x1="635.0" y1="199.0" x2="645.0" y2="199.0" stroke="#101a33" stroke-width="1.5" marker-end="url(#ah101a33)"/>
+  <text x="588.0" y="238.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">sort; aliases</text>
+  <text x="588.0" y="253.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">visible here</text>
+  <rect x="646.0" y="182.0" width="92.0" height="34.0" rx="8" fill="#fff" stroke="#101a33" stroke-width="1.5"/>
+  <text x="692.0" y="204.0" font-size="13" fill="#101a33" text-anchor="middle" font-weight="600" font-family="Consolas, 'Courier New', monospace">LIMIT</text>
+  <text x="692.0" y="238.0" font-size="11" fill="#4f5b78" text-anchor="middle" font-weight="normal">cut rows</text>
+  <line x1="68.0" y1="111.0" x2="484.0" y2="181.0" stroke="#2740f0" stroke-width="2" marker-end="url(#ah2740f0)"/>
+  <line x1="172.0" y1="111.0" x2="68.0" y2="181.0" stroke="#d3d9e6" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="276.0" y1="111.0" x2="172.0" y2="181.0" stroke="#d3d9e6" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="380.0" y1="111.0" x2="276.0" y2="181.0" stroke="#d3d9e6" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="484.0" y1="111.0" x2="380.0" y2="181.0" stroke="#d3d9e6" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="588.0" y1="111.0" x2="588.0" y2="181.0" stroke="#d3d9e6" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="692.0" y1="111.0" x2="692.0" y2="181.0" stroke="#d3d9e6" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="380.0" y="290.0" font-size="12" fill="#101a33" text-anchor="middle" font-weight="normal">WHERE runs before GROUP BY, so it cannot use COUNT(*); HAVING runs after it.</text>
+</svg>
