@@ -59,7 +59,8 @@ function renderFlow(lines) {
     quote = [];
   };
   const closeTo = (indent) => {
-    while (stack.length && stack.at(-1).indent > indent)
+    // stack[stack.length - 1] instead of .at(-1): Safari before 15.4 has no .at()
+    while (stack.length && stack[stack.length - 1].indent > indent)
       html += "</li></" + stack.pop().tag + ">";
   };
   for (const line of lines) {
@@ -93,7 +94,7 @@ function renderFlow(lines) {
       const indent = m[1].length,
         tag = /\d/.test(m[2]) ? "ol" : "ul";
       closeTo(indent);
-      const top = stack.at(-1);
+      const top = stack[stack.length - 1];
       if (top && top.indent === indent && top.tag === tag) html += "</li>";
       else {
         if (top && top.indent === indent)
