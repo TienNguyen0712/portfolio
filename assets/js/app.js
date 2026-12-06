@@ -387,7 +387,7 @@ const TAGS = [
   ["Python", "LLM", "JSON Schema", "Prompt"],
 ];
 // shortcut: every repo points at github.com until real repo URLs are filled in
-const REPO = ["https://github.com/", "https://github.com/", "https://github.com/"];
+const REPO = ["https://github.com/", "https://github.com/TienNguyen0712/uit-viquad-rag-evaluation", "https://github.com/"];
 const PROJ_POST = ["mo-hinh-suy-giam", "danh-gia-llm", "ai-agents"]; // blog post behind each project
 const COV = [
   // ICU: vital-sign trace, then a dashed declining performance line
@@ -397,7 +397,7 @@ const COV = [
   // Invoice: receipt -> arrow -> { JSON }
   '<svg viewBox="0 0 200 110"><path class="l" d="M36 14h50v80l-8-6-8 6-9-6-8 6-9-6-8 6z"/><path class="l" d="M46 32h30M46 44h30M46 56h18"/><path class="a" d="M100 54h28m-8-8 8 8-8 8"/><path class="l" d="M152 26c-8 0-8 4-8 12s-4 12-8 12c4 0 8 4 8 12s0 12 8 12M170 26c8 0 8 4 8 12s4 12 8 12c-4 0-8 4-8 12s0 12-8 12"/><circle class="y" cx="161" cy="50" r="5"/></svg>',
 ];
-const EMAIL = "hello@example.com"; // replace with your real email
+const EMAIL = "dangtien07122005@gmail.com"; // replace with your real email
 let lang = "vi",
   filt = "all",
   q = "",
